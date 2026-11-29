@@ -28,7 +28,7 @@
 
 ## 字段与行为
 
-- `writing.brief_target_han`：正文写作前的简写目标（流程与模型读取；非语言 AIGC 审查阈值）。
+- `writing.brief_target_han`：历史简写专项维护的目标字数（兼容字段；非新写作前置、非语言 AIGC 审查阈值）。
 - `writing.chapter_min_han` / `chapter_max_han`：编号章正文汉字数下限/建议上限，由 `scan_chapter.py`、`scan_ai_tone.py`、`verify_chapter_consistency.py`、`check_chapter_wordcount.py` 调用统一模块读取。
 - `writing.interlude_unbounded`：为 true 时，名字包含“插章”的独立插章默认不受字数上下限约束；命令行显式指定仍覆盖自动豁免。
 - `writing.author_approval_required`：是否要求逐章作者审批，由各小说项目自行决定；正文写作遵循该项目的流程与审批授权。重大设定或剧情调整仍按作者授权边界处理。

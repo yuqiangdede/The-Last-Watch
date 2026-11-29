@@ -102,7 +102,7 @@
 钩子由人物利益、信息差、选择与后果构成；卷纲承诺长期变化并安排阶段兑现，章纲落实本章期待与结果，章纲同时核对知情范围及传播路径，正文以现场行动呈现。允许慢戏、自然收束和阶段回报，不以全员降智、重复打脸或章章断崖维持追读。六类219个情节零件及16种信息差机制见 [网文钩子设计](references/guides/webnovel-hook-design.md)，仅供选择改造，不作为剧情事实、配额或新增评分。写前审核通过门禁统一按本节和 [stage-entry-gate.md](references/guides/stage-entry-gate.md) 执行。
 
 - **初始化/设计**：按 [phase0](references/flows/phase0-initialization.md)、[主题定位](references/flows/phase1-layer1-core.md)、[定制](references/flows/phase1-layer2-customize.md)、[标题](references/flows/phase1-layer3-title.md)、[规划](references/flows/phase2-planning.md) 按需执行；已有项目不重新初始化。
-- **全书大纲／分卷章纲／章节简写**：检查主线目标、各方利益、人物选择、代价、阶段钩子、伏笔及世界状态；**前两阶段按剧情六大类36项评分，简写按剧情七维评分**，互不叠加。禁用正文词频、翻译腔、PAM及37项语言AI味评分；简写目标字数仅列工程就绪度。按 [剧情审查](references/guides/outline-review.md)。
+- **全书大纲／分卷章纲／章节简写**：检查主线目标、各方利益、人物选择、代价、阶段钩子、伏笔及世界状态；**总纲、卷纲和章纲按剧情六大类36项评分；历史简写仅明确专项复审时按剧情七维评分**，互不叠加。禁用正文词频、翻译腔、PAM及37项语言AI味评分；简写目标字数仅列历史专项工程就绪度，不影响现行三步写作。按 [剧情审查](references/guides/outline-review.md)。
 - **详写**：按 [正文写作流程](references/flows/phase3-writing.md) 与 [v8适配](references/flows/webnovel-writer-v8-adapter.md) 备料，核当前上游、人物知情、时间线、现场与专业常识；以项目文风与自然对白起草，正式审稿按 [review-core.md](references/guides/review-core.md) 的五类问题及37项统一归因。
 - **描写、人物与对白**：让欲望、行动、关系与后果承载必要细节，保留有效的休整与生活戏；角色声口要区分，普通对白不要写成流程报告或免责声明。详见 [中文自然表达指南](references/guides/chinese-natural-expression.md)。
 
