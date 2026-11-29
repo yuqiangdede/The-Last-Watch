@@ -114,7 +114,7 @@ def run():
     data[9].extend(f"- {item['path']} / {item['range']} / sha256={item['sha256']}" for item in files)
     content = (f"# {slug}·v8 流程适配备料包\n\n"
                f"所属卷：{args.volume}\n\n"
-               "此包不是 DSH 原生输出；材料包不替代正文质量与工程核验。\n")
+               "此包不是 DSH 原生输出；未核验章纲正式通过证据，不代表可起草正文；材料包不替代质量与工程核验。\n")
     for i, name in enumerate(names):
         content += f"\n## {i+1:02d} {name}\n\n" + "\n\n".join(data[i] or ["【未提供】"]) + "\n"
     output = secure(args.output or f".novel-work/{slug}")
@@ -126,13 +126,13 @@ def run():
     facts = {"schemaVersion": 1, "chapter": slug, "volume": args.volume,
              "task": task, "sources": files, "missing": missing,
              "task_approval_keyword_only": approved_text_signal,
-             "author_approval_verified": None, "ready_for_drafting": True,
+             "author_approval_verified": None, "ready_for_drafting": False,
              "material_sha256": checksum(content)}
     material.write_text(content, encoding="utf-8")
     manifest.write_text(json.dumps(facts, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps({"material": str(material), "manifest": str(manifest),
                       "sources": len(files), "missing": missing,
-                      "approval_required": False, "sha256": checksum(content)}, ensure_ascii=False))
+                      "approval_required": True, "sha256": checksum(content)}, ensure_ascii=False))
 
 
 if __name__ == "__main__":

@@ -1,6 +1,6 @@
 # 《崖边戍卒》小说工程
 
-> 最后修订时间：2026-11-06 17:35 +08:00
+> 最后修订日期：2026-11-29（Skill 模块化与现行流程统一）
 
 - **题材**：2145近未来低科幻军事写实
 - **架构模式**：深度模块化架构（Deep Mode）
@@ -37,15 +37,15 @@
 
 ## 正文生产引擎（Webnovel Writer v8 工作流融合）
 
-本仓统一使用 [chinese-novelist Skill](.agents/skills/chinese-novelist/SKILL.md)；章节简写审核通过后，由其内置 [v8 适配协议](.agents/skills/chinese-novelist/references/flows/webnovel-writer-v8-adapter.md) 完成十段带哈希备料、单章起草、八维审读、逐项改稿和事实核对。现有去 AI 味四关、独立反方、世界观／人物账本和 MD/TXT 交付全部保留。
+本仓由 [novel-orchestrator](.agents/skills/novel-orchestrator/SKILL.md) 调度独立 Skill；对应章纲当前版本正式审核通过后，由 [v8 适配协议](.agents/skills/chinese-novelist/references/flows/webnovel-writer-v8-adapter.md) 完成十段带哈希备料、单章起草、七维正文审读与37项AI味专项、逐项改稿和事实核对。现有统一AI味专项、独立反方、世界观／人物账本和 MD/TXT 交付全部保留。
 
 上游 [webnovel-writer v8](https://github.com/lingfengQAQ/webnovel-writer/tree/v8) 是依赖 DSH 的 Scriptor 工作台；本仓目前提供可独立运行的**流程适配**，并未自动安装其原生服务。备料工具：`python .agents/skills/chinese-novelist/scripts/make_webnovel_write_pack.py --project-dir . --chapter 39 --volume 第二卷`；仅生成 .novel-work/ 临时材料包，不代表作者审核已通过。
 
-上例使用已有第039章任务卡，只用于验证材料打包；**不能据此重写已有正文**。以后第040章要先建立任务卡、完成概要与简写并获作者批准，才可作为写作输入。
+上例使用已有第039章任务卡，只用于验证材料打包；**不能据此重写已有正文**。以后新章须先建立必要任务卡、完成对应章纲并正式审核通过，才可作为写作输入。
 
 ## 正文 AI 式表达统计与朱雀交叉验证
 
-正式正文的四关检测 `scan_ai_tone.py` 默认附加离线的 [统计证据层](.agents/skills/chinese-novelist/scripts/novel_style_statistics.py)，标注句长变化、跨段重复、修饰词密度等可复核候选。多次 `--baseline` 可对照已定稿同类章节；只有明确使用 `--zhuque` 并设置 `MAKERS_MODELS_KEY` 才会上传正文到腾讯云。检测不能证明作者身份，也不自动改变质量评分或执行改稿。**简写/大纲继续只审剧情**。完整说明见 [统计与朱雀复核规则](.agents/skills/chinese-novelist/references/ai-tone/statistical-zhuque-review.md)，测试见 [test_novel_style_statistics.py](.agents/skills/chinese-novelist/scripts/test_novel_style_statistics.py)。
+正式正文的候选扫描 `scan_ai_tone.py` 默认附加离线的 [统计证据层](.agents/skills/chinese-novelist/scripts/novel_style_statistics.py)，标注句长变化、跨段重复、修饰词密度等可复核候选。多次 `--baseline` 可对照已定稿同类章节；只有明确使用 `--zhuque` 并设置 `MAKERS_MODELS_KEY` 才会上传正文到腾讯云。检测不能证明作者身份，也不自动改变质量评分或执行改稿。**简写/大纲继续只审剧情**。完整说明见 [统计与朱雀复核规则](.agents/skills/chinese-novelist/references/ai-tone/statistical-zhuque-review.md)，测试见 [test_novel_style_statistics.py](.agents/skills/chinese-novelist/scripts/test_novel_style_statistics.py)。
 
 ## 权威资料与冲突裁定
 
@@ -59,45 +59,54 @@
 - 正文、TXT及章节简写**只读不改**；章节规划总表只能从章纲生成。安全且有确认依据的旧设定允许最小修复；无法裁决的重大冲突交作者决定。**只手动执行，不配置定时计划，也不建PR。**
 - 只读机械巡检：`python .agents/skills/novel-setting-maintenance/scripts/audit_setting_structure.py --project-dir . --expected-volumes 20 --check`；关键词证据可重复附加 `--term 人物或势力`。它只能提供结构/链接/版本元数据候选，**AI仍需逐份语义审查**。测试：`python -m unittest discover -s .agents/skills/novel-setting-maintenance/scripts -p "test_*.py"`。
 
-## 全书四阶段创作进度表
+## 全书三步创作进度表
 
 - **现行状态**：旧正文已删除。二十卷卷纲完成第二十四轮定点修订，当前版本待独立复审；前七卷已有逐章规划，后八卷为逐章参考，均待按新版细化与审核，未开始正文。
-- [按卷／按章创作阶段进度（Markdown）](05-写作计划/创作阶段进度.md)：20卷总览、现行章纲每篇编号章和不编号插章的**卷纲、章纲、章简写、章正文**状态，以及最新有证据的审核结果、评分和版本提示；这是唯一权威进度表，直接编辑。
+- [按卷／按章创作阶段进度（Markdown）](05-写作计划/创作阶段进度.md)：20卷总览、现行章纲每篇编号章和不编号插章的**卷纲、章纲、正文**状态（历史简写仅留档），以及最新有证据的审核结果、评分和版本提示；这是唯一权威进度表，直接编辑。
 - [阶段审核历史](05-写作计划/阶段审核记录.md)：追加式记录每次真实审核事件；[作者确认状态](05-写作计划/创作阶段状态确认.md) 与 [正文审核进行中](05-写作计划/正文审核进行中.md) 分开记录，避免把流程确认冒充正式审核。
 - [章节最终审核总表（Markdown）](08-审稿/章节最终审核总表.md)：正文终审唯一权威记录，一篇一条当前结果，历史轮次保留在报告与阶段审核历史中。
 - [novel-progress-ledger Skill](.agents/skills/novel-progress-ledger/SKILL.md)：写作、改稿、审核、换纲后直接更新上述 Markdown 表格；不生成 CSV/JSON，不依赖 Python 进度生成器或 TXT 导出脚本。正文MD为唯一源稿，TXT和合订本按规则直接编辑并逐字核对。
 
-## 四阶段成果物审核提示词
+## Skill 模块与审核入口
 
-只需指定审核对象，Skill 自动按成果物类别选择对应提示词；四阶段评分不能混用。
+现行总控：[novel-orchestrator](.agents/skills/novel-orchestrator/SKILL.md)。14个现行独立 Skill（含总控），原 chinese-novelist 为兼容转发和共享方法库，不算额外生产阶段。
 
-| 阶段与成果物 | 审核提示词 | 评分与权限 |
-|---|---|---|
-| 一、全书大纲 | [全书大纲审核](.agents/skills/chinese-novelist/references/guides/review-prompt-01-book-outline.md) | 剧情16维100分；默认只审不改 |
-| 二、分卷章纲（卷纲／单章章纲） | [分卷章纲审核](.agents/skills/chinese-novelist/references/guides/review-prompt-02-volume-chapter-outline.md) | 剧情16维100分；默认只审不改 |
-| 三、章节简写 | [章节简写审核](.agents/skills/chinese-novelist/references/guides/review-prompt-03-chapter-brief.md) | 剧情七维100分；默认只审不改 |
-| 四、正式正文 | [正文审核与自动修订](.agents/skills/chinese-novelist/references/guides/review-prompt-04-chapter-prose.md) | 正文七维100分＋AI味37项专项；依正式协议修订、复审和同步 |
+| 功能 | Skill |
+|---|---|
+| 商业定位 | [novel-positioning](.agents/skills/novel-positioning/SKILL.md) |
+| 世界观设计 | [novel-worldbuilding](.agents/skills/novel-worldbuilding/SKILL.md) |
+| 人物小传 | [novel-character-design](.agents/skills/novel-character-design/SKILL.md) |
+| 全书总纲设计及审核 | [novel-master-outline](.agents/skills/novel-master-outline/SKILL.md) |
+| 卷纲撰写 | [novel-volume-writing](.agents/skills/novel-volume-writing/SKILL.md) |
+| 卷纲审核 | [novel-volume-review](.agents/skills/novel-volume-review/SKILL.md) |
+| 章纲撰写 | [novel-chapter-outline-writing](.agents/skills/novel-chapter-outline-writing/SKILL.md) |
+| 章纲审核 | [novel-chapter-outline-review](.agents/skills/novel-chapter-outline-review/SKILL.md) |
+| 正文撰写 | [novel-prose-writing](.agents/skills/novel-prose-writing/SKILL.md) |
+| 正文审核 | [novel-prose-review](.agents/skills/novel-prose-review/SKILL.md) |
+| 设定维护 | [novel-setting-maintenance](.agents/skills/novel-setting-maintenance/SKILL.md) |
+| 进度管理 | [novel-progress-ledger](.agents/skills/novel-progress-ledger/SKILL.md) |
+| 动态记忆维护 | [novel-memory-maintenance](.agents/skills/novel-memory-maintenance/SKILL.md) |
 
-**相邻上游一致性一票打回**：严格执行 [stage-consistency-gate.md](.agents/skills/chinese-novelist/references/guides/stage-consistency-gate.md)。卷纲对已确认全书大纲、章纲对当前卷纲、简写对当前章纲、正文对当前简写；全书大纲对作者锁定的主线和权威事实。逐章对照必写事件、人物抉择、核心因果与结果、代价、时序、伏笔和本章任务。合理扩写允许；**确证实质不一致，即使质量评分超过80分也直接打回，禁止流转至下一阶段**。无法确认上游则暂缓验收，而非虚报通过；审核结论通过/不通过/待核实与分数分开记录进度台账。
+卷纲与总纲采用六大类36项，权重10/25/30/20/10/5；章纲权重20/25/25/25/4/1；均沿用85分和P级、版本、一致性门禁。正文七维与AI味37项、防御性写作专项独立，不混用评分。规划默认只审不改，正文沿用正收益修订协议。历史简写仅明确要求时复审，不作准入。
 
-示例指令：“审核全书大纲”“审核第四卷章纲”“审核第四卷第128章简写”“审核第四卷第128章正文”。每次独立核实和评分，不参考历史审核分数；历史问题可以作为待核线索。入口及权限说明见 [Skill](.agents/skills/chinese-novelist/SKILL.md)。
+**相邻上游一致性一票打回**：卷纲对确认总纲、章纲对有效卷纲、正文对有效章纲。详见 [stage-consistency-gate.md](.agents/skills/chinese-novelist/references/guides/stage-consistency-gate.md)。确证实质偏离打回，无法确认上游暂缓，不以高分覆盖。
 
-## 四阶段写作工作流（强制）
+## 三步写作工作流（强制）
 
-**全书大纲 → 分卷章纲（卷纲先审核通过，再写章纲）→ 章节简写（章纲审核通过后才能写）→ 正文（简写审核通过后才能写）**。全书主线以 `03-剧情/全书主线.md` 等权威材料为准；分卷章纲涵盖 `03-剧情/卷纲/卷大纲.md` 与 `03-剧情/章大纲/第NN卷.md`；简写按卷归档。写作前检查当前目标阶段的全部上游材料；开始写作前须依据 [写作准入硬门禁](.agents/skills/chinese-novelist/references/guides/stage-entry-gate.md) 查核当前有效上游的正式报告、明确“通过”结果及受审版本；缺项、未通过、过期或待核时必须先审核/复审，禁止生成下游新稿（包括待审草稿），不存在“带缺项继续写作”例外。简写正式审核通过、上游齐全后才可自动进入 `06-正文/`。具体核验规则见 [chinese-novelist Skill 第2节](.agents/skills/chinese-novelist/SKILL.md)。已写正文事实优先于旧规划；不编号插章不占正式编号。
+**卷纲撰写 → 卷纲审核通过 → 章纲撰写 → 章纲审核通过 → 正文撰写 → 正文审核 → 定稿与回写。** 全书总纲为卷纲依据；当前有效上游审核通过证据是新写作硬门禁，详见 [stage-entry-gate.md](.agents/skills/chinese-novelist/references/guides/stage-entry-gate.md)。缺项、未通过、过期或待核的目标禁止起草新稿（含草稿）。历史简写保留，不作正式写作、审核或交付前置。
 
 ## 章纲单一来源与生成规则
 
 - `03-剧情/卷纲/卷大纲.md` 是唯一卷纲文件，维护20卷主题、阶段目标及逐卷细纲；`03-剧情/章大纲/` 每卷维护一份章纲，逐章概要、章数、标题与规划状态只在对应卷文件中维护。
 - `05-写作计划/章节规划总表.md` 为**只读生成索引**，禁止手动改动。每次改动章大纲后运行 `python .agents/skills/chinese-novelist/scripts/build_chapter_index.py --project-dir .`，再运行同命令加 `--check` 校验一致性。
-- 写作必须遵循 **全书大纲 → 分卷章纲 → 章节简写 → 正文**，直接跨阶段时须先补齐并正式审核通过相应上游，不能只提醒后继续；已写正文事实优先于旧概要，但应修正章大纲后再生成索引；不得把索引反向覆盖章大纲。
+- 写作必须遵循 **卷纲 → 章纲 → 正文**，直接跨阶段时须先补齐并正式审核通过相应上游，不能只提醒后继续；已写正文事实优先于旧概要，但应修正章大纲后再生成索引；不得把索引反向覆盖章大纲。
 
 ## 任务卡与章节简写目录规则
 
 - `05-写作计划/章节任务卡/`：编号章节与不编号插章的具体执行任务卡。
 - `05-写作计划/关键情节任务卡/`：跨章重大事件、战役及剧情转折的专项任务卡。
 - `05-写作计划/关键角色任务卡/`：跨卷角色成长与关键人物弧光的计划卡；人物事实仍以 `02-人物/` 为准。
-- `05-写作计划/章节简写/第NN卷/`：按卷归档章节与插章简写，下一阶段正文在简写完成并经剧情审查后自动进入；已有汇总版可先保留，不能误当正式正文。
+- `05-写作计划/章节简写/第NN卷/`：历史章节与插章简写归档；现行正文直接对照已通过章纲，不再新设简写前置。
 
 ## 修订记录
 
@@ -108,7 +117,7 @@
 
 - 该次历史合卷采用十五卷结构；现行已扩为二十卷专家修订版，历史合卷记录见 Git 历史。
 - **未完成事项明确保留**：合并后的标题元数据与TXT整卷合订本仍须按纯文本文件逐项核对；创作进度已改为 Markdown 手工维护，不再存在 MD/CSV 自动进度镜像。合卷脚本 `scripts/complete_volume_merge.py` 属于一次性历史工程工具，未在本轮执行。
-- **质量门禁未冒充通过**：原7—10卷的旧评分只有历史效力，新7、新8卷纲→章纲→66篇简写以及已有34篇正文一致性需要重新审核；每篇简写仍须达到80分。
+- **质量门禁未冒充通过**：原7—10卷的旧评分只有历史效力，新7、新8卷纲→章纲→66篇简写以及已有34篇正文一致性需要重新审核；历史简写若专项复审沿用80分，不影响现行正文准入。
 
 
 ## 专项规划（现行，旧版本见Git历史）

@@ -1,0 +1,13 @@
+---
+name: novel-volume-writing
+description: 撰写或按授权修订全书卷纲、单卷卷纲；不负责正式审核
+---
+
+# novel-volume-writing
+
+先读取项目 AGENTS.md、novel.project.json（存在时）及[公共创作裁决](../chinese-novelist/shared-policy.md)；只加载本任务需要的权威材料。不得覆盖作者锁定事实或扩大授权。
+再读取[规划共享规范](../chinese-novelist/shared-planning.md)和[多轴命运交织写作法](../chinese-novelist/references/guides/multi-axis-destiny-writing.md)的对应部分。
+加载[deep-plot-volume-guide.md](../chinese-novelist/references/guides/deep-plot-volume-guide.md)、[webnovel-hook-design.md](../chinese-novelist/references/guides/webnovel-hook-design.md)、[narrative-causality-reader.md](../chinese-novelist/references/guides/narrative-causality-reader.md)按需执行。
+1. 以确认总纲、人物小传、世界观、相邻卷结果和作者锁定事件为依据；全书卷纲在一份文件中维护。
+2. 设计卷首具体强钩子（第1章启动、前3章行动与后果）、独立故事目标、对手与冲突升级、人物选择、阶段胜利和成长回报、高潮、伏笔及下一卷期待；优先好看，去重复救援、程序化与防御性补丁。
+3. 以章段概述关键事件，不锁死无必要的每章细节；对重大事件做反刻意净收益检查。输出本卷细纲、关键跨卷承接、实际改动的下游影响清单。不得伪造审核通过；转 [卷纲审核](../novel-volume-review/SKILL.md)，正式通过才可写章纲。正式写入或完成审核后联动 [进度台账](../novel-progress-ledger/SKILL.md)；用户明确只读时不写入。
