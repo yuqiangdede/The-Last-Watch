@@ -8,3 +8,7 @@ description: 正式正文审核、去AI味、防御性写作、复审及授权�
 先读取项目 AGENTS.md、novel.project.json（存在时）及[公共创作裁决](../chinese-novelist/shared-policy.md)；只加载本任务需要的权威材料。不得覆盖作者锁定事实或扩大授权。
 加载[统一审核与证据规则](../chinese-novelist/shared-review.md)、[上游一致性硬门禁](../chinese-novelist/references/guides/stage-consistency-gate.md)。每轮从当前原稿和权威材料重新取证，不沿用旧分。
 加载[正文默认执行模板](../chinese-novelist/references/guides/chapter-review-default.md)、[review-prompt-04-chapter-prose.md](../chinese-novelist/references/guides/review-prompt-04-chapter-prose.md)、[唯一七维质量协议](../chinese-novelist/references/guides/review-core.md)、[AI味37项原表](../chinese-novelist/references/guides/ai-style-37-checks.md)、[防御性写作专项](../chinese-novelist/references/guides/defensive-writing-review.md)、[change-benefit-gate.md](../chinese-novelist/references/guides/change-benefit-gate.md)。**AI味与防御性写作是最高审核重点**，逐段逐对白整场核实十类线索、32—37项尤其33，META-01同轮必查；不得以关键词代替语义反证。七维评分、AI味非数值专项、上游一致性、工程结果分开；无真实独立Agent须明示单模型反证。历史G1—G4、朱雀、统计按疑点取证，不重复评分。逐章实读，记录原文、证据、反证、P级、修法与复验；只读按当次要求，其他主动正文审核按原协议最多五次正收益修改，重大剧情变更交作者。对比有效章纲而非历史简写，核验实际MD/TXT/合订本（适用时）与终审记录。通过后调用 [动态记忆维护](../novel-memory-maintenance/SKILL.md)。正式写入或完成审核后联动 [进度台账](../novel-progress-ledger/SKILL.md)；用户明确只读时不写入。
+
+## 每章修辞检查（作者2026-12-01确认）
+
+每章逐段检查修辞和景物措辞。禁止牵强比喻、刻意拟人、无用的物件或身体部位量比，以及需要读者反推意思的生硬搭配，例如“弯拐得很死”“裸岩被风刮得发亮”“拇指粗的冰柱”。先用人物当场能看见、听见、摸到的事实写清位置、动作或变化；形状、大小和修饰只在影响行动、辨认或人物声口时详写。人物对证物的合理类比和真实口语按语义判断。已写章逐章查同类问题，发现即最小改写，再连读上下文核对感官因果与篇幅。并入原37项中的3、35、36、37项，记录原句、改法和复验。
