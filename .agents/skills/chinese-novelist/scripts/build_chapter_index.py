@@ -16,8 +16,8 @@ NUMERALS = [
 
 HEADER = """# 《{title}》章节规划总表（自动生成索引）
 
-> **只读生成文件，严禁手改。** 逐章规划来源：`03-剧情/章大纲/第NN卷.md`（第07—10卷另有 `第NN卷-新版.md`）；卷级导航：`03-剧情/卷纲/卷大纲.md`。
-> 工作流：卷大纲 → 章大纲 → 简写 → 正文。
+> **只读生成文件，严禁手改。** 逐章规划来源：`03-剧情/章大纲/`；卷级导航：`03-剧情/卷纲/卷大纲.md`。
+> 现行章号按卷定位，历史表格式章纲沿用其源文件编号。审核状态见《创作阶段进度》。
 > 更新命令：python .agents/skills/chinese-novelist/scripts/build_chapter_index.py --project-dir .
 > 检查漂移：同一命令附加 --check。
 > 标为暂停使用的旧章纲不输出章节与旧编号，待新版章纲就绪后重新生成。
@@ -40,7 +40,6 @@ def project_title(root: Path) -> str:
 
 
 def volume_files(folder: Path):
-    result = []
     candidates = {}
     for path in folder.glob("第*卷*.md"):
         m = re.fullmatch(r"第(\d+)卷(-新版)?\.md", path.name)
@@ -49,6 +48,37 @@ def volume_files(folder: Path):
             if number not in candidates or m.group(2) == "-新版":
                 candidates[number] = path
     return sorted(candidates.items())
+
+
+def section_rows(content: str, path: Path):
+    sections = re.split(r"(?m)^(#{1,3}) (.+)$", content)
+    rows = []
+    numbered = 0
+    for level, heading, body in zip(sections[1::3], sections[2::3], sections[3::3]):
+        if level != "###":
+            continue
+        chapter = re.fullmatch(r"第(\d{3})章 (.+)", heading)
+        interlude = re.fullmatch(r"(插章·.+)（第(\d{3})章后）", heading)
+        if chapter:
+            position, name = chapter.groups()
+            numbered += 1
+            if int(position) != numbered:
+                raise ValueError(f"卷内章号不连续：{path}: {heading}")
+            number = f"第{position}章"
+        elif interlude:
+            name, position = interlude.groups()
+            if int(position) != numbered or not numbered:
+                raise ValueError(f"插章位置与标题不一致：{path}: {heading}")
+            number = f"第{position}章后插章（不编号）"
+        elif heading.startswith("插章·") or re.match(r"第\d+章", heading):
+            raise ValueError(f"无法识别篇目标题：{path}: {heading}")
+        else:
+            continue
+        brief = " ".join(line.strip() for line in body.splitlines() if line.strip())
+        if not brief:
+            raise ValueError(f"篇目概要为空：{path}: {heading}")
+        rows.append((number, name, brief, "—", "—"))
+    return rows
 
 
 def build(root: Path) -> str:
@@ -79,6 +109,16 @@ def build(root: Path) -> str:
         title = re.search(r"^# .*?：(.+)$", content, re.M)
         if not title:
             raise ValueError(f"卷文件缺少标题：{path}")
+        sections = section_rows(content, path)
+        if sections:
+            count = sum("后插章" not in row[0] for row in sections)
+            out.append(f"\n## 第{numeral}卷：{title.group(1)}（{count}）\n")
+            out.extend(
+                "| 第" + numeral + "卷 | "
+                + " | ".join(field.replace("|", r"\|") for field in row) + " |"
+                for row in sections
+            )
+            continue
         count_match = re.search(r"^- 编号章节数：(?:\*\*)?(?:拟定)?(\d+|待定)", content, re.M)
         expected = int(count_match.group(1)) if count_match and count_match.group(1).isdigit() else None
         rows = []
