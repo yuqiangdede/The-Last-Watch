@@ -7,7 +7,7 @@ description: 按已通过章纲撰写正式正文、续写、插章；自然表�
 
 先读取项目 AGENTS.md、novel.project.json（存在时）及[公共创作裁决](../chinese-novelist/shared-policy.md)；只加载本任务需要的权威材料。不得覆盖作者锁定事实或扩大授权。
 **先执行**[stage-entry-gate.md](../chinese-novelist/references/guides/stage-entry-gate.md)核实对应章纲当前版本正式通过。加载[正文共享写作规范](../chinese-novelist/shared-prose.md)、[phase3-writing.md](../chinese-novelist/references/flows/phase3-writing.md)、[面向读者的写作要求](../chinese-novelist/references/guides/reader-oriented-prose.md)、[防御性写作专项](../chinese-novelist/references/guides/defensive-writing-review.md)；必要时加载[webnovel-writer-v8-adapter.md](../chinese-novelist/references/flows/webnovel-writer-v8-adapter.md)、[chapter-guide.md](../chinese-novelist/references/guides/chapter-guide.md)、[dialogue-writing.md](../chinese-novelist/references/guides/dialogue-writing.md)。按项目 JIT 读取人物、事实、章纲、文风及前章，不通读全工程。另从 `05-写作计划/创作阶段进度.md` 查找目标卷冻结后转交的正文写作注意事项；第一卷读取 `05-写作计划/第一卷章纲下游影响.md` 的作者冻结确认与正文写作注意事项。此类P2为正文表现提示，不是新增准入门禁，不自动解冻章纲或添加补丁剧情。
-写自然完整的小说场景，用人物欲望、行动、对话和环境承载叙事；不写审稿语言、免责辩解、道德自证、程序化补丁。保留真实反驳、缺点、留白和必要风险。章纲允许合理扩写，禁止改变核心事件和作者锁定命运；既有正文重写需授权。区分候选事实与既定事实，候选稿不入正式账本。按项目篇幅约束起草，完整初稿完成后必须逐篇自动执行[初稿完成后的自动编辑润色](../chinese-novelist/shared-prose.md#初稿完成后的自动编辑润色作者2026-11-30确认强制一遍)一遍，以完整润色稿作为待审版本，再转 [正文审核](../novel-prose-review/SKILL.md)，审核、工程验收后才定稿交付。正式写入或完成审核后联动 [进度台账](../novel-progress-ledger/SKILL.md)；用户明确只读时不写入。
+写自然完整的小说场景，用人物欲望、行动、对话和环境承载叙事；不写审稿语言、免责辩解、道德自证、程序化补丁。保留真实反驳、缺点、留白和必要风险。章纲允许合理扩写，禁止改变核心事件和作者锁定命运；既有正文重写需授权。区分候选事实与既定事实，候选稿不入正式账本。按项目建议篇幅起草，不将建议区间视为定额；本书不设硬性最低字数，禁止为凑字数注水，完整初稿完成后必须逐篇自动执行[初稿完成后的自动编辑润色](../chinese-novelist/shared-prose.md#初稿完成后的自动编辑润色作者2026-11-30确认强制一遍)一遍，以完整润色稿作为待审版本，再转 [正文审核](../novel-prose-review/SKILL.md)，审核、工程验收后才定稿交付。正式写入或完成审核后联动 [进度台账](../novel-progress-ledger/SKILL.md)；用户明确只读时不写入。
 
 ## 每章修辞检查（作者2026-12-01确认）
 

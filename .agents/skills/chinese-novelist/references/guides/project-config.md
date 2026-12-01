@@ -29,7 +29,7 @@
 ## 字段与行为
 
 - `writing.brief_target_han`：历史简写专项维护的目标字数（兼容字段；非新写作前置、非语言 AIGC 审查阈值）。
-- `writing.chapter_min_han` / `chapter_max_han`：编号章正文汉字数下限/建议上限，由 `scan_chapter.py`、`scan_ai_tone.py`、`verify_chapter_consistency.py`、`check_chapter_wordcount.py` 调用统一模块读取。
+- `writing.chapter_min_han`：硬性最低汉字数，设为 `0` 即关闭最低字数门禁；`writing.chapter_max_han` 为建议上限，超过仅提示偏长，不阻断。建议区间不用于自动扩写、拆章或质量扣分。
 - `writing.interlude_unbounded`：为 true 时，名字包含“插章”的独立插章默认不受字数上下限约束；命令行显式指定仍覆盖自动豁免。
 - `writing.author_approval_required`：是否要求逐章作者审批，由各小说项目自行决定；正文写作遵循该项目的流程与审批授权。重大设定或剧情调整仍按作者授权边界处理。
 - `review.travel_location_terms` / `instant_travel_terms`：位移合理性扫描只对同章同时出现的地名/路程词、瞬时位移词给出**人工复核候选**；不基于关键词自动断言物理错误。地名应存当前项目，不写在通用脚本。
