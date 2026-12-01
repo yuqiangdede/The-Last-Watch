@@ -42,6 +42,20 @@ class ConfigTests(unittest.TestCase):
         self.assertEqual(chapter_limits(interlude), (0, 0))
         self.assertEqual(chapter_limits(interlude, min_words=10), (10, 0))
 
+    def test_zero_minimum_disables_length_gate(self):
+        self.write_config(chapter_min_han=0, chapter_max_han=6000)
+        self.assertEqual(chapter_limits(self.chapter), (0, 6000))
+        script = str(SCRIPT_DIR / "check_chapter_wordcount.py")
+        for args in ([str(self.chapter)], ["--all", str(self.chapter.parent)]):
+            result = subprocess.run([sys.executable, script, *args, "--json"],
+                                    text=True, encoding="utf-8", capture_output=True)
+            self.assertEqual(result.returncode, 0, result.stderr)
+            self.assertEqual(json.loads(result.stdout)["summary"]["minWords"], 0)
+            self.assertEqual(json.loads(result.stdout)["summary"]["failed"], 0)
+        result = subprocess.run([sys.executable, script, str(self.chapter), "3000", "--json"],
+                                text=True, encoding="utf-8", capture_output=True)
+        self.assertEqual(result.returncode, 1, result.stderr)
+
     def test_invalid_config_blocks(self):
         self.write_config(chapter_min_han=6000)
         with self.assertRaises(ValueError):

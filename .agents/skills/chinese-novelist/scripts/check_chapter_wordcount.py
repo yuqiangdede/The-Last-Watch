@@ -83,6 +83,8 @@ def check_chapter(file_path: str, min_words: int = None) -> dict:
     message = f'字数: {word_count}' + (
         f' (✓ 达标)' if word_count >= min_words else f' (✗ 不足，需要至少 {min_words} 字)'
     )
+    if min_words == 0:
+        message = f'字数: {word_count}（不设硬性最低字数，仅统计）'
 
     return {
         'file': str(path),
@@ -99,7 +101,7 @@ def chapter_sort_key(path: Path):
     return (int(m.group(1)) if m else 9999, path.name)
 
 
-def check_all_chapters(directory: str, pattern: str = '第*.md', min_words: int = 3000):
+def check_all_chapters(directory: str, pattern: str = '第*.md', min_words: int = None):
     """检查目录下所有符合模式的章节文件，返回 (results, error_message)"""
     dir_path = Path(directory)
     if not dir_path.exists():
@@ -155,12 +157,7 @@ def print_results(results: list, min_words: int = 3000):
     print('-' * 60)
 
     if failed > 0:
-        print(f'\n⚠️  有 {failed} 章内容不足 {min_words} 字，建议使用扩充技巧:')
-        print('   - 添加细节描写（环境、心理、动作）')
-        print('   - 增加对话场景')
-        print('   - 扩展人物内心活动')
-        print('   - 补充背景故事')
-        print(f'\n   参考: references/content-expansion.md')
+        print(f'\n⚠️ 有 {failed} 章未达到已启用的最低字数；先复核项目配置及叙事完整性，禁止为字数注水。')
 
 
 def main():
@@ -179,7 +176,7 @@ def main():
         except ValueError:
             emit_error(f'最小字数必须是整数，收到 "{raw}"')
 
-    min_words = 3000
+    min_words = None
 
     if not args:
         if as_json:
