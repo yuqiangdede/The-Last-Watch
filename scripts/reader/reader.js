@@ -110,9 +110,11 @@ async function show() {
     const text = await response.text();
     if (currentRequest !== request) return;
     render(text, group === 'prose');
-    audio.src = 'audio/' + item.id + '.mp3?v=' + item.revision;
-    updateSpeed();
-    listen.hidden = false;
+    if (item.hasAudio) {
+      audio.src = 'audio/' + item.id + '.mp3?v=' + item.revision;
+      updateSpeed();
+      listen.hidden = false;
+    }
     if (items[index - 1]) pagination.append(catalogButton(group === 'prose' ? '上一章' : '上一卷', () => link(group, items[index - 1].id)));
     if (items[index + 1]) pagination.append(catalogButton(group === 'prose' ? '下一章' : '下一卷', () => link(group, items[index + 1].id)));
   } catch {

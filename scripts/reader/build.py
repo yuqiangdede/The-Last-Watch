@@ -1,36 +1,43 @@
-"""Export the current novel and prepare its static Pages audio."""
-from concurrent.futures import ThreadPoolExecutor
+"""Export the current novel and retain matching audio from the original site."""
 from pathlib import Path
-from urllib.error import URLError
-from urllib.request import urlopen
 import hashlib
 import json
-import os
 import re
 import shutil
-import subprocess
 import sys
-import tempfile
 
 SCRIPT = Path(__file__).resolve().parent
 ROOT = SCRIPT.parents[1]
-LIVE = os.environ.get("READER_LIVE_URL", "").rstrip("/")
 
 
 def source(path):
     return path.read_text(encoding="utf-8-sig")
 
 
-def export(destination):
+def export(destination, legacy):
     texts = destination / "texts"
     texts.mkdir()
+    audio = destination / "audio"
+    audio.mkdir()
     catalog = {"prose": [], "volumes": [], "chapters": []}
 
     def add(group, key, title, body):
         content = (body.strip() + "\n").encode("utf-8")
         revision = hashlib.sha256(content).hexdigest()[:16]
-        catalog[group].append({"id": key, "title": title, "revision": revision})
+        previous_text = legacy / "texts" / f"{key}.txt"
+        previous_audio = legacy / "audio" / f"{key}.mp3"
+        has_audio = (
+            previous_text.is_file()
+            and previous_audio.is_file()
+            and source(previous_text).encode("utf-8") == content
+        )
+        if has_audio:
+            shutil.copyfile(previous_audio, audio / previous_audio.name)
+        catalog[group].append({
+            "id": key, "title": title, "revision": revision, "hasAudio": has_audio,
+        })
         (texts / f"{key}.txt").write_bytes(content)
+
 
     plot = ROOT / "03-剧情"
     plan = source(plot / "卷纲/卷大纲.md").split("## 各卷章段规划", 1)[1].split("## 维护准则", 1)[0]
@@ -66,63 +73,10 @@ def export(destination):
     for name in ("index.html", "reader.css", "reader.js"):
         shutil.copyfile(SCRIPT / name, destination / name)
     (destination / ".nojekyll").touch()
-    return sorted(texts.glob("*.txt"))
-
-
-def narration(text):
-    text = re.sub(r"(?m)^\s*\|(?:\s*:?-+:?\s*\|)+\s*$|^\s*-{3,}\s*$", "", text)
-    text = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", text)
-    text = re.sub(r"(?m)^\s*(?:#{1,6}|>|[-*]) +", "", text)
-    text = re.sub(r"[*\x60]", "", text).replace("|", "，")
-    return "\n".join(line.strip() for line in text.splitlines() if line.strip())
-
-
-def reuse(text_path, target, text):
-    if not LIVE:
-        return False
-    try:
-        with urlopen(f"{LIVE}/texts/{text_path.name}", timeout=15) as response:
-            if response.read().decode("utf-8").replace("\r\n", "\n") != text:
-                return False
-        with urlopen(f"{LIVE}/audio/{target.name}", timeout=30) as response:
-            if not response.headers.get_content_type().startswith("audio/"):
-                return False
-            target.write_bytes(response.read())
-        if target.stat().st_size > 1000:
-            return True
-    except (OSError, URLError, UnicodeError):
-        pass
-    return False
-
-
-def build_audio(text_path, directory, voice):
-    text = source(text_path)
-    target = directory / f"{text_path.stem}.mp3"
-    if reuse(text_path, target, text):
-        print(f"Reused {target.name}", flush=True)
-        return
-    with tempfile.TemporaryDirectory() as temp:
-        wave = Path(temp) / "speech.wav"
-        subprocess.run(
-            [sys.executable, "-X", "utf8", "-m", "piper", "--model", str(voice), "--output_file", str(wave)],
-            input=narration(text), encoding="utf-8", check=True,
-        )
-        subprocess.run(
-            ["ffmpeg", "-nostdin", "-loglevel", "error", "-y", "-i", str(wave),
-             "-ac", "1", "-ar", "24000", "-c:a", "libmp3lame", "-b:a", "24k", str(target)],
-            check=True,
-        )
-    if target.stat().st_size <= 1000:
-        raise ValueError(f"Invalid audio: {target}")
-    print(f"Generated {target.name}", flush=True)
+    print(f"Exported {sum(map(len, catalog.values()))} texts and retained {len(list(audio.glob('*.mp3')))} existing tracks.")
 
 
 if __name__ == "__main__":
-    destination, voice = map(Path, sys.argv[1:])
+    destination, legacy = map(Path, sys.argv[1:])
     destination.mkdir()
-    texts = export(destination)
-    audio = destination / "audio"
-    audio.mkdir()
-    with ThreadPoolExecutor(max_workers=3) as pool:
-        list(pool.map(lambda path: build_audio(path, audio, voice), texts))
-    print(f"Published assets prepared for {len(texts)} entries.")
+    export(destination, legacy)
