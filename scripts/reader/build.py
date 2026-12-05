@@ -52,7 +52,9 @@ def export(destination, legacy):
             heading, _, body = source(outline).partition("\n")
             add("chapters", f"outline-{number:02}", heading.lstrip("# "), body)
         chapters = []
-        for path in (ROOT / "06-正文" / volume).glob("*.md"):
+        compact = ROOT / "06-正文-精简版" / volume
+        prose_source = compact if compact.is_dir() else ROOT / "06-正文" / volume
+        for path in prose_source.glob("*.md"):
             match = re.match(r"^(?:第(\d+)章|插章(\d+))", path.stem)
             if match:
                 chapters.append((int(match[1] or match[2]), bool(match[2]), path))

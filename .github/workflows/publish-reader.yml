@@ -7,6 +7,7 @@ on:
       - '03-剧情/卷纲/卷大纲.md'
       - '03-剧情/章大纲/**'
       - '06-正文/**'
+      - '06-正文-精简版/**'
       - 'scripts/reader/**'
       - '.github/workflows/publish-reader.yml'
   workflow_dispatch:
