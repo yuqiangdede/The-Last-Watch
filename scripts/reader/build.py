@@ -40,7 +40,11 @@ def export(destination, legacy):
 
 
     plot = ROOT / "03-剧情"
-    plan = source(plot / "卷纲/卷大纲.md").split("## 各卷章段规划", 1)[1].split("## 维护准则", 1)[0]
+    outline_text = source(plot / "卷纲/卷大纲.md")
+    plan = re.split(r"^## 各卷(?:现行设计|章段规划)\s*$", outline_text, maxsplit=1, flags=re.M)
+    if len(plan) != 2:
+        raise ValueError("No current volume outline heading")
+    plan = re.split(r"^## ", plan[1], maxsplit=1, flags=re.M)[0]
     volumes = re.split(r"^### (第[一二三四五六七八九十]+卷：[^\n]+)\n", plan, flags=re.M)
     if len(volumes) < 3:
         raise ValueError("No volume sections found")
