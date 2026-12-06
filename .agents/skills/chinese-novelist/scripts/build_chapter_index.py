@@ -20,7 +20,7 @@ HEADER = """# 《{title}》章节规划总表（自动生成索引）
 > 现行章号按卷定位，历史表格式章纲沿用其源文件编号。审核状态见《创作阶段进度》。
 > 更新命令：python .agents/skills/chinese-novelist/scripts/build_chapter_index.py --project-dir .
 > 检查漂移：同一命令附加 --check。
-> 标为暂停使用的旧章纲不输出章节与旧编号，待新版章纲就绪后重新生成。
+> 暂停使用的旧稿及显式候选不输出正式章目；候选只列卷级入口。
 
 | 卷号 | 章号 / 插章位置 | 标题 | 核心事件 / 概要 | 推进目标 | 状态 |
 | --- | --- | --- | --- | --- | --- |"""
@@ -97,6 +97,17 @@ def build(root: Path) -> str:
             out.append("\n> 已删除停用旧稿；需依据现行卷纲重新编写并审核章纲。")
             continue
         content = path.read_text(encoding="utf-8")
+        if "**章纲状态：终局候选（待正式审核）**" in content:
+            title = re.search(r"^# .*?：(.+)$", content, re.M)
+            if not title:
+                raise ValueError(f"候选章纲文件缺少标题：{path}")
+            sections = section_rows(content, path)
+            count = sum("后插章" not in row[0] for row in sections)
+            if not count:
+                raise ValueError(f"候选章纲缺少逐章设计：{path}")
+            out.append(f"\n## 第{numeral}卷：{title.group(1)}（{count}章，候选待审）")
+            out.append(f"\n> 见[分卷章纲](../03-剧情/章大纲/{path.name})；不列入正式章节索引，不授予正文准入。")
+            continue
         if path.stem.endswith("-新版"):
             out.append(f"\n## 第{numeral}卷：新版章纲待审（章数待定）")
             out.append("\n> 已有新版逐章候选，尚未分配全书连续章号；待审核和正式编号后纳入索引。")
