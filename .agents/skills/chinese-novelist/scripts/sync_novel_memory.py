@@ -143,6 +143,11 @@ def extract_character_summary(char_file: Path, project_dir: Path) -> dict:
 
 def compile_views(project_dir: Path) -> dict:
     """从权威源编译生成辅助视图：辅助文件/03-文风基准.md, 辅助文件/99-章节摘要.md"""
+    plan_path = project_dir / "辅助文件/02-写作计划.json"
+    if plan_path.is_file():
+        plan = json.loads(plan_path.read_text(encoding="utf-8"))
+        if plan.get("compatibilityOnly") is True:
+            return {"status": "skipped_compatibility_only", "compiled_characters": 0}
     char_dir = project_dir / "02-人物"
     summary_list = []
 
@@ -464,7 +469,10 @@ def main():
     else:
         if "compile" in result:
             comp = result['compile']
-            print(f"✅ 兼容视图编译完成，处理人物主档: {comp['compiled_characters']} 个 (主角: {comp.get('protagonists', 0)}, 配角: {comp.get('supporting', 0)}, 辅助角色: {comp.get('auxiliary', 0)})")
+            if comp.get("status") == "skipped_compatibility_only":
+                print("兼容入口仅作导航，未重建旧视图。")
+            else:
+                print(f"✅ 兼容视图编译完成，处理人物主档: {comp['compiled_characters']} 个 (主角: {comp.get('protagonists', 0)}, 配角: {comp.get('supporting', 0)}, 辅助角色: {comp.get('auxiliary', 0)})")
         if "conflicts" in result:
             conf = result["conflicts"]
             if conf["status"] == "pass":

@@ -17,7 +17,7 @@ class SettingMaintenanceTests(unittest.TestCase):
         self.tmp = tempfile.TemporaryDirectory()
         self.root = Path(self.tmp.name)
         self.put("03-剧情/全书主线.md", "# 主线\n> 最后修订时间：2026-01-01 09:00:00 +08:00\n")
-        self.put("03-剧情/卷大纲.md", "# 卷纲\n[第一卷](章大纲/第01卷.md)\n[第二卷](章大纲/第02卷.md)\n")
+        self.put("03-剧情/卷纲/卷大纲.md", "# 卷纲\n[第一卷](../章大纲/第01卷.md)\n[第二卷](../章大纲/第02卷.md)\n")
         self.put("03-剧情/章大纲/第01卷.md", "# 第一卷\n- 编号章节数：2章\n| 第001章 | 标题 | 情节 | 状态 |\n| 第002章 | 标题 | 情节 | 状态 |\n")
         self.put("03-剧情/章大纲/第02卷.md", "# 第二卷\n- 编号章节数：1章\n| **003 / 001** | 标题 | 情节 | 结果 | 关联 | 状态 |\n")
         self.put("06-正文/第一卷/第001章.md", "正文保护\n")
@@ -40,6 +40,18 @@ class SettingMaintenanceTests(unittest.TestCase):
         self.assertEqual(data["summary"]["volumes_read"], 2)
         self.assertEqual(data["summary"]["chapter_rows_recognized"], 3)
         self.assertEqual(data["summary"]["errors"], 0)
+
+    def test_current_heading_format_and_interludes(self):
+        self.put("03-剧情/章大纲/第01卷.md",
+                 "# 第一卷\n- 编号章节数：2\n- 不编号插章：1\n"
+                 "### 第001章 开篇\n故事开始。\n"
+                 "### 插章·对岸（第001章后）\n另一处。\n"
+                 "### 第002章 接续\n故事继续。\n"
+                 "## 本卷总章纲\n整卷概要。\n")
+        result = module.scan(self.root, expected_volumes=2)
+        self.assertEqual(result["summary"]["errors"], 0)
+        self.assertEqual(result["summary"]["chapter_rows_recognized"], 3)
+        self.assertEqual(result["summary"]["interlude_headings_recognized"], 1)
 
     def test_unexpanded_volume_and_plain_numeric_declared_count(self):
         self.put("03-剧情/章大纲/第01卷.md", "# 第一卷\n- 编号章节数：2\n| 第001章 | A | A | A |\n| 第002章 | B | B | B |\n")

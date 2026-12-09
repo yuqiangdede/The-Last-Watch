@@ -26,6 +26,9 @@ VOLUME_NAV = "03-剧情/卷纲/卷大纲.md"
 MAIN_OUTLINE = "03-剧情/全书主线.md"
 OLD_PATH = re.compile(r"05-写作计划/(?:卷大纲\.md|章大纲/第\d{1,2}卷\.md)")
 LINK = re.compile(r"(?<!!)\[[^\]]+\]\(([^)]+)\)")
+CHAPTER_HEADING = re.compile(r"^###\s+第(\d{3})章\s+\S")
+INSERT_HEADING = re.compile(r"^###\s+插章·.+（第(\d{3})章后）\s*$")
+INSERT_COUNT = re.compile(r"^[-*]\s*不编号插章[：:]\s*(\d+)\s*$", re.M)
 CHAPTER_OLD = re.compile(r"^\|\s*第(\d+)章\s*\|")
 CHAPTER_NEW = re.compile(r"^\|\s*\*\*(\d{3})\s*/\s*\d{3}\*\*\s*\|")
 COUNT = re.compile(r"^[-*]\s*编号章节数\s*[:：]\s*(.+)$", re.M)
@@ -90,7 +93,7 @@ def parse_chapters(content: str) -> tuple[list[tuple[int, int]], list[int]]:
             continue
         if new_outline and in_chapters and line.startswith("## "):
             in_chapters = False
-        match = CHAPTER_OLD.match(line) or CHAPTER_NEW.match(line)
+        match = CHAPTER_HEADING.match(line) or CHAPTER_OLD.match(line) or CHAPTER_NEW.match(line)
         if new_outline and in_chapters:
             match = match or re.match(r"^(\d+)\.\s+\*\*", line)
         if match:
@@ -183,20 +186,25 @@ def scan(root: Path, expected_volumes: int | None = None, terms: list[str] | Non
             continue
         rows, duplicates = parse_chapters(content)
         expected = planned_count(content)
+        insert_count = sum(INSERT_HEADING.match(line) is not None for line in content.splitlines())
+        declared_inserts = INSERT_COUNT.search(content)
+        if declared_inserts and any(CHAPTER_HEADING.match(line) for line in content.splitlines()) and insert_count != int(declared_inserts[1]):
+            issues.append({"severity": "error", "code": "INSERT_COUNT_MISMATCH", "path": relative(path, root),
+                           "volume": vol, "message": f"声明{declared_inserts[1]}插章，识别{insert_count}篇"})
         for number in duplicates:
             issues.append({"severity": "error", "code": "DUPLICATE_CHAPTER", "path": relative(path, root),
                            "volume": vol, "message": f"重复编号章节：{number}"})
         if expected is not None and rows and len(rows) != expected:
             issues.append({"severity": "error", "code": "CHAPTER_COUNT_MISMATCH", "path": relative(path, root),
-                           "volume": vol, "message": f"声明{expected}章，表格识别{len(rows)}章；需核对章纲格式"})
+                           "volume": vol, "message": f"声明{expected}章，实际识别{len(rows)}章；需核对章纲格式"})
         if not rows:
             issues.append({"severity": "info", "code": "PLANNED_NOT_SPLIT", "path": relative(path, root),
-                           "volume": vol, "message": f"未识别逐章表格；声明章数为{expected if expected is not None else '待定'}，该卷不算已完成逐章审阅"})
+                           "volume": vol, "message": f"未识别逐章标题或表格；声明章数为{expected if expected is not None else '待定'}，该卷不算已完成逐章审阅"})
         if nav_numbers and vol not in nav_numbers:
             issues.append({"severity": "candidate", "code": "MISSING_NAV_LINK", "path": VOLUME_NAV,
                            "volume": vol, "message": "卷纲导航未链接此卷章纲"})
         volume_records.append({"volume": vol, "path": relative(path, root), "status": "read",
-                               "declared_count": expected, "recognized_chapters": len(rows),
+                               "declared_count": expected, "recognized_chapters": len(rows), "recognized_interludes": insert_count,
                                "chapter_ids": [n for n, _ in rows]})
 
     for path in files:
@@ -239,7 +247,8 @@ def scan(root: Path, expected_volumes: int | None = None, terms: list[str] | Non
                     "volumes_read": sum(v["status"] == "read" for v in volume_records),
                     "volumes_with_chapters": sum(v.get("recognized_chapters", 0) > 0 for v in volume_records),
                     "volumes_unexpanded": sum(v["status"] == "read" and v.get("recognized_chapters", 0) == 0 for v in volume_records),
-                    "chapter_rows_recognized": sum(v.get("recognized_chapters", 0) for v in volume_records)},
+                    "chapter_rows_recognized": sum(v.get("recognized_chapters", 0) for v in volume_records),
+                    "interlude_headings_recognized": sum(v.get("recognized_interludes", 0) for v in volume_records)},
         "issues": issues,
         "term_evidence": dict(evidence),
         "limits": ["仅检查结构、路径与指定关键词证据；所有语义冲突须由Agent实读裁决",
@@ -252,7 +261,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--project-dir", default=".")
     parser.add_argument("--expected-volumes", type=int, default=None,
-                        help="强制覆盖1..N卷；《崖边戍卒》应传入20")
+                        help="强制覆盖1..N卷；以该项目现行卷纲为准")
     parser.add_argument("--term", action="append", default=[], help="需逐文件定位的设定/角色/势力关键词；可重复")
     parser.add_argument("--output", help="保存JSON报告（只允许可写的审稿报告路径，不写正文/简写）")
     parser.add_argument("--check", action="store_true", help="发现确定性结构错误时退出码为2")
