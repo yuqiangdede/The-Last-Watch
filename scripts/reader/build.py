@@ -41,11 +41,12 @@ def export(destination, legacy):
 
     plot = ROOT / "03-剧情"
     outline_text = source(plot / "卷纲/卷大纲.md")
-    plan = re.split(r"^## 各卷(?:现行设计|章段规划)\s*$", outline_text, maxsplit=1, flags=re.M)
+    plan = re.split(r"^## 各卷(?:剧情|现行设计|章段规划)\s*$", outline_text, maxsplit=1, flags=re.M)
     if len(plan) != 2:
         raise ValueError("No current volume outline heading")
     plan = re.split(r"^## ", plan[1], maxsplit=1, flags=re.M)[0]
-    volumes = re.split(r"^### (第[一二三四五六七八九十]+卷：[^\n]+)\n", plan, flags=re.M)
+    plan = re.sub(r"^### [^\n]+｜第\d+—\d+卷\n", "", plan, flags=re.M)
+    volumes = re.split(r"^#{3,4} (第[一二三四五六七八九十]+卷：[^\n]+)\n", plan, flags=re.M)
     if len(volumes) < 3:
         raise ValueError("No volume sections found")
     for number, (title, body) in enumerate(zip(volumes[1::2], volumes[2::2]), 1):
@@ -56,8 +57,7 @@ def export(destination, legacy):
             heading, _, body = source(outline).partition("\n")
             add("chapters", f"outline-{number:02}", heading.lstrip("# "), body)
         chapters = []
-        compact = ROOT / "06-正文-精简版" / volume
-        prose_source = compact if compact.is_dir() else ROOT / "06-正文" / volume
+        prose_source = ROOT / "06-正文" / volume
         for path in prose_source.glob("*.md"):
             match = re.match(r"^(?:第(\d+)章|插章(\d+))", path.stem)
             if match:
