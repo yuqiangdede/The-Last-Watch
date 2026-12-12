@@ -3,9 +3,9 @@
   "title": "崖边戍卒",
   "writing": {
     "brief_target_han": 500,
-    "chapter_min_han": 0,
+    "chapter_min_han": 4000,
     "chapter_max_han": 6000,
-    "interlude_unbounded": true,
+    "interlude_unbounded": false,
     "author_approval_required": false
   },
   "review": {
