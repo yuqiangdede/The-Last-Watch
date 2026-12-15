@@ -1,5 +1,7 @@
 # 正文共享写作规范
 
+写作、润色或处理“正文／对白过于简练”时，按[正文实修：追读、对白与叙事质感](references/guides/reader-dialogue-scene-revision.md)落实场景，不增加模板、强制字数或独立评分。
+
 ### 正文七项叙事增强（写作与复核共用）
 
 七项是场景级参考，**非逐段配额或独立评分**，不得借技巧补造经历、物件、心理或剧情。细例见 [章节写作指南](references/guides/chapter-guide.md)。
