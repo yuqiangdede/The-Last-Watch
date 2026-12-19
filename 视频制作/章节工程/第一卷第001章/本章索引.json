@@ -1,0 +1,58 @@
+{
+  "130e330eba0d0f9b10e8": {
+    "path": "章节工程/第一卷第001章/film-music.mp4",
+    "sha256": "a2c595b37a0d4f250545407f981fa104d5fdbafb3db8e8a7b65b8aa221cf6c6c",
+    "bytes": 47229508,
+    "source": "06-正文/第一卷/第001章.md",
+    "status": "字幕纯音乐版",
+    "version": "a2c595b37a0d4f25"
+  },
+  "4024d0918f539767e2fe": {
+    "path": "章节工程/第一卷第001章/sub.srt",
+    "sha256": "867245998f7c0beb80957c90a48be592e2d70e32bdd2f8e6270be81ea53cf6f2",
+    "bytes": 8336,
+    "source": "06-正文/第一卷/第001章.md",
+    "status": "字幕纯音乐版",
+    "version": "867245998f7c0beb"
+  },
+  "cd790252b080d56f2daf": {
+    "path": "章节工程/第一卷第001章/music.wav",
+    "sha256": "42bd6ec071715b4d0b08c61d6a5ae7c7747213e59c981ebe7df897423f97f518",
+    "bytes": 15716044,
+    "source": "06-正文/第一卷/第001章.md",
+    "status": "字幕纯音乐版",
+    "version": "42bd6ec071715b4d"
+  },
+  "8ef24adc6d448e41d000": {
+    "path": "章节工程/第一卷第001章/timeline.json",
+    "sha256": "d7298fcec724c5ddb0710ddc8a7a46698e9855f1ab1a7e284750eda397264c81",
+    "bytes": 12055,
+    "source": "06-正文/第一卷/第001章.md",
+    "status": "字幕纯音乐版",
+    "version": "d7298fcec724c5dd"
+  },
+  "19072f5ac7c839eb6d33": {
+    "path": "章节工程/第一卷第001章/ost/06c20dec78af21ea.flac",
+    "sha256": "dab7a0c72d775204c0cfca37e0300c2a058199ec28c801bb1631376a8b71e0a0",
+    "bytes": 19046362,
+    "source": "06-正文/第一卷/第001章.md",
+    "status": "字幕纯音乐版",
+    "version": "dab7a0c72d775204"
+  },
+  "d09eb80482d8af281664": {
+    "path": "章节工程/第一卷第001章/ost/背坡.wav",
+    "sha256": "c00a61c425e58932f4ccce82b0825189da15757b98fdf0f07a45b3e7a6638f5c",
+    "bytes": 5388044,
+    "source": "06-正文/第一卷/第001章.md",
+    "status": "字幕纯音乐版",
+    "version": "c00a61c425e58932"
+  },
+  "bba314eae8f92b50117c": {
+    "path": "章节工程/第一卷第001章/ost/石牙.wav",
+    "sha256": "e177cdbe0bd507183fd299360e5685424e8f3d222cca27f3a7507835f9df109b",
+    "bytes": 5644044,
+    "source": "06-正文/第一卷/第001章.md",
+    "status": "字幕纯音乐版",
+    "version": "e177cdbe0bd50718"
+  }
+}

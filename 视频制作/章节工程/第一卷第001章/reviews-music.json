@@ -1,0 +1,42 @@
+[
+  {
+    "round": 1,
+    "full": true,
+    "instrumental_listened": true,
+    "sha256": "6dfc1c792b38957b1d2bef087d46aaaa4cbafdf67206f990d6f97825deddbab0",
+    "srt_sha256": "867245998f7c0beb80957c90a48be592e2d70e32bdd2f8e6270be81ea53cf6f2",
+    "scope": "0–327.5 秒，逐秒抽帧及全片解码，完整字幕与原文主线比对",
+    "evidence": [
+      "首轮独立观众复述主线，音乐以二倍速分段全听，原速复听转场和片尾。",
+      "审片.md"
+    ],
+    "severe": [],
+    "important": [],
+    "minor": [
+      "手机小屏姓名较小"
+    ],
+    "fixes": [],
+    "accepted": false
+  },
+  {
+    "round": 2,
+    "full": true,
+    "instrumental_listened": true,
+    "sha256": "a2c595b37a0d4f250545407f981fa104d5fdbafb3db8e8a7b65b8aa221cf6c6c",
+    "srt_sha256": "867245998f7c0beb80957c90a48be592e2d70e32bdd2f8e6270be81ea53cf6f2",
+    "scope": "0–327.5 秒，逐秒抽帧及全片解码，完整字幕与原文主线比对",
+    "evidence": [
+      "独立观众复看全片，252–266 秒两人位置、视线和停步可辨。两轮 AAC 载荷 SHA256 一致。",
+      "审片.md"
+    ],
+    "severe": [],
+    "important": [],
+    "minor": [
+      "手机小屏姓名较小"
+    ],
+    "fixes": [
+      "补岩缝视线、雪滑与双人停步，改时辰提示、木板移开与照片显影"
+    ],
+    "accepted": true
+  }
+]

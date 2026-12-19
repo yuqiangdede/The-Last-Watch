@@ -1,0 +1,14 @@
+{
+  "sha256": "a2c595b37a0d4f250545407f981fa104d5fdbafb3db8e8a7b65b8aa221cf6c6c",
+  "srt_sha256": "867245998f7c0beb80957c90a48be592e2d70e32bdd2f8e6270be81ea53cf6f2",
+  "duration": 327.5,
+  "cues": 83,
+  "streams": [
+    "video",
+    "audio"
+  ],
+  "severe": [],
+  "important": [],
+  "status": "可交付",
+  "rounds": 2
+}

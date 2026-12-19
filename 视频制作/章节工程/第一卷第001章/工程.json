@@ -3,7 +3,23 @@
   "sources": [
     "06-正文/第一卷/第001章.md"
   ],
-  "assets": {},
-  "steps": {},
-  "reviews": []
+  "assets": {
+    "章节工程/第一卷第001章/film-music.mp4": "130e330eba0d0f9b10e8",
+    "章节工程/第一卷第001章/sub.srt": "4024d0918f539767e2fe",
+    "章节工程/第一卷第001章/music.wav": "cd790252b080d56f2daf",
+    "章节工程/第一卷第001章/timeline.json": "8ef24adc6d448e41d000",
+    "章节工程/第一卷第001章/ost/06c20dec78af21ea.flac": "19072f5ac7c839eb6d33",
+    "章节工程/第一卷第001章/ost/背坡.wav": "d09eb80482d8af281664",
+    "章节工程/第一卷第001章/ost/石牙.wav": "bba314eae8f92b50117c"
+  },
+  "steps": {
+    "字幕纯音乐版": "a2c595b37a0d4f250545407f981fa104d5fdbafb3db8e8a7b65b8aa221cf6c6c",
+    "原文": "9b0ff5345696062b73de22131ddc8228617b9949cb2e604019c938e356c1bfa3"
+  },
+  "reviews": [
+    "reviews-music.json",
+    "审片.md"
+  ],
+  "latest": "film-music.mp4",
+  "approved": "film-music.mp4"
 }
