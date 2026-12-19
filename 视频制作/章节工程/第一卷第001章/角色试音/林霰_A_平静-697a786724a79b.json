@@ -1,0 +1,18 @@
+{
+  "id": "林霰_A_平静",
+  "voice": "examples/voice_09.wav",
+  "text": "凭证是我的。我没写过这张纸。",
+  "emotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0.05,
+    0,
+    0.95
+  ],
+  "seed": 1201,
+  "reference_sha256": "8702467b9b3c83a16bead578e131c4388b3ef82aeff861bd336e622a9ae8a511",
+  "sha256": "195bc1ddd6d3227def417ea077f9fb4d569cb9ef8e3c105cffa65a0fc6699866"
+}

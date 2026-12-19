@@ -1,0 +1,18 @@
+{
+  "id": "陈渡_B_激动",
+  "voice": "examples/voice_05.wav",
+  "text": "昨晚来问热水的那个人呢？他要是还在山上呢？",
+  "emotion": [
+    0,
+    0.45,
+    0,
+    0.15,
+    0,
+    0,
+    0.2,
+    0.2
+  ],
+  "seed": 1102,
+  "reference_sha256": "eefb7f4a29a8b36f08d5cc1014ea947dbe9f7bef348f07c40263058e604a98eb",
+  "sha256": "d09e92872641a1d326241fb80b2489039e2a1e819ae146d41213ee75586f3e42"
+}

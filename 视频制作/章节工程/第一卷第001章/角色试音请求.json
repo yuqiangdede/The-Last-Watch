@@ -1,0 +1,10 @@
+[
+  {"id":"陈渡_A_平静","voice":"examples/voice_12.wav","text":"巴老汉死了。马道第二个弯，别让人往上走。","emotion":[0,0,0.08,0,0,0.12,0,0.8],"seed":1101},
+  {"id":"陈渡_B_平静","voice":"examples/voice_05.wav","text":"巴老汉死了。马道第二个弯，别让人往上走。","emotion":[0,0,0.08,0,0,0.12,0,0.8],"seed":1101},
+  {"id":"陈渡_A_激动","voice":"examples/voice_12.wav","text":"昨晚来问热水的那个人呢？他要是还在山上呢？","emotion":[0,0.45,0,0.15,0,0,0.2,0.2],"seed":1102},
+  {"id":"陈渡_B_激动","voice":"examples/voice_05.wav","text":"昨晚来问热水的那个人呢？他要是还在山上呢？","emotion":[0,0.45,0,0.15,0,0,0.2,0.2],"seed":1102},
+  {"id":"林霰_A_平静","voice":"examples/voice_09.wav","text":"凭证是我的。我没写过这张纸。","emotion":[0,0,0,0,0,0.05,0,0.95],"seed":1201},
+  {"id":"林霰_B_平静","voice":"examples/voice_08.wav","text":"凭证是我的。我没写过这张纸。","emotion":[0,0,0,0,0,0.05,0,0.95],"seed":1201},
+  {"id":"林霰_A_激动","voice":"examples/voice_09.wav","text":"别光盯着车了。这个人怎么又上山了？","emotion":[0,0.3,0,0.12,0,0,0.2,0.38],"seed":1202},
+  {"id":"林霰_B_激动","voice":"examples/voice_08.wav","text":"别光盯着车了。这个人怎么又上山了？","emotion":[0,0.3,0,0.12,0,0,0.2,0.38],"seed":1202}
+]

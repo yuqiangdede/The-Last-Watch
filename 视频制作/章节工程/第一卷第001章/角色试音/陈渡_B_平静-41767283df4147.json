@@ -1,0 +1,18 @@
+{
+  "id": "陈渡_B_平静",
+  "voice": "examples/voice_05.wav",
+  "text": "巴老汉死了。马道第二个弯，别让人往上走。",
+  "emotion": [
+    0,
+    0,
+    0.08,
+    0,
+    0,
+    0.12,
+    0,
+    0.8
+  ],
+  "seed": 1101,
+  "reference_sha256": "eefb7f4a29a8b36f08d5cc1014ea947dbe9f7bef348f07c40263058e604a98eb",
+  "sha256": "dfc145cadb4305938ce8993b73381ff020c70319654305de389db529fe10cabb"
+}

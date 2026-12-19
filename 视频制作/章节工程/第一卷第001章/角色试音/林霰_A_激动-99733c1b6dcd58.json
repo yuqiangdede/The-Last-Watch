@@ -1,0 +1,18 @@
+{
+  "id": "林霰_A_激动",
+  "voice": "examples/voice_09.wav",
+  "text": "别光盯着车了。这个人怎么又上山了？",
+  "emotion": [
+    0,
+    0.3,
+    0,
+    0.12,
+    0,
+    0,
+    0.2,
+    0.38
+  ],
+  "seed": 1202,
+  "reference_sha256": "8702467b9b3c83a16bead578e131c4388b3ef82aeff861bd336e622a9ae8a511",
+  "sha256": "f3bec565ddbefdc0a0dee8b323efb5ab4b252329f5dd6db2a5cda97d5cd200ff"
+}
