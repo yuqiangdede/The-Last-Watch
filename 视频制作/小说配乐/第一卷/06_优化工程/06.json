@@ -1,0 +1,19 @@
+{
+  "file": "06_第003章_BGM02_穿绳.flac",
+  "source": "第003章 七折岩夺哨_配乐/BGM/BGM02_穿绳_23.flac",
+  "source_sha256": "e8f119c458e13bbe0f053e18b90574de0194b00d8b923b5bc732f2cb65e461a3",
+  "actions": [
+    [
+      "dip",
+      24,
+      28,
+      -3,
+      1.5
+    ]
+  ],
+  "gain_db": -5.5,
+  "LUFS": -22.0,
+  "dBTP": -7.9,
+  "seconds": 47.28,
+  "sha256": "6e3e7db4176c28a4b9225bc20ddbd09cf66d7ea27fc6d883372d0e0b654e6bd2"
+}

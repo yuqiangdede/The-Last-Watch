@@ -1,0 +1,19 @@
+{
+  "file": "01_第001章_BGM01_盐粒.flac",
+  "source": "第001章 崖边的凭证_配乐/BGM/BGM01_盐粒_18.flac",
+  "source_sha256": "b4b8a405c1744a463a932799f6020db7e8badb5e7588b0a3dac80be58881bace",
+  "actions": [
+    [
+      "dip",
+      24,
+      43,
+      -2.5,
+      2
+    ]
+  ],
+  "gain_db": -3.9,
+  "LUFS": -22.0,
+  "dBTP": -6.8,
+  "seconds": 57.88,
+  "sha256": "9aecf24ad31911c66a5836d5e5fd12b4912e0d28f0cbdcd0f87e9cb2aad17dff"
+}

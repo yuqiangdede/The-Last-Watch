@@ -1,0 +1,18 @@
+{
+  "chapter": "第005章 黑梁的雨",
+  "source": "06-正文/第一卷/第005章.md",
+  "style": "山地边防室内乐，D小调下行二度，稀疏低弦，给对白留白",
+  "cues": [
+    {
+      "id": "BGM01",
+      "title": "纸车遇雨",
+      "range": "第1段「赢下巡道那天下午，第一辆」至第22段「头已经打着灯找地方停了。」",
+      "plot": "巡道刚交到手，纸车就在雨里赶路",
+      "emotion": "雨脚由密转疏，纸车行进时保持克制，收尾让出喊声",
+      "instruments": "独奏毡琴",
+      "duration": 67,
+      "caption": "Solo felt piano nocturne in D minor, 72 BPM. Clean close studio recording of piano alone. Soft rolling broken chords like fine rain, descending two note figure in the bass. Slower sparse final phrase, long natural decay. Sparse instrumental background for narration, restrained dynamics."
+    }
+  ],
+  "baseline": "第005章 黑梁的雨_配乐/BGM/BGM01_纸车遇雨_26.flac"
+}

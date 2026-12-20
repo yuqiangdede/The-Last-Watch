@@ -1,0 +1,16 @@
+{
+  "file": "13_第006章_BGM01_借长绳.flac",
+  "source": "第006章 裂隙之下_配乐/BGM/BGM01_借长绳_28.flac",
+  "source_sha256": "8e2e3728fa3f24ee33d58cd6f2f84b2c818bb3863b2542f07917b14737026e05",
+  "actions": [
+    [
+      "in",
+      1.8
+    ]
+  ],
+  "gain_db": -6.0,
+  "LUFS": -22.0,
+  "dBTP": -7.0,
+  "seconds": 71.32,
+  "sha256": "b3ab16fda80d09ac60ac3b3db75d39ffdc820297abc52ac7767c6bcb093d38a4"
+}

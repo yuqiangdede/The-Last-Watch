@@ -1,0 +1,27 @@
+{
+  "file": "20_第009章_BGM02_山獾号的钥匙.flac",
+  "source": "第009章 白汀求援_配乐/BGM/BGM02_山獾号的钥匙_36.flac",
+  "source_sha256": "4d9d9b5fa0a7678e490f8c7b41110b6413b610746afd93c849dbd3bbd61a72af",
+  "actions": [
+    [
+      "high",
+      63,
+      70,
+      -5,
+      2,
+      600
+    ],
+    [
+      "dip",
+      63,
+      70,
+      -2,
+      1
+    ]
+  ],
+  "gain_db": -5.2,
+  "LUFS": -22.0,
+  "dBTP": -5.7,
+  "seconds": 73.96,
+  "sha256": "d7b9598b5d8fe8165062d268bca814fcceabddf89429f5b2e30aee8ab994b038"
+}

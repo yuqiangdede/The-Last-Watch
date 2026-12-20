@@ -1,0 +1,17 @@
+{
+  "file": "16_第007章_BGM02_绷紧的腿.flac",
+  "source": "第007章 界碑前_配乐/BGM/BGM02_绷紧的腿_31.flac",
+  "source_sha256": "2a979d93aaf1240d80d12e486bbcd84b9af1d11a89453574d01815b39305ea3b",
+  "actions": [
+    [
+      "fade",
+      64.8,
+      68.25
+    ]
+  ],
+  "gain_db": -6.0,
+  "LUFS": -22.0,
+  "dBTP": -6.5,
+  "seconds": 68.25,
+  "sha256": "f8dfba1430ea45ec5e442094004dfce994651ec2f000833dcaaec55fe9176209"
+}

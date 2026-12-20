@@ -1,0 +1,30 @@
+[
+  {
+    "id": "BGM02",
+    "cue": {
+      "id": "BGM02",
+      "title": "墙上两双脚",
+      "range": "第73段「“我站这儿也看不见。你上」至第92段「“饼。”」",
+      "plot": "周穗护着两个孩子爬上墙",
+      "emotion": "碎步试探，两个孩子接住后才稍放松",
+      "instruments": "毡琴、低音提琴",
+      "duration": 78,
+      "caption": "Very quiet felt piano chamber miniature, D minor 76 BPM. Tentative low middle register broken chords above faint sustained double bass. Tense delicate steps. A single warm chord of relief very late, trailing off softly. Sparse instrumental background for narration, restrained dynamics."
+    },
+    "item": {
+      "name": "BGM02-4f558f1045",
+      "mode": "纯音乐",
+      "lyrics": "",
+      "duration": 78,
+      "count": 1,
+      "caption": "Instrumental underscore, instruments only. Very quiet felt piano chamber miniature, D minor 76 BPM. Tentative low middle register broken chords above faint sustained double bass. Tense delicate steps. A single warm chord of relief very late, trailing off softly. Sparse instrumental background for narration, restrained dynamics."
+    },
+    "status": "完成",
+    "job": 44,
+    "seed": 1754114030,
+    "file": "BGM02_墙上两双脚_44.flac",
+    "seconds": 77.56,
+    "peak": 0.9178421497344971,
+    "listening": "人声及情绪待试听"
+  }
+]

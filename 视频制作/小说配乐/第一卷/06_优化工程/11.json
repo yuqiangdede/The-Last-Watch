@@ -1,0 +1,32 @@
+{
+  "file": "11_第005章_BGM01_纸车遇雨.flac",
+  "source": "06_优化工程/11_纸车遇雨/BGM/BGM01_纸车遇雨_39.flac",
+  "source_sha256": "643b8d3669cdfb2183927ed41deb2e546865fd0f09dad5c4eee7aa0c1d104531",
+  "actions": [
+    [
+      "high",
+      0,
+      66,
+      -4,
+      1,
+      4100
+    ],
+    [
+      "dip",
+      62,
+      65,
+      -5,
+      1
+    ],
+    [
+      "fade",
+      63,
+      66.55
+    ]
+  ],
+  "gain_db": -6.0,
+  "LUFS": -22.0,
+  "dBTP": -6.9,
+  "seconds": 66.55,
+  "sha256": "67c0c0b8032662ccf1c585381a8868a81be1cdfbee07c90cc415467082ad0228"
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "id": "BGM02",
+    "cue": {
+      "id": "BGM02",
+      "title": "歪枝",
+      "range": "第73段「七折岩响了枪。一声，后来」至第83段「在，才整个身子都走下去。」",
+      "plot": "岑岚听见枪响，在等候后独自踏进雪里",
+      "emotion": "枪声后短促紧张，等候变长，独行前撤拍",
+      "instruments": "弱音低弦、毡琴",
+      "duration": 65,
+      "caption": "D minor chamber tension cue. Start with urgent low viola tremolo and anxious repeated descending seconds. Gradually slow down. Halfway the strings fall silent, leaving a few isolated soft felt piano notes, desolate rubato coda. Sparse instrumental background for narration, restrained dynamics."
+    },
+    "item": {
+      "name": "BGM02-f34bad81a2",
+      "mode": "纯音乐",
+      "lyrics": "",
+      "duration": 65,
+      "count": 1,
+      "caption": "Instrumental underscore, instruments only. D minor chamber tension cue. Start with urgent low viola tremolo and anxious repeated descending seconds. Gradually slow down. Halfway the strings fall silent, leaving a few isolated soft felt piano notes, desolate rubato coda. Sparse instrumental background for narration, restrained dynamics."
+    },
+    "status": "完成",
+    "job": 42,
+    "seed": 1286755274,
+    "file": "BGM02_歪枝_42.flac",
+    "seconds": 65.0,
+    "peak": 0.9474949836730957,
+    "listening": "人声及情绪待试听"
+  }
+]

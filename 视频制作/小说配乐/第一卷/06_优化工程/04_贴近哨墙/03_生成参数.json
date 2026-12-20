@@ -1,0 +1,18 @@
+{
+  "chapter": "第002章 空哨之计",
+  "source": "06-正文/第一卷/第002章.md",
+  "style": "山地边防室内乐，D小调下行二度，稀疏低弦，给对白留白",
+  "cues": [
+    {
+      "id": "BGM02",
+      "title": "贴近哨墙",
+      "range": "第97段「山脊上方响了一下。林霰指」至第115段「话时胡茬都蹭着他的耳朵。」",
+      "plot": "陈渡忍痛赶近，箱中物逐渐可见",
+      "emotion": "贴墙潜行，压住脚步，临近辨认时节拍消散",
+      "instruments": "弱音大提琴、低音提琴",
+      "duration": 72,
+      "caption": "Stealth chamber underscore in D minor, 74 BPM. Hushed muted cellos, irregular soft pizzicato bass under sustained shadows. A small swell halfway then a long decrescendo into isolated low notes. Pianissimo, always furtive. Sparse instrumental background for narration, restrained dynamics."
+    }
+  ],
+  "baseline": "第002章 空哨之计_配乐/BGM/BGM02_贴近哨墙_21.flac"
+}

@@ -1,0 +1,24 @@
+{
+  "file": "10_第004章_BGM02_半边车道.flac",
+  "source": "第004章 抢下巡道_配乐/BGM/BGM02_半边车道_25.flac",
+  "source_sha256": "9c860019445349d88bf408f37cf6749ea88dd0105acfbed2b52bf8bcfd3d9b70",
+  "actions": [
+    [
+      "dip",
+      68,
+      74,
+      -3,
+      2
+    ],
+    [
+      "fade",
+      72,
+      75.45
+    ]
+  ],
+  "gain_db": -5.7,
+  "LUFS": -22.0,
+  "dBTP": -6.0,
+  "seconds": 75.45,
+  "sha256": "29e59685af038eda71cacc41712295a71c9d1fa2b6da18771dd58bda6b090212"
+}

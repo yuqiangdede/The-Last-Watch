@@ -1,0 +1,30 @@
+[
+  {
+    "id": "BGM01",
+    "cue": {
+      "id": "BGM01",
+      "title": "弯下的骑手",
+      "range": "第41段「蹄声急了一阵，到了弯下忽」至第65段「“洞口还有人守吗？”」",
+      "plot": "伤腿骑手挣着报信，陈渡俯身听他说明洞口处境",
+      "emotion": "马步不齐，继而压低，伤者说话时只余低弦",
+      "instruments": "弱音大提琴、低音提琴",
+      "duration": 80,
+      "caption": "Somber slow chamber suspense, D minor 70 BPM. Staggered muted low cello strokes with uneven rests. Gradually lose the beat, sinking to hushed sustained double bass and long pauses in the second half. Clean quiet fading resonance. Sparse instrumental background for narration, restrained dynamics."
+    },
+    "item": {
+      "name": "BGM01-6b39db2347",
+      "mode": "纯音乐",
+      "lyrics": "",
+      "duration": 80,
+      "count": 1,
+      "caption": "Instrumental underscore, instruments only. Somber slow chamber suspense, D minor 70 BPM. Staggered muted low cello strokes with uneven rests. Gradually lose the beat, sinking to hushed sustained double bass and long pauses in the second half. Clean quiet fading resonance. Sparse instrumental background for narration, restrained dynamics."
+    },
+    "status": "完成",
+    "job": 45,
+    "seed": 881059660,
+    "file": "BGM01_弯下的骑手_45.flac",
+    "seconds": 79.36,
+    "peak": 0.9215390682220459,
+    "listening": "人声及情绪待试听"
+  }
+]

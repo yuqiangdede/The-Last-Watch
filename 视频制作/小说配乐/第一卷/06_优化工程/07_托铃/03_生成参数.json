@@ -1,0 +1,18 @@
+{
+  "chapter": "插章·【锐科视角】回程的人",
+  "source": "06-正文/第一卷/插章003-锐科视角-回程的人.md",
+  "style": "山地边防室内乐，D小调下行二度，稀疏低弦，给对白留白",
+  "cues": [
+    {
+      "id": "BGM01",
+      "title": "托铃",
+      "range": "第1段「岑岚伸手托住骡铃，想听清」至第10段「“还在他手里。”」",
+      "plot": "岑岚想辨清老人的喊声",
+      "emotion": "惊惧压在长音下，岑岚停住辨听，尾部渐暗",
+      "instruments": "低音提琴、弱音大提琴",
+      "duration": 60,
+      "caption": "Grave minimalist string elegy in D minor, slow free time. Very low bowed double bass harmonics under muted legato cello, two descending semitones separated by long silences. Dark, still, uneasy and restrained. Dissolve to silence. Sparse instrumental background for narration, restrained dynamics."
+    }
+  ],
+  "baseline": "插章·【锐科视角】回程的人_配乐/BGM/BGM01_托铃_16.flac"
+}

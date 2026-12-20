@@ -1,0 +1,24 @@
+{
+  "file": "05_第003章_BGM01_西缺口.flac",
+  "source": "第003章 七折岩夺哨_配乐/淡出版/BGM01_西缺口_22.flac",
+  "source_sha256": "5bd582061236984bdcff58fbc9721698dcb8ab9ad3c020b3794d63192ba47fde",
+  "actions": [
+    [
+      "dip",
+      34,
+      34.45,
+      -23,
+      0.25
+    ],
+    [
+      "fade",
+      78,
+      84.5
+    ]
+  ],
+  "gain_db": -5.9,
+  "LUFS": -22.0,
+  "dBTP": -6.6,
+  "seconds": 84.5,
+  "sha256": "2ff41cab60f98c0c5e8c871d2311e9d12740ded117bd06a0494faf95d8aeeeeb"
+}

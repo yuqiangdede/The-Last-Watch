@@ -1,0 +1,18 @@
+{
+  "chapter": "第009章 白汀求援",
+  "source": "06-正文/第一卷/第009章.md",
+  "style": "山地边防室内乐，D小调下行二度，稀疏低弦，给对白留白",
+  "cues": [
+    {
+      "id": "BGM01",
+      "title": "弯下的骑手",
+      "range": "第41段「蹄声急了一阵，到了弯下忽」至第65段「“洞口还有人守吗？”」",
+      "plot": "伤腿骑手挣着报信，陈渡俯身听他说明洞口处境",
+      "emotion": "马步不齐，继而压低，伤者说话时只余低弦",
+      "instruments": "弱音大提琴、低音提琴",
+      "duration": 80,
+      "caption": "Somber slow chamber suspense, D minor 70 BPM. Staggered muted low cello strokes with uneven rests. Gradually lose the beat, sinking to hushed sustained double bass and long pauses in the second half. Clean quiet fading resonance. Sparse instrumental background for narration, restrained dynamics."
+    }
+  ],
+  "baseline": "第009章 白汀求援_配乐/BGM/BGM01_弯下的骑手_35.flac"
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "id": "BGM01",
+    "cue": {
+      "id": "BGM01",
+      "title": "纸车遇雨",
+      "range": "第1段「赢下巡道那天下午，第一辆」至第22段「头已经打着灯找地方停了。」",
+      "plot": "巡道刚交到手，纸车就在雨里赶路",
+      "emotion": "雨脚由密转疏，纸车行进时保持克制，收尾让出喊声",
+      "instruments": "独奏毡琴",
+      "duration": 67,
+      "caption": "Solo felt piano nocturne in D minor, 72 BPM. Clean close studio recording of piano alone. Soft rolling broken chords like fine rain, descending two note figure in the bass. Slower sparse final phrase, long natural decay. Sparse instrumental background for narration, restrained dynamics."
+    },
+    "item": {
+      "name": "BGM01-5762495446",
+      "mode": "纯音乐",
+      "lyrics": "",
+      "duration": 67,
+      "count": 1,
+      "caption": "Instrumental underscore, instruments only. Solo felt piano nocturne in D minor, 72 BPM. Clean close studio recording of piano alone. Soft rolling broken chords like fine rain, descending two note figure in the bass. Slower sparse final phrase, long natural decay. Sparse instrumental background for narration, restrained dynamics."
+    },
+    "status": "完成",
+    "job": 39,
+    "seed": 571023664,
+    "file": "BGM01_纸车遇雨_39.flac",
+    "seconds": 66.56,
+    "peak": 0.9039913415908813,
+    "listening": "人声及情绪待试听"
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "file": "02_第001章_BGM02_两针白线.flac",
+  "source": "第001章 崖边的凭证_配乐/BGM/BGM02_两针白线_19.flac",
+  "source_sha256": "a2d8bf0e489525f62d126a6e3502c02be6a93a914fb3096ea2a9557a54c795c2",
+  "actions": [
+    [
+      "high",
+      33.5,
+      41,
+      -5,
+      1.5,
+      850
+    ]
+  ],
+  "gain_db": -6.0,
+  "LUFS": -22.0,
+  "dBTP": -6.0,
+  "seconds": 67.08,
+  "sha256": "290db3aa6f80ad1942ccfab742675460543a1652a531d70dce183e6c0708af3d"
+}

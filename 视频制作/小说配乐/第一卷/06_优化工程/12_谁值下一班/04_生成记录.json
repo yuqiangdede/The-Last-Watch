@@ -1,0 +1,30 @@
+[
+  {
+    "id": "BGM02",
+    "cue": {
+      "id": "BGM02",
+      "title": "谁值下一班",
+      "range": "第73段「他看了看那条空巷子。“她」至第98段「袖子上的水往两人中间滴。」",
+      "plot": "有人打听值岗，陈渡和林霰谈到换班",
+      "emotion": "从猜疑转到担忧，真心话前留出空白",
+      "instruments": "低弦、毡琴",
+      "duration": 73,
+      "caption": "Quiet intimate dramatic score in D minor, 58 BPM. Low muted bowed cello with hesitant soft piano pairs, gradually thinning into exposed stillness. Sincere, worried, restrained. Long pauses between the final low notes. Sparse instrumental background for narration, restrained dynamics."
+    },
+    "item": {
+      "name": "BGM02-85463f7216",
+      "mode": "纯音乐",
+      "lyrics": "",
+      "duration": 73,
+      "count": 1,
+      "caption": "Instrumental underscore, instruments only. Quiet intimate dramatic score in D minor, 58 BPM. Low muted bowed cello with hesitant soft piano pairs, gradually thinning into exposed stillness. Sincere, worried, restrained. Long pauses between the final low notes. Sparse instrumental background for narration, restrained dynamics."
+    },
+    "status": "完成",
+    "job": 43,
+    "seed": 1582931366,
+    "file": "BGM02_谁值下一班_43.flac",
+    "seconds": 72.76,
+    "peak": 0.8899903297424316,
+    "listening": "人声及情绪待试听"
+  }
+]
