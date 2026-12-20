@@ -1,0 +1,25 @@
+{
+  "chapter": "第六卷第004章 我叫乔木",
+  "style": "《崖边戍卒》有声书。单曲保持主音、调式和编制，给对白留出空间。",
+  "cues": [
+    {
+      "id": "BGM03",
+      "title": "头一声",
+      "range": "第六卷第004章 我叫乔木 L229–245「乔木往屋里望了一眼。长桌上」至「乔木笑了：“头一声我听见了。”」",
+      "plot": "乔木留下新牌，工人喊到第二遍他才回头。",
+      "emotion": "别人一直拿死者的家事试他，桌上的新牌能替那些人省许多麻烦。他刚把牌留下，旧牌却又被人举了起来。第一次喊，听众还会担心他没认出自己的名字。多走两步、回头、笑，才知道他舍得让同伴多喊一次。把叫名字的快乐还给一个活人。长桌退远，帘子外有一点小小的淘气。",
+      "genre": "木管谐趣二重奏",
+      "lead": "单簧管",
+      "instruments": "低区单簧管、大管短音",
+      "tonality": "F大调",
+      "duration": 112,
+      "caption": "Instrumental acoustic chamber score in F major throughout, 88 BPM, steady two beat lilt. One warm clarinet and a soft staccato bassoon only. Clear story arc with recognizable repeated chorus. Four bar tentative bassoon prelude, gentle low clarinet states a memorable F A G call twice, hesitant bridge in shorter breaths, lyrical playful high clarinet refrain answered two bars later by bassoon, quiet low interlude, reprise the same joyful refrain in fuller counterpoint, then a short smiling F major cadence with a natural tail. Intimate dynamics, leave room for narration, one ensemble, no modulation, no vocals.",
+      "source": "06-正文/第六卷/第004章.md",
+      "setup": "别人一直拿死者的家事试他，桌上的新牌能替那些人省许多麻烦。他刚把牌留下，旧牌却又被人举了起来。",
+      "thought": "第一次喊，听众还会担心他没认出自己的名字。多走两步、回头、笑，才知道他舍得让同伴多喊一次。把叫名字的快乐还给一个活人。",
+      "atmosphere": "长桌退远，帘子外有一点小小的淘气。",
+      "bpm": 88,
+      "direction": "引子先听低声部，主题模仿第一次叫名字，桥段迟疑，再以二重奏的问答写他回头。高潮再现时给两人说笑留余地，尾声落回主音。"
+    }
+  ]
+}
