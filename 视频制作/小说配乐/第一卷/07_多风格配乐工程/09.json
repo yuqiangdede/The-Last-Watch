@@ -1,0 +1,20 @@
+{
+  "file": "09_第004章_BGM01_雪上划路.flac",
+  "source": "07_多风格配乐工程/05_第004章 抢下巡道_配乐/BGM/BGM01_雪上划路_54.flac",
+  "source_sha256": "e187d49ecf19fdc050891de2da3ebfd4cd5f7662b06a7044a3e6fa2db881b3b8",
+  "actions": [
+    [
+      "high",
+      28,
+      35,
+      -3,
+      1.5,
+      950
+    ]
+  ],
+  "gain_db": -6.0,
+  "LUFS": -22.0,
+  "dBTP": -7.7,
+  "seconds": 47.84,
+  "sha256": "ff86eda9d364fc12504d2d49474e6b537ca21e59dcddd26b7a38691336ea1963"
+}

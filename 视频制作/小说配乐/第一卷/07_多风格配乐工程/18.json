@@ -1,0 +1,22 @@
+{
+  "file": "18_第008章_BGM02_无人取灯.flac",
+  "source": "07_多风格配乐工程/09_第008章 接班的灯_配乐/BGM/BGM02_无人取灯_63.flac",
+  "source_sha256": "f32e74a6aefc1b0c01ee4334d704519590be88ca5984b69d9710bb784a4cbc30",
+  "actions": [
+    [
+      "cross",
+      1,
+      4
+    ],
+    [
+      "fade",
+      40,
+      44
+    ]
+  ],
+  "gain_db": -5.7,
+  "LUFS": -22.0,
+  "dBTP": -6.5,
+  "seconds": 44.0,
+  "sha256": "45b9633a05bb673dd0fcda71166b8e2c21bd0d3eb1ef4ac25b240eb05ed0780a"
+}

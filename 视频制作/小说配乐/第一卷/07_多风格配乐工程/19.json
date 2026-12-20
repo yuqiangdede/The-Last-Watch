@@ -1,0 +1,24 @@
+{
+  "file": "19_第009章_BGM01_弯下的骑手.flac",
+  "source": "07_多风格配乐工程/10_第009章 白汀求援_配乐/BGM/BGM01_弯下的骑手_64.flac",
+  "source_sha256": "2dc630fd12ad88c95bb6b58e9816e612632bf96650e7fee3353c5aee3dbe5e48",
+  "actions": [
+    [
+      "dip",
+      39,
+      49,
+      -2,
+      2
+    ],
+    [
+      "fade",
+      59,
+      64.2
+    ]
+  ],
+  "gain_db": -5.7,
+  "LUFS": -22.0,
+  "dBTP": -6.2,
+  "seconds": 64.2,
+  "sha256": "95b931b10b64ddbd01c7066edb912e515c0a461585caa5509772d0163f7ea95e"
+}

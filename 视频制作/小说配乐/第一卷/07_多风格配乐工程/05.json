@@ -1,0 +1,24 @@
+{
+  "file": "05_第003章_BGM01_西缺口.flac",
+  "source": "07_多风格配乐工程/03_第003章 七折岩夺哨_配乐/BGM/BGM01_西缺口_50.flac",
+  "source_sha256": "4be3c2a30f4b4cffa85f48bc993a0ee662873fba533c254a18bdb42bf2a8b0dc",
+  "actions": [
+    [
+      "dip",
+      33,
+      33.5,
+      -17,
+      0.32
+    ],
+    [
+      "fade",
+      65,
+      69.5
+    ]
+  ],
+  "gain_db": -6.0,
+  "LUFS": -22.0,
+  "dBTP": -6.1,
+  "seconds": 69.5,
+  "sha256": "37522bff89fbbaf2a04fbfee82a4132aa07dcd132c47afe71efa9af2bbdd9e45"
+}

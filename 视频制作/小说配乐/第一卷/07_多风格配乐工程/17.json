@@ -1,0 +1,19 @@
+{
+  "file": "17_第008章_BGM01_坡上一点亮.flac",
+  "source": "07_多风格配乐工程/09_第008章 接班的灯_配乐/BGM/BGM01_坡上一点亮_62.flac",
+  "source_sha256": "ec2020b07f0a0ff8129f169111d901955f3160a86fe2a3f881c39594d3a3f1c0",
+  "actions": [
+    [
+      "dip",
+      29,
+      35,
+      -2,
+      1.5
+    ]
+  ],
+  "gain_db": -5.8,
+  "LUFS": -22.0,
+  "dBTP": -6.5,
+  "seconds": 55.6,
+  "sha256": "0cd8c79cf2db6ca99d217c1a7ef495b11a62fc61993faa327ede49754b0b67d1"
+}

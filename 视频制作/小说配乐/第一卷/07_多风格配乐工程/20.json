@@ -1,0 +1,24 @@
+{
+  "file": "20_第009章_BGM02_山獾号的钥匙.flac",
+  "source": "07_多风格配乐工程/10_第009章 白汀求援_配乐/BGM/BGM02_山獾号的钥匙_65.flac",
+  "source_sha256": "d4f8e2ebdf4c3847e8d6efed3bbb9e9e2fc7aff198d9e0332c82641d77125511",
+  "actions": [
+    [
+      "dip",
+      42,
+      55,
+      -4,
+      2
+    ],
+    [
+      "fade",
+      53,
+      58
+    ]
+  ],
+  "gain_db": -5.1,
+  "LUFS": -22.0,
+  "dBTP": -6.2,
+  "seconds": 57.64,
+  "sha256": "4726efe11c543aa1e7f4490d0408402dab4e73842e27df42b5ede3838aade486"
+}

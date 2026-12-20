@@ -1,0 +1,35 @@
+{
+  "chapter": "第008章 接班的灯",
+  "source": "06-正文/第一卷/第008章.md",
+  "style": "山地边防叙事，围绕人物当下感受，给旁白和关键停顿留空间",
+  "cues": [
+    {
+      "id": "BGM01",
+      "title": "坡上一点亮",
+      "range": "第25段「第二天，天还没亮，去接班」至第43段「来，专为替你站一班岗？”」",
+      "plot": "接班人折返，窗边的人看见山坡灯光",
+      "emotion": "等候到见灯一轮，温暖切分轻托锅巴玩笑，低力度收束",
+      "instruments": "尼龙弦吉他、柔音曼陀林",
+      "duration": 56,
+      "caption": "Fingerstyle pastoral guitar duet in A major pentatonic, 78 BPM. Warm nylon string alternating bass and delicate mandolin harmonics answer in lilting 6/8. Shy smile then slow soft cadence Sparse instrumental underscore, soft dynamics, clean studio sound and quiet ending.",
+      "genre": "原声指弹",
+      "lead": "尼龙弦吉他",
+      "tonality": "A 大调五声",
+      "baseline": "第008章 接班的灯_配乐/BGM/BGM01_坡上一点亮_32.flac"
+    },
+    {
+      "id": "BGM02",
+      "title": "无人取灯",
+      "range": "第137段「“这两个坐不了，得躺着。」至第149段「压着电台。杜衡没再说话。」",
+      "plot": "伤者等车，白汀方向迟迟没有车来",
+      "emotion": "一盏灯从期待转冷，孤音后只余衰响，给沉默留足时间",
+      "instruments": "玻璃琴、柔和电子长音",
+      "duration": 46,
+      "caption": "Glacial ambient miniature in C whole tone C D E F sharp G sharp A sharp. Glass harmonica floats above a faint synthesizer drone. One isolated note dissolves into ten seconds of stillness Sparse instrumental underscore, soft dynamics, clean studio sound and quiet ending.",
+      "genre": "冷调空间音乐",
+      "lead": "玻璃琴",
+      "tonality": "全音音阶 C",
+      "baseline": "第008章 接班的灯_配乐/BGM/BGM02_无人取灯_33.flac"
+    }
+  ]
+}

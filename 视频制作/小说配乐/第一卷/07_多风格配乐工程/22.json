@@ -1,0 +1,32 @@
+{
+  "file": "22_第010章_BGM02_盾沿的缺口.flac",
+  "source": "07_多风格配乐工程/11_第010章 采石场的灯_配乐/BGM/BGM02_盾沿的缺口_67.flac",
+  "source_sha256": "349574c49f38a7df412f3b7ff7b4b0bc78fa71ed5dbf96dd4ef1a914f1fcff7d",
+  "actions": [
+    [
+      "dip",
+      51.5,
+      55,
+      -5,
+      1.5
+    ],
+    [
+      "high",
+      51,
+      68,
+      -4,
+      2,
+      1600
+    ],
+    [
+      "fade",
+      66.7,
+      70
+    ]
+  ],
+  "gain_db": -5.6,
+  "LUFS": -22.0,
+  "dBTP": -6.3,
+  "seconds": 70.0,
+  "sha256": "8790d3c21f33c748165d317b8aadac8acbdff8b41c47da9ef44d7c90397d6a7e"
+}

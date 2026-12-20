@@ -1,0 +1,27 @@
+{
+  "file": "04_第002章_BGM02_贴近哨墙.flac",
+  "source": "06_优化工程/04_贴近哨墙/BGM/BGM02_贴近哨墙_40.flac",
+  "source_sha256": "f9c753c86f107a5f546887cbd4a4dd1f3a6f7b79d1740bf5c43352138b1ab9be",
+  "actions": [
+    [
+      "dip",
+      40,
+      63,
+      -4,
+      3
+    ],
+    [
+      "high",
+      51,
+      64,
+      -5,
+      1.5,
+      650
+    ]
+  ],
+  "gain_db": -3.6,
+  "LUFS": -22.0,
+  "dBTP": -5.5,
+  "seconds": 71.08,
+  "sha256": "4945f738719edc20dd8a5583285bce7d6ec5bdf7ff454b0261e513cd27df5c53"
+}

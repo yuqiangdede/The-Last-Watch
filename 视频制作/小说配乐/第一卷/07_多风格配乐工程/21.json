@@ -1,0 +1,24 @@
+{
+  "file": "21_第010章_BGM01_回望七折岩.flac",
+  "source": "07_多风格配乐工程/11_第010章 采石场的灯_配乐/BGM/BGM01_回望七折岩_66.flac",
+  "source_sha256": "69feef9c4fcbf02ad8ef8c7be4ba35e4d7788e6e1d8709a2e171507176c7b003",
+  "actions": [
+    [
+      "cross",
+      18,
+      24
+    ],
+    [
+      "dip",
+      45,
+      66,
+      -2.5,
+      2.5
+    ]
+  ],
+  "gain_db": -4.1,
+  "LUFS": -22.0,
+  "dBTP": -4.5,
+  "seconds": 77.24,
+  "sha256": "a659896fd2adda5a9fad27f37eb4d1c325c8e97102da47ba2d3e34c12733c5ce"
+}

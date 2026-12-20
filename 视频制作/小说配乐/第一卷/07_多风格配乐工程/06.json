@@ -1,0 +1,26 @@
+{
+  "file": "06_第003章_BGM02_穿绳.flac",
+  "source": "07_多风格配乐工程/03_第003章 七折岩夺哨_配乐/BGM/BGM02_穿绳_51.flac",
+  "source_sha256": "23cb284f91b469386b02cddd88fa0d37740a221a25998c52d7d265a3db366b8f",
+  "actions": [
+    [
+      "dip",
+      10,
+      17,
+      -2,
+      1
+    ],
+    [
+      "dip",
+      30,
+      39,
+      -3,
+      1.5
+    ]
+  ],
+  "gain_db": -4.7,
+  "LUFS": -22.0,
+  "dBTP": -8.8,
+  "seconds": 43.84,
+  "sha256": "460bcfbf7855876b1dabbbbfbde809fc8aae2acdd6d645d6235c6072d202baa0"
+}

@@ -1,0 +1,17 @@
+{
+  "file": "08_插章回程的人_BGM02_歪枝.flac",
+  "source": "07_多风格配乐工程/04_插章·【锐科视角】回程的人_配乐/BGM/BGM02_歪枝_53.flac",
+  "source_sha256": "4b46cb546cd3c2cb86df0efb79816b32fdbe60773695c69314fc93172e8229b0",
+  "actions": [
+    [
+      "fade",
+      35,
+      42
+    ]
+  ],
+  "gain_db": -5.1,
+  "LUFS": -22.0,
+  "dBTP": -6.0,
+  "seconds": 42.0,
+  "sha256": "d6c30217bfdd7fa39f5b579bb1022e2f0852048f834123c7f43b6d17ac55c61e"
+}

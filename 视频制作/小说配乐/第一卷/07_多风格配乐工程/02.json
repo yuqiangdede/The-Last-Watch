@@ -1,0 +1,17 @@
+{
+  "file": "02_第001章_BGM02_两针白线.flac",
+  "source": "07_多风格配乐工程/01_第001章 崖边的凭证_配乐/BGM/BGM02_两针白线_47.flac",
+  "source_sha256": "8cbc5cc032ea40bb035a83ae467fc0844523ad79657d9f21b3e6121c55a3097e",
+  "actions": [
+    [
+      "fade",
+      50,
+      56.95
+    ]
+  ],
+  "gain_db": -5.8,
+  "LUFS": -22.0,
+  "dBTP": -4.6,
+  "seconds": 56.95,
+  "sha256": "b2523a1c1671f65f780a1348887c575aa22342f87ad9e2a287916e39c996dd04"
+}

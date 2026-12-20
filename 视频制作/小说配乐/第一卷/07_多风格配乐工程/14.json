@@ -1,0 +1,24 @@
+{
+  "file": "14_第006章_BGM02_墙上两双脚.flac",
+  "source": "07_多风格配乐工程/07_第006章 裂隙之下_配乐/BGM/BGM02_墙上两双脚_59.flac",
+  "source_sha256": "c7d6960a0698d440a8af4ac33229aa6013eef1bca4f1a131b34efa94fe3d9fed",
+  "actions": [
+    [
+      "dip",
+      26,
+      36,
+      -3,
+      2
+    ],
+    [
+      "fade",
+      54,
+      59
+    ]
+  ],
+  "gain_db": -5.4,
+  "LUFS": -22.0,
+  "dBTP": -6.1,
+  "seconds": 58.16,
+  "sha256": "787bbd5e798bb8d9e914c061e65731d5083998ea9f0bc028b0dce46402f7084d"
+}

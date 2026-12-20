@@ -1,0 +1,25 @@
+{
+  "file": "15_第007章_BGM01_车尾接车头.flac",
+  "source": "07_多风格配乐工程/08_第007章 界碑前_配乐/BGM/BGM01_车尾接车头_60.flac",
+  "source_sha256": "876f647340511c9445c27a7656ca3bbe5c48dcd2ba91c5a95cc2cdd96eb79434",
+  "actions": [
+    [
+      "high",
+      30,
+      50,
+      -6,
+      2,
+      1300
+    ],
+    [
+      "fade",
+      52,
+      56
+    ]
+  ],
+  "gain_db": -5.7,
+  "LUFS": -22.0,
+  "dBTP": -5.8,
+  "seconds": 55.44,
+  "sha256": "061a25d03c8af690a9be6d46a384f29f458c8bcda112c5ee28430e096ce4e2fa"
+}
