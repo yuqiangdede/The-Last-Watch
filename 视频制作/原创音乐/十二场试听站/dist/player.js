@@ -14,10 +14,33 @@ function updateVersion(){
 function changeVersion(v){if(long===v)return;const resume=!a.paused;long=v;updateVersion();select(index,resume)}
 $('original').onclick=()=>changeVersion(false)
 $('extended').onclick=()=>changeVersion(true)
+let objectURL, fetchTrack, requestId=0
+async function seek(seconds,resume){
+ const id=++requestId
+ const url=$('download').href
+ try{
+  if(location.protocol!=='file:'&&!objectURL&&seconds>0&&(!a.seekable.length||a.seekable.end(a.seekable.length-1)<seconds)){
+   a.pause()
+   fetchTrack??=fetch(url).then(r=>{if(!r.ok)throw Error();return r.blob()})
+   const blob=await fetchTrack
+   if(id!==requestId)return
+   objectURL=URL.createObjectURL(blob)
+   a.src=objectURL
+  }
+  if(a.readyState<1){
+   a.preload='auto'
+   await new Promise(resolve=>a.addEventListener('loadedmetadata',resolve,{once:true}))
+  }
+  if(id!==requestId)return
+  a.currentTime=seconds
+  if(resume)play()
+ }catch{
+  if(id===requestId){fetchTrack=null;$('error').textContent='跳转失败，请重试。'}
+ }
+}
 function jump(i,p){
  if(i!==index)select(i,false)
- a.currentTime=p.at
- play()
+ seek(p.at,true)
 }
 function partButton(i,p,full){
  let b=document.createElement('button')
@@ -48,6 +71,8 @@ function sync(){
  document.querySelectorAll('.row').forEach((r,i)=>{r.classList.toggle('active',i===index);r.querySelector('span').innerHTML=i===index?icon(btn):String(i+1).padStart(2,'0')})
 }
 function select(i,start){
+ requestId++;fetchTrack=null
+ if(objectURL){URL.revokeObjectURL(objectURL);objectURL=null}
  index=(i+tracks.length)%tracks.length
  let t=tracks[index];$('error').textContent='';a.src=t.id+(long?'-long':'')+'.mp3';$('title').textContent=t.title;$('chapter').textContent=t.ch
  $('duration').textContent=clock(Math.round(lengthOf(t)));$('elapsed').textContent='0:00';$('progress').value=0
@@ -58,7 +83,7 @@ function toggle(){if(a.paused)play();else a.pause()}
 a.onplay=a.onpause=sync
 a.onended=()=>{if(index<tracks.length-1)select(index+1,true);else select(0,false)}
 a.ontimeupdate=()=>{highlight();$('elapsed').textContent=clock(a.currentTime);$('progress').value=1000*a.currentTime/(a.duration||lengthOf(tracks[index]))}
-$('progress').oninput=e=>a.currentTime=e.target.value*(a.duration||lengthOf(tracks[index]))/1000
+$('progress').onchange=e=>seek(e.target.value*(a.duration||lengthOf(tracks[index]))/1000,!a.paused)
 $('prev').onclick=()=>select(index-1,true);$('next').onclick=()=>select(index+1,true);$('toggle').onclick=toggle
 $('all').onclick=()=>{if(!a.paused)a.pause();else {a.loop=false;mode();select(0,true)}}
 function mode(){$('mode').innerHTML=icon(a.loop?'loop':'mode');$('mode').classList.toggle('on',a.loop);$('mode').title=a.loop?'单曲循环，点击改为顺序播放':'顺序播放，点击单曲循环'}
