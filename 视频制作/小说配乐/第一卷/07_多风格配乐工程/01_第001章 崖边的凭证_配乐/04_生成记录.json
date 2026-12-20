@@ -62,5 +62,37 @@
     "seconds": 57.0,
     "peak": 1.0,
     "listening": "人声及情绪待试听"
+  },
+  {
+    "id": "BGM01",
+    "cue": {
+      "id": "BGM01",
+      "title": "盐粒",
+      "range": "第1段「巴老汉的骡子站在弯道上吃」至第17段「按着枪走过来，才收了脚。」",
+      "plot": "陈渡一行发现老巴，骡子还在吃盐",
+      "emotion": "近一分钟始终由同一把吉他演奏。起初清亮朴素，陈渡绕过骡子后把同一乐句移到低弦，渐渐放慢、留空，末尾余音自行消散。",
+      "instruments": "一把尼龙弦吉他独奏",
+      "duration": 58,
+      "caption": "Unaccompanied solo nylon-string acoustic guitar instrumental, intimate fingerstyle miniature, one guitarist alone in a quiet room from first note to last. 66 BPM, G major with gentle E minor shading. Fresh clear plucked three-note motif over open strings. Repeat the same motif softly on lower frets, progressively fewer notes and longer rests. Restrained contemplative mood, steady natural acoustic tone, quiet final guitar resonance. Guitar only throughout.",
+      "genre": "原声指弹小品",
+      "lead": "尼龙弦吉他",
+      "tonality": "G 大调，借用关系小调色彩",
+      "baseline": "第001章 崖边的凭证_配乐/BGM/BGM01_盐粒_18.flac"
+    },
+    "item": {
+      "name": "BGM01-7547b87bb3",
+      "mode": "纯音乐",
+      "lyrics": "",
+      "duration": 58,
+      "count": 1,
+      "caption": "Instrumental underscore, instruments only. Unaccompanied solo nylon-string acoustic guitar instrumental, intimate fingerstyle miniature, one guitarist alone in a quiet room from first note to last. 66 BPM, G major with gentle E minor shading. Fresh clear plucked three-note motif over open strings. Repeat the same motif softly on lower frets, progressively fewer notes and longer rests. Restrained contemplative mood, steady natural acoustic tone, quiet final guitar resonance. Guitar only throughout."
+    },
+    "status": "完成",
+    "job": 68,
+    "seed": 475251259,
+    "file": "BGM01_盐粒_68.flac",
+    "seconds": 57.2,
+    "peak": 0.9572968482971191,
+    "listening": "人声及情绪待试听"
   }
 ]

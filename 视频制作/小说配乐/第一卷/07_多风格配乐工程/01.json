@@ -1,24 +1,26 @@
 {
   "file": "01_第001章_BGM01_盐粒.flac",
-  "source": "07_多风格配乐工程/01_第001章 崖边的凭证_配乐/BGM/BGM01_盐粒_46.flac",
-  "source_sha256": "db15ed5ee1836c8cf898927ed08c2e2b5b134fae4b7ed3b031fffbed0716a1c2",
+  "source": "07_多风格配乐工程/01_第001章 崖边的凭证_配乐/BGM/BGM01_盐粒_68.flac",
+  "source_sha256": "95e595d879c3a8a7712b94996fbdc1679d5a9dc6176178cdcc39c5d82afb6bd8",
   "actions": [
     [
-      "cross",
-      10,
-      15
+      "dip",
+      14,
+      19,
+      -2,
+      1.5
     ],
     [
       "dip",
-      22,
-      44,
-      -4,
+      43,
+      49,
+      -2,
       2
     ]
   ],
-  "gain_db": -2.6,
+  "gain_db": -5.5,
   "LUFS": -22.0,
-  "dBTP": -7.0,
-  "seconds": 57.88,
-  "sha256": "fa9695ba3bef6b08b30d65d4618d234a8cc5c0f1a4c1ba3d815416855c13fd90"
+  "dBTP": -5.9,
+  "seconds": 57.2,
+  "sha256": "c4c43064df4070d8f4424872d3de7add66a692815352b9411a13e09242ff3ba3"
 }
