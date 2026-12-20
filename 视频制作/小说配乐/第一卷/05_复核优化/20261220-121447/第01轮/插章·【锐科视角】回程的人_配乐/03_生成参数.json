@@ -1,0 +1,27 @@
+{
+  "chapter": "插章·【锐科视角】回程的人",
+  "source": "06-正文/第一卷/插章003-锐科视角-回程的人.md",
+  "style": "山地边防室内乐，D小调下行二度，稀疏低弦，给对白留白",
+  "cues": [
+    {
+      "id": "BGM01",
+      "title": "托铃",
+      "range": "第1段「岑岚伸手托住骡铃，想听清」至第10段「“还在他手里。”」",
+      "plot": "岑岚想辨清老人的喊声",
+      "emotion": "低声悬疑，保持一分钟不提示她的去向",
+      "instruments": "低音单簧管、低弦",
+      "duration": 60,
+      "caption": "Minimal cinematic chamber underscore in D minor, falling two-note motif. 58 BPM, uneasy bass clarinet and shadowy sustained cellos, long rests. Sparse midrange, restrained dynamics under narration, gentle decaying tail."
+    },
+    {
+      "id": "BGM02",
+      "title": "歪枝",
+      "range": "第73段「七折岩响了枪。一声，后来」至第83段「在，才整个身子都走下去。」",
+      "plot": "岑岚听见枪响，在等候后独自踏进雪里",
+      "emotion": "短促紧张转为空落，后半撤走节拍留给最后一步",
+      "instruments": "中提琴、毡琴",
+      "duration": 65,
+      "caption": "Minimal cinematic chamber underscore in D minor, falling two-note motif. 70 BPM, tremulous viola pulse subsides into lonely felt piano, unresolved grief. Sparse midrange, restrained dynamics under narration, gentle decaying tail."
+    }
+  ]
+}

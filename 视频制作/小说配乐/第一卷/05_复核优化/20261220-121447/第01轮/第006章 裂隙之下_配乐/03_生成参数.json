@@ -1,0 +1,27 @@
+{
+  "chapter": "第006章 裂隙之下",
+  "source": "06-正文/第一卷/第006章.md",
+  "style": "山地边防室内乐，D小调下行二度，稀疏低弦，给对白留白",
+  "cues": [
+    {
+      "id": "BGM01",
+      "title": "借长绳",
+      "range": "第1段「车夫半夜敲响七折岩的门，」至第24段「能看见的都是往上飘的水。」",
+      "plot": "车夫夜里求救，众人辨认下方被困者",
+      "emotion": "由急到静，听清孩子的消息后退下",
+      "instruments": "拨弦、低鼓",
+      "duration": 72,
+      "caption": "Minimal cinematic chamber underscore in D minor, falling two-note motif. 98 BPM, quick muted cello pizzicato and soft low tom, slow into long pauses. Sparse midrange, restrained dynamics under narration, gentle decaying tail."
+    },
+    {
+      "id": "BGM02",
+      "title": "墙上两双脚",
+      "range": "第73段「“我站这儿也看不见。你上」至第92段「“饼。”」",
+      "plot": "周穗护着两个孩子爬上墙",
+      "emotion": "悬紧后轻轻松开，足够两个孩子依次脱险",
+      "instruments": "中提琴、毡琴",
+      "duration": 78,
+      "caption": "Minimal cinematic chamber underscore in D minor, falling two-note motif. 82 BPM, trembling viola over steady felt piano, release into a gentle open sixth. Sparse midrange, restrained dynamics under narration, gentle decaying tail."
+    }
+  ]
+}

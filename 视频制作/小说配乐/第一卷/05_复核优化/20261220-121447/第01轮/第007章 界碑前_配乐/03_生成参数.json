@@ -1,0 +1,27 @@
+{
+  "chapter": "第007章 界碑前",
+  "source": "06-正文/第一卷/第007章.md",
+  "style": "山地边防室内乐，D小调下行二度，稀疏低弦，给对白留白",
+  "cues": [
+    {
+      "id": "BGM01",
+      "title": "车尾接车头",
+      "range": "第17段「冯师傅的车往后退了一点，」至第40段「再把半扇车门往外推一截。」",
+      "plot": "陈渡要车后退，坡下却还在来车",
+      "emotion": "中弱，反复挤压，留出喊话间隙",
+      "instruments": "低弦、边鼓",
+      "duration": 68,
+      "caption": "Minimal cinematic chamber underscore in D minor, falling two-note motif. 94 BPM, syncopated low strings with muted rim taps, mounting frustration. Sparse midrange, restrained dynamics under narration, gentle decaying tail."
+    },
+    {
+      "id": "BGM02",
+      "title": "绷紧的腿",
+      "range": "第113段「他按下去，开口时嗓子有点」至第133段「抬起左手，朝后面招了招。」",
+      "plot": "陈渡按下电台，在车旁撑着等车过",
+      "emotion": "强忍到略松，保持一段稳定步速再淡出",
+      "instruments": "大提琴、钢琴",
+      "duration": 69,
+      "caption": "Minimal cinematic chamber underscore in D minor, falling two-note motif. 76 BPM, sustained tense cello with isolated piano fifths, gradually soften. Sparse midrange, restrained dynamics under narration, gentle decaying tail."
+    }
+  ]
+}
