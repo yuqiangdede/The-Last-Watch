@@ -1,0 +1,66 @@
+[
+  {
+    "id": "BGM01",
+    "cue": {
+      "id": "BGM01",
+      "title": "雪上划路",
+      "range": "第17段「霍山站在门口等。」至第33段「车走不动，你下地跟我。”」",
+      "plot": "车夫给陈渡比划山路，他得争下巡道",
+      "emotion": "两轮轻快问答配车夫比画，议定前放慢变沉",
+      "instruments": "手风琴、闷音吉他",
+      "duration": 48,
+      "caption": "Rustic acoustic musette in D Mixolydian, C natural over D. Dry accordion in low register, muted acoustic guitar offbeats, playful 3/4 sway then thoughtful ritardando Sparse instrumental underscore, soft dynamics, clean studio sound and quiet ending.",
+      "genre": "山路摇摆",
+      "lead": "手风琴",
+      "tonality": "D 混合利底亚",
+      "baseline": "第004章 抢下巡道_配乐/BGM/BGM01_雪上划路_24.flac"
+    },
+    "item": {
+      "name": "BGM01-4535ffbdcf",
+      "mode": "纯音乐",
+      "lyrics": "",
+      "duration": 48,
+      "count": 1,
+      "caption": "Instrumental underscore, instruments only. Rustic acoustic musette in D Mixolydian, C natural over D. Dry accordion in low register, muted acoustic guitar offbeats, playful 3/4 sway then thoughtful ritardando Sparse instrumental underscore, soft dynamics, clean studio sound and quiet ending."
+    },
+    "status": "完成",
+    "job": 54,
+    "seed": 1607794802,
+    "file": "BGM01_雪上划路_54.flac",
+    "seconds": 47.84,
+    "peak": 0.8201558589935303,
+    "listening": "人声及情绪待试听"
+  },
+  {
+    "id": "BGM02",
+    "cue": {
+      "id": "BGM02",
+      "title": "半边车道",
+      "range": "第81段「车道被塌下来的石头堵了一」至第100段「你一边驮筐？”他叫住她。」",
+      "plot": "塌石挡路，陈渡和赶路人挤在沟边",
+      "emotion": "碎步绕障，后半逐层减去切分，药箱问话前停拍",
+      "instruments": "低音马林巴、康加鼓、无品贝斯",
+      "duration": 63,
+      "caption": "Organic minimalist groove in F sharp minor pentatonic F sharp A B C sharp E, 84 BPM in 7/8. Low wooden marimba staggered steps, conga taps, fretless bass. Thin out and slow before the ending Sparse instrumental underscore, soft dynamics, clean studio sound and quiet ending.",
+      "genre": "非对称律动",
+      "lead": "马林巴",
+      "tonality": "升F 小调五声",
+      "baseline": "第004章 抢下巡道_配乐/BGM/BGM02_半边车道_25.flac"
+    },
+    "item": {
+      "name": "BGM02-9da2787e81",
+      "mode": "纯音乐",
+      "lyrics": "",
+      "duration": 63,
+      "count": 1,
+      "caption": "Instrumental underscore, instruments only. Organic minimalist groove in F sharp minor pentatonic F sharp A B C sharp E, 84 BPM in 7/8. Low wooden marimba staggered steps, conga taps, fretless bass. Thin out and slow before the ending Sparse instrumental underscore, soft dynamics, clean studio sound and quiet ending."
+    },
+    "status": "完成",
+    "job": 55,
+    "seed": 638084097,
+    "file": "BGM02_半边车道_55.flac",
+    "seconds": 63.0,
+    "peak": 0.9410361051559448,
+    "listening": "人声及情绪待试听"
+  }
+]

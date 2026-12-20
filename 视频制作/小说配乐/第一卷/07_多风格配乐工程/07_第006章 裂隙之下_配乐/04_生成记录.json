@@ -1,0 +1,66 @@
+[
+  {
+    "id": "BGM01",
+    "cue": {
+      "id": "BGM01",
+      "title": "借长绳",
+      "range": "第1段「车夫半夜敲响七折岩的门，」至第24段「能看见的都是往上飘的水。」",
+      "plot": "车夫夜里求救，众人辨认下方被困者",
+      "emotion": "求绳首句先留白，三音错落托住辨位，末两声隔开呼救",
+      "instruments": "拇指琴、葫芦共鸣器",
+      "duration": 54,
+      "caption": "Acoustic kalimba solo, C Zhi pentatonic C D F G A, 82 BPM. Muted thumb piano with gourd resonance. Uneven three note questions rising in urgency, last two notes far apart Sparse instrumental underscore, soft dynamics, clean studio sound and quiet ending.",
+      "genre": "非洲拇指琴小品",
+      "lead": "拇指琴",
+      "tonality": "C 徵五声",
+      "baseline": "第006章 裂隙之下_配乐/BGM/BGM01_借长绳_28.flac"
+    },
+    "item": {
+      "name": "BGM01-bf105663f5",
+      "mode": "纯音乐",
+      "lyrics": "",
+      "duration": 54,
+      "count": 1,
+      "caption": "Instrumental underscore, instruments only. Acoustic kalimba solo, C Zhi pentatonic C D F G A, 82 BPM. Muted thumb piano with gourd resonance. Uneven three note questions rising in urgency, last two notes far apart Sparse instrumental underscore, soft dynamics, clean studio sound and quiet ending."
+    },
+    "status": "完成",
+    "job": 58,
+    "seed": 2045978009,
+    "file": "BGM01_借长绳_58.flac",
+    "seconds": 53.2,
+    "peak": 0.8828301429748535,
+    "listening": "人声及情绪待试听"
+  },
+  {
+    "id": "BGM02",
+    "cue": {
+      "id": "BGM02",
+      "title": "墙上两双脚",
+      "range": "第73段「“我站这儿也看不见。你上」至第92段「“饼。”」",
+      "plot": "周穗护着两个孩子爬上墙",
+      "emotion": "脚滑处只低弓一次，末段孩子获救才稍放松，始终弱奏",
+      "instruments": "中提琴、软槌低音木琴",
+      "duration": 59,
+      "caption": "Minimal chamber passacaglia, G melodic minor with E and F sharp rising to G. Muted viola confined to low register, soft bass xylophone steps in slow triples. Gentle release only in final bars Sparse instrumental underscore, soft dynamics, clean studio sound and quiet ending.",
+      "genre": "极简室内舞曲",
+      "lead": "弱音中提琴",
+      "tonality": "G 旋律小调",
+      "baseline": "第006章 裂隙之下_配乐/BGM/BGM02_墙上两双脚_29.flac"
+    },
+    "item": {
+      "name": "BGM02-6591076a05",
+      "mode": "纯音乐",
+      "lyrics": "",
+      "duration": 59,
+      "count": 1,
+      "caption": "Instrumental underscore, instruments only. Minimal chamber passacaglia, G melodic minor with E and F sharp rising to G. Muted viola confined to low register, soft bass xylophone steps in slow triples. Gentle release only in final bars Sparse instrumental underscore, soft dynamics, clean studio sound and quiet ending."
+    },
+    "status": "完成",
+    "job": 59,
+    "seed": 942187241,
+    "file": "BGM02_墙上两双脚_59.flac",
+    "seconds": 58.16,
+    "peak": 0.9666635990142822,
+    "listening": "人声及情绪待试听"
+  }
+]

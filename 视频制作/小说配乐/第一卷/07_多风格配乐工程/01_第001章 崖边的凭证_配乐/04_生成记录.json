@@ -1,0 +1,66 @@
+[
+  {
+    "id": "BGM01",
+    "cue": {
+      "id": "BGM01",
+      "title": "盐粒",
+      "range": "第1段「巴老汉的骡子站在弯道上吃」至第17段「按着枪走过来，才收了脚。」",
+      "plot": "陈渡一行发现老巴，骡子还在吃盐",
+      "emotion": "用近一分钟从吃盐的日常走到辨认老人，轻拨渐疏，问话处留空",
+      "instruments": "中阮、低音箫",
+      "duration": 54,
+      "caption": "Chinese mountain folk air in G major pentatonic G A B D E, 64 BPM. Zhongruan round lute plucks in open fifths, low xiao bamboo flute answers once then falls silent. Innocent turning cold Sparse instrumental underscore, soft dynamics, clean studio sound and quiet ending.",
+      "genre": "山野民谣",
+      "lead": "中阮",
+      "tonality": "G 宫五声",
+      "baseline": "第001章 崖边的凭证_配乐/BGM/BGM01_盐粒_18.flac"
+    },
+    "item": {
+      "name": "BGM01-3dfa8d1deb",
+      "mode": "纯音乐",
+      "lyrics": "",
+      "duration": 54,
+      "count": 1,
+      "caption": "Instrumental underscore, instruments only. Chinese mountain folk air in G major pentatonic G A B D E, 64 BPM. Zhongruan round lute plucks in open fifths, low xiao bamboo flute answers once then falls silent. Innocent turning cold Sparse instrumental underscore, soft dynamics, clean studio sound and quiet ending."
+    },
+    "status": "完成",
+    "job": 46,
+    "seed": 108773215,
+    "file": "BGM01_盐粒_46.flac",
+    "seconds": 53.0,
+    "peak": 0.8397576808929443,
+    "listening": "人声及情绪待试听"
+  },
+  {
+    "id": "BGM02",
+    "cue": {
+      "id": "BGM02",
+      "title": "两针白线",
+      "range": "第121段「林霰绕到棚后，红泥上有几」至第144段「到南口了，正准备上山。”」",
+      "plot": "林霰循脚印查找，陈渡认出绳头",
+      "emotion": "脚印到绳头分两次加速，发现白线时不加亮音，末句前抽掉节拍",
+      "instruments": "模拟脉冲、闷音电子鼓",
+      "duration": 57,
+      "caption": "Minimal dark analog electronica in E Phrygian, 92 BPM. Filtered low synth pulses F to E, muted electronic kick in 3+3+2. Tension narrows to a single dull bass note, high frequencies rolled off Sparse instrumental underscore, soft dynamics, clean studio sound and quiet ending.",
+      "genre": "极简悬疑电子",
+      "lead": "模拟合成器",
+      "tonality": "E 弗里几亚",
+      "baseline": "第001章 崖边的凭证_配乐/BGM/BGM02_两针白线_19.flac"
+    },
+    "item": {
+      "name": "BGM02-ec0f8c0f94",
+      "mode": "纯音乐",
+      "lyrics": "",
+      "duration": 57,
+      "count": 1,
+      "caption": "Instrumental underscore, instruments only. Minimal dark analog electronica in E Phrygian, 92 BPM. Filtered low synth pulses F to E, muted electronic kick in 3+3+2. Tension narrows to a single dull bass note, high frequencies rolled off Sparse instrumental underscore, soft dynamics, clean studio sound and quiet ending."
+    },
+    "status": "完成",
+    "job": 47,
+    "seed": 2044337594,
+    "file": "BGM02_两针白线_47.flac",
+    "seconds": 57.0,
+    "peak": 1.0,
+    "listening": "人声及情绪待试听"
+  }
+]

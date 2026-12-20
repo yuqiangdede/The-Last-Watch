@@ -1,0 +1,35 @@
+{
+  "chapter": "插章·【锐科视角】回程的人",
+  "source": "06-正文/第一卷/插章003-锐科视角-回程的人.md",
+  "style": "山地边防叙事，围绕人物当下感受，给旁白和关键停顿留空间",
+  "cues": [
+    {
+      "id": "BGM01",
+      "title": "托铃",
+      "range": "第1段「岑岚伸手托住骡铃，想听清」至第10段「“还在他手里。”」",
+      "plot": "岑岚想辨清老人的喊声",
+      "emotion": "留出老人喊声中断的空白，用慢长音托住岑岚辨听，拒绝轻快跳音",
+      "instruments": "巴松、低音维奥尔琴",
+      "duration": 50,
+      "caption": "Grave baroque lament in C harmonic minor, B natural resolving to C. Bassoon in dark low legato against bass viol descending ground, 52 BPM, austere sustained phrases with long rests Sparse instrumental underscore, soft dynamics, clean studio sound and quiet ending.",
+      "genre": "低音复调",
+      "lead": "巴松",
+      "tonality": "C 和声小调",
+      "baseline": "插章·【锐科视角】回程的人_配乐/BGM/BGM01_托铃_16.flac"
+    },
+    {
+      "id": "BGM02",
+      "title": "歪枝",
+      "range": "第73段「七折岩响了枪。一声，后来」至第83段「在，才整个身子都走下去。」",
+      "plot": "岑岚听见枪响，在等候后独自踏进雪里",
+      "emotion": "前半急弓压紧，四十秒前撤拍，让最后踏雪独立落下",
+      "instruments": "瑞典键琴、共鸣弦",
+      "duration": 53,
+      "caption": "Nordic instrumental folk lament, A Aeolian with F and G natural. Solo nyckelharpa tense short bowed strokes slowing into long sympathetic string resonance, fading free time coda Sparse instrumental underscore, soft dynamics, clean studio sound and quiet ending.",
+      "genre": "北地弦歌",
+      "lead": "瑞典键琴",
+      "tonality": "A 爱奥利亚",
+      "baseline": "插章·【锐科视角】回程的人_配乐/淡出版/BGM02_歪枝_17.flac"
+    }
+  ]
+}

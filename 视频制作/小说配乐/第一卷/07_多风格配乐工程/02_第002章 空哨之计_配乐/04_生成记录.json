@@ -1,0 +1,66 @@
+[
+  {
+    "id": "BGM01",
+    "cue": {
+      "id": "BGM01",
+      "title": "山里有人听",
+      "range": "第33段「林霰探身往洞外看了看，接」至第56段「到他们脚底下这条阴沟里。」",
+      "plot": "三人从接收盒追索窃听者",
+      "emotion": "以短短问答穿过辨听过程，弱奏，回声后停顿",
+      "instruments": "低音单簧管、刷镲、低音提琴",
+      "duration": 49,
+      "caption": "Sparse cool noir jazz, F Dorian with natural D, 68 BPM. Dark bass clarinet breathes short syncopated questions over brush cymbal and upright bass, gaps between phrases Sparse instrumental underscore, soft dynamics, clean studio sound and quiet ending.",
+      "genre": "侦探冷爵士",
+      "lead": "低音单簧管",
+      "tonality": "F 多利亚",
+      "baseline": "第002章 空哨之计_配乐/BGM/BGM01_山里有人听_20.flac"
+    },
+    "item": {
+      "name": "BGM01-9344ee5362",
+      "mode": "纯音乐",
+      "lyrics": "",
+      "duration": 49,
+      "count": 1,
+      "caption": "Instrumental underscore, instruments only. Sparse cool noir jazz, F Dorian with natural D, 68 BPM. Dark bass clarinet breathes short syncopated questions over brush cymbal and upright bass, gaps between phrases Sparse instrumental underscore, soft dynamics, clean studio sound and quiet ending."
+    },
+    "status": "完成",
+    "job": 48,
+    "seed": 1124496705,
+    "file": "BGM01_山里有人听_48.flac",
+    "seconds": 48.96,
+    "peak": 0.911480188369751,
+    "listening": "人声及情绪待试听"
+  },
+  {
+    "id": "BGM02",
+    "cue": {
+      "id": "BGM02",
+      "title": "贴近哨墙",
+      "range": "第97段「山脊上方响了一下。林霰指」至第115段「话时胡茬都蹭着他的耳朵。」",
+      "plot": "陈渡忍痛赶近，箱中物逐渐可见",
+      "emotion": "用一分钟低声摩擦拖住攀行，末八秒让给辨认设备的耳语",
+      "instruments": "弓擦颤音琴、低频正弦波",
+      "duration": 60,
+      "caption": "Dark ambient soundscape in B Locrian, slowly bowed vibraphone sustaining B against F and C, faint sine bass. Meterless, furtive, very quiet, dissolve into a thin hum Sparse instrumental underscore, soft dynamics, clean studio sound and quiet ending.",
+      "genre": "近景潜行音景",
+      "lead": "弓擦金属琴",
+      "tonality": "B 洛克里亚",
+      "baseline": "第002章 空哨之计_配乐/BGM/BGM02_贴近哨墙_21.flac"
+    },
+    "item": {
+      "name": "BGM02-fee37edee8",
+      "mode": "纯音乐",
+      "lyrics": "",
+      "duration": 60,
+      "count": 1,
+      "caption": "Instrumental underscore, instruments only. Dark ambient soundscape in B Locrian, slowly bowed vibraphone sustaining B against F and C, faint sine bass. Meterless, furtive, very quiet, dissolve into a thin hum Sparse instrumental underscore, soft dynamics, clean studio sound and quiet ending."
+    },
+    "status": "完成",
+    "job": 49,
+    "seed": 210962124,
+    "file": "BGM02_贴近哨墙_49.flac",
+    "seconds": 60.0,
+    "peak": 0.9942706823348999,
+    "listening": "人声及情绪待试听"
+  }
+]

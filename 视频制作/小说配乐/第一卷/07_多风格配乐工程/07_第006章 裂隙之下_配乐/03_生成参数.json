@@ -1,0 +1,35 @@
+{
+  "chapter": "第006章 裂隙之下",
+  "source": "06-正文/第一卷/第006章.md",
+  "style": "山地边防叙事，围绕人物当下感受，给旁白和关键停顿留空间",
+  "cues": [
+    {
+      "id": "BGM01",
+      "title": "借长绳",
+      "range": "第1段「车夫半夜敲响七折岩的门，」至第24段「能看见的都是往上飘的水。」",
+      "plot": "车夫夜里求救，众人辨认下方被困者",
+      "emotion": "求绳首句先留白，三音错落托住辨位，末两声隔开呼救",
+      "instruments": "拇指琴、葫芦共鸣器",
+      "duration": 54,
+      "caption": "Acoustic kalimba solo, C Zhi pentatonic C D F G A, 82 BPM. Muted thumb piano with gourd resonance. Uneven three note questions rising in urgency, last two notes far apart Sparse instrumental underscore, soft dynamics, clean studio sound and quiet ending.",
+      "genre": "非洲拇指琴小品",
+      "lead": "拇指琴",
+      "tonality": "C 徵五声",
+      "baseline": "第006章 裂隙之下_配乐/BGM/BGM01_借长绳_28.flac"
+    },
+    {
+      "id": "BGM02",
+      "title": "墙上两双脚",
+      "range": "第73段「“我站这儿也看不见。你上」至第92段「“饼。”」",
+      "plot": "周穗护着两个孩子爬上墙",
+      "emotion": "脚滑处只低弓一次，末段孩子获救才稍放松，始终弱奏",
+      "instruments": "中提琴、软槌低音木琴",
+      "duration": 59,
+      "caption": "Minimal chamber passacaglia, G melodic minor with E and F sharp rising to G. Muted viola confined to low register, soft bass xylophone steps in slow triples. Gentle release only in final bars Sparse instrumental underscore, soft dynamics, clean studio sound and quiet ending.",
+      "genre": "极简室内舞曲",
+      "lead": "弱音中提琴",
+      "tonality": "G 旋律小调",
+      "baseline": "第006章 裂隙之下_配乐/BGM/BGM02_墙上两双脚_29.flac"
+    }
+  ]
+}

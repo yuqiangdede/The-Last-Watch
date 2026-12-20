@@ -1,0 +1,66 @@
+[
+  {
+    "id": "BGM01",
+    "cue": {
+      "id": "BGM01",
+      "title": "西缺口",
+      "range": "第25段「拖架停在西缺口。两个搬运」至第49段「，鞋面上还压着人家的脚。」",
+      "plot": "拖架停下，陈渡抢近时脚被卡住",
+      "emotion": "短弓改为两轮强弱鼓点，停步处留拍，卡脚即撤",
+      "instruments": "框鼓、低音大鼓、木板鼓",
+      "duration": 72,
+      "caption": "Acoustic percussion ensemble only, irregular 5/4 at 104 BPM. Dry frame drum finger rolls and restrained low concert bass drum, soft woodblock replies. Two urgent waves separated by silence, final resonance Sparse instrumental underscore, soft dynamics, clean studio sound and quiet ending.",
+      "genre": "山地战鼓",
+      "lead": "框鼓",
+      "tonality": "无固定音高",
+      "baseline": "第003章 七折岩夺哨_配乐/淡出版/BGM01_西缺口_22.flac"
+    },
+    "item": {
+      "name": "BGM01-053485c3bd",
+      "mode": "纯音乐",
+      "lyrics": "",
+      "duration": 72,
+      "count": 1,
+      "caption": "Instrumental underscore, instruments only. Acoustic percussion ensemble only, irregular 5/4 at 104 BPM. Dry frame drum finger rolls and restrained low concert bass drum, soft woodblock replies. Two urgent waves separated by silence, final resonance Sparse instrumental underscore, soft dynamics, clean studio sound and quiet ending."
+    },
+    "status": "完成",
+    "job": 50,
+    "seed": 1844105780,
+    "file": "BGM01_西缺口_50.flac",
+    "seconds": 71.2,
+    "peak": 0.9861868619918823,
+    "listening": "人声及情绪待试听"
+  },
+  {
+    "id": "BGM02",
+    "cue": {
+      "id": "BGM02",
+      "title": "穿绳",
+      "range": "第121段「“这是我丢的那块。你摸摸」至第132段「还没有一个人能说准名字。」",
+      "plot": "林霰认回凭证，老巴之死仍无答案",
+      "emotion": "给穿绳两次动作各一组弱琶音，末段散开，不提前煽情",
+      "instruments": "踏板竖琴、柔音中提琴",
+      "duration": 44,
+      "caption": "Intimate impressionist harp miniature, B flat Lydian, E natural over B flat, slow 3/4. Two delicate descending harp arpeggios and one very soft muted viola harmonic, suspended cadence Sparse instrumental underscore, soft dynamics, clean studio sound and quiet ending.",
+      "genre": "古典小品",
+      "lead": "竖琴",
+      "tonality": "降B 利底亚",
+      "baseline": "第003章 七折岩夺哨_配乐/BGM/BGM02_穿绳_23.flac"
+    },
+    "item": {
+      "name": "BGM02-6ba47aa1d4",
+      "mode": "纯音乐",
+      "lyrics": "",
+      "duration": 44,
+      "count": 1,
+      "caption": "Instrumental underscore, instruments only. Intimate impressionist harp miniature, B flat Lydian, E natural over B flat, slow 3/4. Two delicate descending harp arpeggios and one very soft muted viola harmonic, suspended cadence Sparse instrumental underscore, soft dynamics, clean studio sound and quiet ending."
+    },
+    "status": "完成",
+    "job": 51,
+    "seed": 4506595,
+    "file": "BGM02_穿绳_51.flac",
+    "seconds": 43.84,
+    "peak": 0.7643578052520752,
+    "listening": "人声及情绪待试听"
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "id": "BGM01",
+    "cue": {
+      "id": "BGM01",
+      "title": "车尾接车头",
+      "range": "第17段「冯师傅的车往后退了一点，」至第40段「再把半扇车门往外推一截。」",
+      "plot": "陈渡要车后退，坡下却还在来车",
+      "emotion": "车头挤压用错位鼓层，留两个明显空拍让喊话穿过",
+      "instruments": "电子鼓、滤波底鼓、窄带噪声打击",
+      "duration": 56,
+      "caption": "Sparse instrumental broken beat percussion, 96 BPM. Dry syncopated drum machine and low filtered kick with tiny brushed noise hats. Two short stop time breaks, tight muted ending Sparse instrumental underscore, soft dynamics, clean studio sound and quiet ending.",
+      "genre": "切分碎拍",
+      "lead": "电子鼓",
+      "tonality": "无固定音高",
+      "baseline": "第007章 界碑前_配乐/BGM/BGM01_车尾接车头_30.flac"
+    },
+    "item": {
+      "name": "BGM01-dd9a28fea6",
+      "mode": "纯音乐",
+      "lyrics": "",
+      "duration": 56,
+      "count": 1,
+      "caption": "Instrumental underscore, instruments only. Sparse instrumental broken beat percussion, 96 BPM. Dry syncopated drum machine and low filtered kick with tiny brushed noise hats. Two short stop time breaks, tight muted ending Sparse instrumental underscore, soft dynamics, clean studio sound and quiet ending."
+    },
+    "status": "完成",
+    "job": 60,
+    "seed": 1128721143,
+    "file": "BGM01_车尾接车头_60.flac",
+    "seconds": 55.44,
+    "peak": 0.9999998807907104,
+    "listening": "人声及情绪待试听"
+  },
+  {
+    "id": "BGM02",
+    "cue": {
+      "id": "BGM02",
+      "title": "绷紧的腿",
+      "range": "第113段「他按下去，开口时嗓子有点」至第133段「抬起左手，朝后面招了招。」",
+      "plot": "陈渡按下电台，在车旁撑着等车过",
+      "emotion": "腿绷紧时低音相抵，放车后延长呼吸，尾段无金属碎响",
+      "instruments": "低音长号、定音鼓",
+      "duration": 52,
+      "caption": "Restrained brass minimalism in B flat Phrygian dominant, B flat C flat D, 64 BPM. Soft breathy bass trombone sustains above distant felt mallet timpani. Increasing rests, smooth quiet decay Sparse instrumental underscore, soft dynamics, clean studio sound and quiet ending.",
+      "genre": "极简低铜管",
+      "lead": "低音长号",
+      "tonality": "降B 弗里几亚属音阶",
+      "baseline": "第007章 界碑前_配乐/BGM/BGM02_绷紧的腿_31.flac"
+    },
+    "item": {
+      "name": "BGM02-820f6b0b84",
+      "mode": "纯音乐",
+      "lyrics": "",
+      "duration": 52,
+      "count": 1,
+      "caption": "Instrumental underscore, instruments only. Restrained brass minimalism in B flat Phrygian dominant, B flat C flat D, 64 BPM. Soft breathy bass trombone sustains above distant felt mallet timpani. Increasing rests, smooth quiet decay Sparse instrumental underscore, soft dynamics, clean studio sound and quiet ending."
+    },
+    "status": "完成",
+    "job": 61,
+    "seed": 1580465846,
+    "file": "BGM02_绷紧的腿_61.flac",
+    "seconds": 51.64,
+    "peak": 0.8718682527542114,
+    "listening": "人声及情绪待试听"
+  }
+]

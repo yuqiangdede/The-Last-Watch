@@ -1,0 +1,66 @@
+[
+  {
+    "id": "BGM01",
+    "cue": {
+      "id": "BGM01",
+      "title": "纸车遇雨",
+      "range": "第1段「赢下巡道那天下午，第一辆」至第22段「头已经打着灯找地方停了。」",
+      "plot": "巡道刚交到手，纸车就在雨里赶路",
+      "emotion": "细雨感贯穿行路，弱奏和延音避开喊话，独奏减少低语风险",
+      "instruments": "独奏毡琴",
+      "duration": 62,
+      "caption": "Solo felt piano only, E flat major, 72 BPM. Soft rolling broken triads with a G to F sigh, steady fine rain pattern, introspective descending inner line, clean isolated piano recording, low final note Sparse instrumental underscore, soft dynamics, clean studio sound and quiet ending.",
+      "genre": "雨夜新古典",
+      "lead": "毡琴",
+      "tonality": "降E 大调",
+      "baseline": "第005章 黑梁的雨_配乐/BGM/BGM01_纸车遇雨_26.flac"
+    },
+    "item": {
+      "name": "BGM01-fe4fe56624",
+      "mode": "纯音乐",
+      "lyrics": "",
+      "duration": 62,
+      "count": 1,
+      "caption": "Instrumental underscore, instruments only. Solo felt piano only, E flat major, 72 BPM. Soft rolling broken triads with a G to F sigh, steady fine rain pattern, introspective descending inner line, clean isolated piano recording, low final note Sparse instrumental underscore, soft dynamics, clean studio sound and quiet ending."
+    },
+    "status": "完成",
+    "job": 56,
+    "seed": 862479575,
+    "file": "BGM01_纸车遇雨_56.flac",
+    "seconds": 61.16,
+    "peak": 0.8464798927307129,
+    "listening": "人声及情绪待试听"
+  },
+  {
+    "id": "BGM02",
+    "cue": {
+      "id": "BGM02",
+      "title": "谁值下一班",
+      "range": "第73段「他看了看那条空巷子。“她」至第98段「袖子上的水往两人中间滴。」",
+      "plot": "有人打听值岗，陈渡和林霰谈到换班",
+      "emotion": "问班时散音迟疑，转真心话前停下，后段只有稀疏余响",
+      "instruments": "古琴散音、按音",
+      "duration": 51,
+      "caption": "Chinese guqin solo meditation in D Yu pentatonic D F G A C, free rhythm. Low open plucks with slow sliding tones, anxious then intimate, increasing silence between notes, still ending Sparse instrumental underscore, soft dynamics, clean studio sound and quiet ending.",
+      "genre": "东方独奏",
+      "lead": "古琴",
+      "tonality": "D 羽五声",
+      "baseline": "第005章 黑梁的雨_配乐/BGM/BGM02_谁值下一班_27.flac"
+    },
+    "item": {
+      "name": "BGM02-4135dbbc27",
+      "mode": "纯音乐",
+      "lyrics": "",
+      "duration": 51,
+      "count": 1,
+      "caption": "Instrumental underscore, instruments only. Chinese guqin solo meditation in D Yu pentatonic D F G A C, free rhythm. Low open plucks with slow sliding tones, anxious then intimate, increasing silence between notes, still ending Sparse instrumental underscore, soft dynamics, clean studio sound and quiet ending."
+    },
+    "status": "完成",
+    "job": 57,
+    "seed": 396190619,
+    "file": "BGM02_谁值下一班_57.flac",
+    "seconds": 50.72,
+    "peak": 0.9916564226150513,
+    "listening": "人声及情绪待试听"
+  }
+]
