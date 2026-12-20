@@ -1,0 +1,39 @@
+[
+  {
+    "id": "BGM06",
+    "cue": {
+      "id": "BGM06",
+      "title": "炉子后边",
+      "range": "第十三卷第005章 还有几天 L251–279「她伸手过去，快碰着父亲的手」至「前黑着，先把自己的膝盖摸到了。」",
+      "plot": "霍山点头让女儿握手，父女争小时候谁露了脚，最后他问她冷不冷。",
+      "emotion": "她知道这一握能多换一小段清醒，父亲也得多疼一会儿。手悬在半空，直到他自己点头。她想再听他叫自己，又怕拖长他的疼。争谁没藏好时，两人终于像从前那样说话。她以为父亲要掖被子，听众和她一起迟半拍明白，被惦记的是她。床沿挨着长凳，炉边往事带来短短一阵热。",
+      "genre": "慢板民谣",
+      "lead": "中音长笛",
+      "instruments": "中音长笛、稀疏竖琴泛音",
+      "tonality": "G混合利底亚",
+      "duration": 83,
+      "caption": "Stay in G Mixolydian and one consistent style throughout, 66 BPM, gentle pastoral air, rounded alto flute G B A with natural F, sparse harp harmonics, small lilting turn halfway like an old family tune, softer shorter breaths until only harp resonance remains. Restrained dynamics, space for narration, no modulation, no vocals.",
+      "source": "06-正文/第十三卷/第005章.md",
+      "setup": "她知道这一握能多换一小段清醒，父亲也得多疼一会儿。手悬在半空，直到他自己点头。",
+      "thought": "她想再听他叫自己，又怕拖长他的疼。争谁没藏好时，两人终于像从前那样说话。她以为父亲要掖被子，听众和她一起迟半拍明白，被惦记的是她。",
+      "atmosphere": "床沿挨着长凳，炉边往事带来短短一阵热。",
+      "bpm": 66,
+      "direction": "点头后才让笛声连起来，童年争执里轻轻打个转，“冷么”前撤去笛声。留足辨认拇指动作的时间，停在宣告以前。"
+    },
+    "item": {
+      "name": "BGM06-ad7b66fb88",
+      "mode": "纯音乐",
+      "lyrics": "",
+      "duration": 83,
+      "count": 1,
+      "caption": "Instrumental underscore, instruments only. Stay in G Mixolydian and one consistent style throughout, 66 BPM, gentle pastoral air, rounded alto flute G B A with natural F, sparse harp harmonics, small lilting turn halfway like an old family tune, softer shorter breaths until only harp resonance remains. Restrained dynamics, space for narration, no modulation, no vocals."
+    },
+    "status": "完成",
+    "job": 74,
+    "seed": 1481219301,
+    "file": "BGM06_炉子后边_74.flac",
+    "seconds": 82.88,
+    "peak": 0.7513132095336914,
+    "listening": "人声及情绪待试听"
+  }
+]

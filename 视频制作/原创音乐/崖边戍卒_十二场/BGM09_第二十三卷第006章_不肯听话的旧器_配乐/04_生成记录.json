@@ -1,0 +1,39 @@
+[
+  {
+    "id": "BGM09",
+    "cue": {
+      "id": "BGM09",
+      "title": "等一句答话",
+      "range": "第二十三卷第006章 不肯听话的旧器 L111–147「青年本能地收住脚，跟每回听」至「它刚才等没等着自己答话？」",
+      "plot": "仪具说出从未有过的拒绝。盐场暂安，青年却想回屋去。",
+      "emotion": "青年从小听熟了仪具的固定说法，连师傅都拿它逗人。读者先听清那声“不”，音乐才进入。最初他还往铁片边找人的嘴。坡下人家得救，他两脚终于站稳，心却悬起来。再回屋的冲动来自一个可怕的可能，刚才也许有谁在等他回答。一扇门隔开获救者的欢呼和屋里的疑问。只给现场所知，不预告意图。",
+      "genre": "模拟电子氛围",
+      "lead": "三角波合成器",
+      "instruments": "三角波短音、低频正弦持续音",
+      "tonality": "C♯弗里几亚",
+      "duration": 110,
+      "caption": "Stay in C sharp Phrygian and one consistent style throughout, 60 BPM, quiet analogue ambient minimalism, pure triangle wave D to C sharp, low sine pedal, repeat with an empty answering bar. Widen the gaps as the bass steadies, leave the final question unanswered, fade gently. No voices or effects. Restrained dynamics, space for narration, no modulation, no vocals.",
+      "source": "06-正文/第二十三卷/第006章.md",
+      "setup": "青年从小听熟了仪具的固定说法，连师傅都拿它逗人。读者先听清那声“不”，音乐才进入。",
+      "thought": "最初他还往铁片边找人的嘴。坡下人家得救，他两脚终于站稳，心却悬起来。再回屋的冲动来自一个可怕的可能，刚才也许有谁在等他回答。",
+      "atmosphere": "一扇门隔开获救者的欢呼和屋里的疑问。只给现场所知，不预告意图。",
+      "bpm": 60,
+      "direction": "拒绝说完才入，坡下开门时低音变稳，上方每轮留一空小节。用近两分钟让听众经历两处观察，停在疑问上。"
+    },
+    "item": {
+      "name": "BGM09-44afe3c965",
+      "mode": "纯音乐",
+      "lyrics": "",
+      "duration": 110,
+      "count": 1,
+      "caption": "Instrumental underscore, instruments only. Stay in C sharp Phrygian and one consistent style throughout, 60 BPM, quiet analogue ambient minimalism, pure triangle wave D to C sharp, low sine pedal, repeat with an empty answering bar. Widen the gaps as the bass steadies, leave the final question unanswered, fade gently. No voices or effects. Restrained dynamics, space for narration, no modulation, no vocals."
+    },
+    "status": "完成",
+    "job": 77,
+    "seed": 2087282742,
+    "file": "BGM09_等一句答话_77.flac",
+    "seconds": 109.96,
+    "peak": 0.9584286212921143,
+    "listening": "人声及情绪待试听"
+  }
+]

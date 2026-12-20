@@ -1,0 +1,39 @@
+[
+  {
+    "id": "BGM12",
+    "cue": {
+      "id": "BGM12",
+      "title": "门口亮着",
+      "range": "第三十卷第008章 有人敲门 L67–77「江小年一个人回到栖原。过关」至「家么？我娘这两夜咳得睡不成。”」",
+      "plot": "小年独自回家，放平药箱，试陈渡锉的窗栓，门外有人来求医。",
+      "emotion": "死讯已经公开。过关后她两手都占着，箱子一歪，本能地等了一下。熟悉的壶把还朝窗。她拿缺口的碗，把另一只留在锅里。摸到第三块木栓，记起他拿头两块生火的玩笑。门口又亮了，读者这才听见，往后也会有人知道上哪儿找她。冷灶、隔篱的温水、窗边一点风。把最后一次开门还给小年。",
+      "genre": "原声独奏尾声",
+      "lead": "尼龙弦吉他",
+      "instruments": "指弹尼龙弦吉他独奏",
+      "tonality": "D宫五声",
+      "duration": 98,
+      "caption": "Stay in D major pentatonic and one consistent style throughout, 60 BPM, intimate solo nylon guitar folk epilogue, fingerpick D E A with long gaps, warm thumb bass on D, sparse natural harmonics in the last third. Omit the last answer, let the open A ring into silence. No accompaniment. Restrained dynamics, space for narration, no modulation, no vocals.",
+      "source": "06-正文/第三十卷/第008章.md",
+      "setup": "死讯已经公开。过关后她两手都占着，箱子一歪，本能地等了一下。熟悉的壶把还朝窗。",
+      "thought": "她拿缺口的碗，把另一只留在锅里。摸到第三块木栓，记起他拿头两块生火的玩笑。门口又亮了，读者这才听见，往后也会有人知道上哪儿找她。",
+      "atmosphere": "冷灶、隔篱的温水、窗边一点风。把最后一次开门还给小年。",
+      "bpm": 60,
+      "direction": "用首曲三音轮廓，拿掉原先相伴的贝斯。窗栓退回时只留泛音，戍卒换灯处淡尽，敲门、问诊和开门全留白。"
+    },
+    "item": {
+      "name": "BGM12-6e1912524a",
+      "mode": "纯音乐",
+      "lyrics": "",
+      "duration": 98,
+      "count": 1,
+      "caption": "Instrumental underscore, instruments only. Stay in D major pentatonic and one consistent style throughout, 60 BPM, intimate solo nylon guitar folk epilogue, fingerpick D E A with long gaps, warm thumb bass on D, sparse natural harmonics in the last third. Omit the last answer, let the open A ring into silence. No accompaniment. Restrained dynamics, space for narration, no modulation, no vocals."
+    },
+    "status": "完成",
+    "job": 80,
+    "seed": 487336765,
+    "file": "BGM12_门口亮着_80.flac",
+    "seconds": 97.84,
+    "peak": 0.7688052654266357,
+    "listening": "人声及情绪待试听"
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "BGM10",
+    "cue": {
+      "id": "BGM10",
+      "title": "靠啊",
+      "range": "第二十五卷第004章 船终于靠上 L219–239「船身轻轻一震。水从岸壁跟船」至「么呀，还要我请你们来？靠啊！”」",
+      "plot": "罗星潮等水落下，握住岸上的手，确认人过了长廊，喊后船靠岸。",
+      "emotion": "渡口几经争夺，能挨上岸和能把人送进城还有一段距离。她要先看船有没有被水推开。握手后她坚持自己走。两只靴凑不成一双的骂声让人发笑，听见梁骁一个个接过去，才肯回头催下一船。这里的喜悦有点不耐烦。浑身湿透，石阶上抬锅的人还在拌嘴，渡口又能用了。",
+      "genre": "海港小舞曲",
+      "lead": "手风琴",
+      "instruments": "轻簧手风琴、曼陀林闷拨",
+      "tonality": "A混合利底亚",
+      "duration": 71,
+      "caption": "Stay in A Mixolydian and one consistent style throughout, 96 BPM, small harbor folk dance in six eight, soft button accordion A B C sharp G natural, muted mandolin offbeats, modest sway building through repeated short phrases, one buoyant lift then a dry stop. Restrained dynamics, space for narration, no modulation, no vocals.",
+      "source": "06-正文/第二十五卷/第004章.md",
+      "setup": "渡口几经争夺，能挨上岸和能把人送进城还有一段距离。她要先看船有没有被水推开。",
+      "thought": "握手后她坚持自己走。两只靴凑不成一双的骂声让人发笑，听见梁骁一个个接过去，才肯回头催下一船。这里的喜悦有点不耐烦。",
+      "atmosphere": "浑身湿透，石阶上抬锅的人还在拌嘴，渡口又能用了。",
+      "bpm": 96,
+      "direction": "先让风箱短呼吸，过长廊的消息落地才把反拍弹满。末句前让出喊声，足够走完跳板到长阶。"
+    },
+    "item": {
+      "name": "BGM10-cd67681bad",
+      "mode": "纯音乐",
+      "lyrics": "",
+      "duration": 71,
+      "count": 1,
+      "caption": "Instrumental underscore, instruments only. Stay in A Mixolydian and one consistent style throughout, 96 BPM, small harbor folk dance in six eight, soft button accordion A B C sharp G natural, muted mandolin offbeats, modest sway building through repeated short phrases, one buoyant lift then a dry stop. Restrained dynamics, space for narration, no modulation, no vocals."
+    },
+    "status": "完成",
+    "job": 78,
+    "seed": 1436073670,
+    "file": "BGM10_靠啊_78.flac",
+    "seconds": 70.8,
+    "peak": 0.9607853889465332,
+    "listening": "人声及情绪待试听"
+  }
+]

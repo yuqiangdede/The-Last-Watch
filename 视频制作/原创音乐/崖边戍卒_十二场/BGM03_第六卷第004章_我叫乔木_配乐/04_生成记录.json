@@ -1,0 +1,39 @@
+[
+  {
+    "id": "BGM03",
+    "cue": {
+      "id": "BGM03",
+      "title": "头一声",
+      "range": "第六卷第004章 我叫乔木 L229–245「乔木往屋里望了一眼。长桌上」至「乔木笑了：“头一声我听见了。”」",
+      "plot": "乔木留下新牌，工人喊到第二遍他才回头。",
+      "emotion": "别人一直拿死者的家事试他，桌上的新牌能替那些人省许多麻烦。他刚把牌留下，旧牌却又被人举了起来。第一次喊，听众还会担心他没认出自己的名字。多走两步、回头、笑，才知道他舍得让同伴多喊一次。把叫名字的快乐还给一个活人。长桌退远，帘子外有一点小小的淘气。",
+      "genre": "木管谐趣二重奏",
+      "lead": "单簧管",
+      "instruments": "低区单簧管、大管短音",
+      "tonality": "F大调",
+      "duration": 30,
+      "caption": "Stay in F major and one consistent style throughout, 88 BPM, playful chamber miniature, mellow low clarinet F A G, very soft detached bassoon answers two bars late, repeat the same call a little lighter, short smiling tonic ending. Restrained dynamics, space for narration, no modulation, no vocals.",
+      "source": "06-正文/第六卷/第004章.md",
+      "setup": "别人一直拿死者的家事试他，桌上的新牌能替那些人省许多麻烦。他刚把牌留下，旧牌却又被人举了起来。",
+      "thought": "第一次喊，听众还会担心他没认出自己的名字。多走两步、回头、笑，才知道他舍得让同伴多喊一次。把叫名字的快乐还给一个活人。",
+      "atmosphere": "长桌退远，帘子外有一点小小的淘气。",
+      "bpm": 88,
+      "direction": "两遍短句之间故意空两小节，回头才有回答。对白短，笑意刚露就收。"
+    },
+    "item": {
+      "name": "BGM03-694840c5a3",
+      "mode": "纯音乐",
+      "lyrics": "",
+      "duration": 30,
+      "count": 1,
+      "caption": "Instrumental underscore, instruments only. Stay in F major and one consistent style throughout, 88 BPM, playful chamber miniature, mellow low clarinet F A G, very soft detached bassoon answers two bars late, repeat the same call a little lighter, short smiling tonic ending. Restrained dynamics, space for narration, no modulation, no vocals."
+    },
+    "status": "完成",
+    "job": 71,
+    "seed": 1371354713,
+    "file": "BGM03_头一声_71.flac",
+    "seconds": 29.88,
+    "peak": 0.8739039897918701,
+    "listening": "人声及情绪待试听"
+  }
+]

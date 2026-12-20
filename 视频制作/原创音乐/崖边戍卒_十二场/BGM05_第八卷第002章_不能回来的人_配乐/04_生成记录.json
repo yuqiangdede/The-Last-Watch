@@ -1,0 +1,39 @@
+[
+  {
+    "id": "BGM05",
+    "cue": {
+      "id": "BGM05",
+      "title": "她怎么知道",
+      "range": "第八卷第002章 不能回来的人 L29–49「陈渡让开，掌心沾着一小团从」至「近的椅子推给他，带上门出去了。」",
+      "plot": "医师给出终判。陈渡问林霰怎么知道他们送她到了，随后挪开杯子。",
+      "emotion": "纸跳的那一格让一路护送有了盼头。沈砚见过空台同样跳动，陈渡还在转正椅子上的包，等医师看完。他原想争辩供电，出口却是怕她不知道。听众从跟他一起找漏洞，到听懂他只想让这一路抵达她那里。杯子移开了，手却垂下去。椅子很近，舱盖隔绝了一切回应。",
+      "genre": "极简独奏",
+      "lead": "毡音钢琴",
+      "instruments": "毡音立式钢琴独奏",
+      "tonality": "B自然小调",
+      "duration": 68,
+      "caption": "Stay in B natural minor and one consistent style throughout, 54 BPM, spare felt upright piano solo, low B and separated D F sharp pairs, soft pedal, very wide rests. Let the middle fall almost silent, return with only one note from the pair, long natural decay. Restrained dynamics, space for narration, no modulation, no vocals.",
+      "source": "06-正文/第八卷/第002章.md",
+      "setup": "纸跳的那一格让一路护送有了盼头。沈砚见过空台同样跳动，陈渡还在转正椅子上的包，等医师看完。",
+      "thought": "他原想争辩供电，出口却是怕她不知道。听众从跟他一起找漏洞，到听懂他只想让这一路抵达她那里。杯子移开了，手却垂下去。",
+      "atmosphere": "椅子很近，舱盖隔绝了一切回应。",
+      "bpm": 54,
+      "direction": "包角拖地时给两音，终判及问句让出整段气口，移杯时只回来一个音。最后几秒给垂下的手。"
+    },
+    "item": {
+      "name": "BGM05-196d26d02e",
+      "mode": "纯音乐",
+      "lyrics": "",
+      "duration": 68,
+      "count": 1,
+      "caption": "Instrumental underscore, instruments only. Stay in B natural minor and one consistent style throughout, 54 BPM, spare felt upright piano solo, low B and separated D F sharp pairs, soft pedal, very wide rests. Let the middle fall almost silent, return with only one note from the pair, long natural decay. Restrained dynamics, space for narration, no modulation, no vocals."
+    },
+    "status": "完成",
+    "job": 73,
+    "seed": 2140709330,
+    "file": "BGM05_她怎么知道_73.flac",
+    "seconds": 67.56,
+    "peak": 0.9529135227203369,
+    "listening": "人声及情绪待试听"
+  }
+]

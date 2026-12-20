@@ -1,0 +1,25 @@
+{
+  "chapter": "第十三卷第005章 还有几天",
+  "style": "《崖边戍卒》有声书。单曲保持主音、调式和编制，给对白留出空间。",
+  "cues": [
+    {
+      "id": "BGM06",
+      "title": "炉子后边",
+      "range": "第十三卷第005章 还有几天 L251–279「她伸手过去，快碰着父亲的手」至「前黑着，先把自己的膝盖摸到了。」",
+      "plot": "霍山点头让女儿握手，父女争小时候谁露了脚，最后他问她冷不冷。",
+      "emotion": "她知道这一握能多换一小段清醒，父亲也得多疼一会儿。手悬在半空，直到他自己点头。她想再听他叫自己，又怕拖长他的疼。争谁没藏好时，两人终于像从前那样说话。她以为父亲要掖被子，听众和她一起迟半拍明白，被惦记的是她。床沿挨着长凳，炉边往事带来短短一阵热。",
+      "genre": "慢板民谣",
+      "lead": "中音长笛",
+      "instruments": "中音长笛、稀疏竖琴泛音",
+      "tonality": "G混合利底亚",
+      "duration": 83,
+      "caption": "Stay in G Mixolydian and one consistent style throughout, 66 BPM, gentle pastoral air, rounded alto flute G B A with natural F, sparse harp harmonics, small lilting turn halfway like an old family tune, softer shorter breaths until only harp resonance remains. Restrained dynamics, space for narration, no modulation, no vocals.",
+      "source": "06-正文/第十三卷/第005章.md",
+      "setup": "她知道这一握能多换一小段清醒，父亲也得多疼一会儿。手悬在半空，直到他自己点头。",
+      "thought": "她想再听他叫自己，又怕拖长他的疼。争谁没藏好时，两人终于像从前那样说话。她以为父亲要掖被子，听众和她一起迟半拍明白，被惦记的是她。",
+      "atmosphere": "床沿挨着长凳，炉边往事带来短短一阵热。",
+      "bpm": 66,
+      "direction": "点头后才让笛声连起来，童年争执里轻轻打个转，“冷么”前撤去笛声。留足辨认拇指动作的时间，停在宣告以前。"
+    }
+  ]
+}

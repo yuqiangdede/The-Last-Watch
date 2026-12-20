@@ -1,0 +1,39 @@
+[
+  {
+    "id": "BGM02",
+    "cue": {
+      "id": "BGM02",
+      "title": "有人应我么",
+      "range": "第四卷第004章 没人来换班 L207–233「到了塌棚边，陈渡喊了一声：」至「清抱着她的人，眼里慢慢蓄了泪。」",
+      "plot": "陈渡赶回塌棚，从恼林霰先走到抱着她等她看自己。",
+      "emotion": "最后一个老人双脚进门，他才敢转弯。按两人约定，跑上去接班本该是这趟路最踏实的一步。棚下空着时他还在生气。袖口一动，他便把全部指望押在她还能听见小年那一声上。读者比他早怕一步，仍要和他一起等那双眼睛转过来。碎木上站不稳，怀里的人近到只听得见呼吸。",
+      "genre": "低弦室内悬疑",
+      "lead": "中提琴",
+      "instruments": "弱音中提琴、低音提琴长弓",
+      "tonality": "E弗里几亚",
+      "duration": 84,
+      "caption": "Stay in E Phrygian and one consistent style throughout, 62 BPM, intimate two string suspense, muted viola rocking F to E over very soft bowed double bass E. Sparse short strokes slowly lengthen as if holding weight, one frail high note near the end, let it die away without a cadence. Restrained dynamics, space for narration, no modulation, no vocals.",
+      "source": "06-正文/第四卷/第004章.md",
+      "setup": "最后一个老人双脚进门，他才敢转弯。按两人约定，跑上去接班本该是这趟路最踏实的一步。",
+      "thought": "棚下空着时他还在生气。袖口一动，他便把全部指望押在她还能听见小年那一声上。读者比他早怕一步，仍要和他一起等那双眼睛转过来。",
+      "atmosphere": "碎木上站不稳，怀里的人近到只听得见呼吸。",
+      "bpm": 62,
+      "direction": "喊换班时压低，摸到袖口后才拉长弓，等她转眼用去最后三分之一。让眼泪落在余音里，死亡不抢先写。"
+    },
+    "item": {
+      "name": "BGM02-0a9e3a5aab",
+      "mode": "纯音乐",
+      "lyrics": "",
+      "duration": 84,
+      "count": 1,
+      "caption": "Instrumental underscore, instruments only. Stay in E Phrygian and one consistent style throughout, 62 BPM, intimate two string suspense, muted viola rocking F to E over very soft bowed double bass E. Sparse short strokes slowly lengthen as if holding weight, one frail high note near the end, let it die away without a cadence. Restrained dynamics, space for narration, no modulation, no vocals."
+    },
+    "status": "完成",
+    "job": 70,
+    "seed": 851077680,
+    "file": "BGM02_有人应我么_70.flac",
+    "seconds": 83.64,
+    "peak": 0.8684272766113281,
+    "listening": "人声及情绪待试听"
+  }
+]

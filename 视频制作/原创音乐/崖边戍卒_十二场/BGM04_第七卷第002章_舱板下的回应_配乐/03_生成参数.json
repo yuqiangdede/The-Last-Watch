@@ -1,0 +1,25 @@
+{
+  "chapter": "第七卷第002章 舱板下的回应",
+  "style": "《崖边戍卒》有声书。单曲保持主音、调式和编制，给对白留出空间。",
+  "cues": [
+    {
+      "id": "BGM04",
+      "title": "浪落以后",
+      "range": "第七卷第002章 舱板下的回应 L81–95「第一回船在浪上抬头，舱板就」至「。木条刚一动，门后的人就急了。」",
+      "plot": "程述贴着舱板，分清船抖、桶响和舱里人的回应。",
+      "emotion": "漂船已经被人报空。第一回拍回去，浪把所有声音混在一起，他有可能只听见了自己想听的东西。程述要另一个人把手也贴上来。浪落后那一下很轻，却让两人都有了往舱门挪的理由。听众从怀疑转到急切，卡死的门仍挡在前面。黑水上忽高忽低，注意力贴在掌心。现场敲击必须能单听。",
+      "genre": "极简海上悬疑",
+      "lead": "低音马林巴",
+      "instruments": "软槌马林巴、低音单簧管气息长音",
+      "tonality": "A多利亚",
+      "duration": 67,
+      "caption": "Stay in A Dorian and one consistent style throughout, 78 BPM, minimal maritime chamber pulse in six eight, round soft low marimba rolling A C E over a breathy bass clarinet with F sharp. Thin out in the middle for listening, slightly closer pulses near the end, suspend on E. Smooth attacks, no sound effects. Restrained dynamics, space for narration, no modulation, no vocals.",
+      "source": "06-正文/第七卷/第002章.md",
+      "setup": "漂船已经被人报空。第一回拍回去，浪把所有声音混在一起，他有可能只听见了自己想听的东西。",
+      "thought": "程述要另一个人把手也贴上来。浪落后那一下很轻，却让两人都有了往舱门挪的理由。听众从怀疑转到急切，卡死的门仍挡在前面。",
+      "atmosphere": "黑水上忽高忽低，注意力贴在掌心。现场敲击必须能单听。",
+      "bpm": 78,
+      "direction": "一轮浪起落后抽稀节奏，第三下靠旁白交代。后段音距缩短，到门口悬住，时长容纳两次停步辨声。"
+    }
+  ]
+}

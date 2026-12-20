@@ -1,0 +1,258 @@
+<REAPER_PROJECT 0.1 "7.0" 0
+  RIPPLE 0
+  TEMPO 120 4 4
+  TIMEMODE 1 5 -1 30 0 0 -1
+  SAMPLERATE 48000 0 0
+  MARKER 1 0.000000 "BGM01 半盏热水" 0 0 1 B
+  MARKER 13 32.000000 "BGM01 霍山摊手比饼" 0 0 1 B
+  MARKER 14 55.000000 "BGM01 骂风的笑话" 0 0 1 B
+  MARKER 2 78.720000 "BGM02 有人应我么" 0 0 1 B
+  MARKER 15 94.720000 "BGM02 看见胳膊" 0 0 1 B
+  MARKER 16 137.720000 "BGM02 听坡下喊小年" 0 0 1 B
+  MARKER 3 165.360000 "BGM03 头一声" 0 0 1 B
+  MARKER 17 172.360000 "BGM03 第一次叫乔木" 0 0 1 B
+  MARKER 18 186.360000 "BGM03 头一声我听见了" 0 0 1 B
+  MARKER 4 198.240000 "BGM04 浪落以后" 0 0 1 B
+  MARKER 19 217.240000 "BGM04 船落稳后听第三下" 0 0 1 B
+  MARKER 20 246.240000 "BGM04 舱口再响" 0 0 1 B
+  MARKER 5 267.840000 "BGM05 她怎么知道" 0 0 1 B
+  MARKER 21 296.840000 "BGM05 医师说出终判" 0 0 1 B
+  MARKER 22 313.840000 "BGM05 她怎么知道" 0 0 1 B
+  MARKER 6 338.400000 "BGM06 炉子后边" 0 0 1 B
+  MARKER 23 371.400000 "BGM06 争哪只脚露在外面" 0 0 1 B
+  MARKER 24 406.400000 "BGM06 冷么" 0 0 1 B
+  MARKER 7 424.280000 "BGM07 旗还挨着" 0 0 1 B
+  MARKER 25 460.280000 "BGM07 石望应声" 0 0 1 B
+  MARKER 26 493.280000 "BGM07 收回追兵" 0 0 1 B
+  MARKER 8 517.080000 "BGM08 两扇门" 0 0 1 B
+  MARKER 27 539.080000 "BGM08 湿鞋贴上来" 0 0 1 B
+  MARKER 28 559.080000 "BGM08 姨今晚住哪儿" 0 0 1 B
+  MARKER 9 580.800000 "BGM09 等一句答话" 0 0 1 B
+  MARKER 29 586.800000 "BGM09 凭什么限制我" 0 0 1 B
+  MARKER 30 662.800000 "BGM09 师傅从没听过" 0 0 1 B
+  MARKER 10 693.760000 "BGM10 靠啊" 0 0 1 B
+  MARKER 31 725.760000 "BGM10 两只靴子" 0 0 1 B
+  MARKER 32 755.760000 "BGM10 催后船靠岸" 0 0 1 B
+  MARKER 11 767.560000 "BGM11 水碗的高度" 0 0 1 B
+  MARKER 33 782.560000 "BGM11 确认时辰" 0 0 1 B
+  MARKER 34 810.560000 "BGM11 水碗碰手" 0 0 1 B
+  MARKER 12 856.520000 "BGM12 门口亮着" 0 0 1 B
+  MARKER 35 888.520000 "BGM12 留下一只碗" 0 0 1 B
+  MARKER 36 936.520000 "BGM12 窗栓松动" 0 0 1 B
+  <TRACK
+    NAME "BGM01 半盏热水"
+    VOLPAN 1 0 -1 -1 1
+    <ITEM
+      POSITION 0.000000
+      LENGTH 75.720000000
+      LOOP 0
+      FADEIN 1 0.06 0 1 0 0 0
+      FADEOUT 1 1.5 0 1 0 0 0
+      NAME "第一卷第008章 接班的灯"
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      <SOURCE FLAC
+        FILE "BGM01_第一卷第008章_接班的灯_配乐/BGM/BGM01_半盏热水_69.flac"
+      >
+    >
+  >
+  <TRACK
+    NAME "BGM02 有人应我么"
+    VOLPAN 1 0 -1 -1 1
+    <ITEM
+      POSITION 78.720000
+      LENGTH 83.640000000
+      LOOP 0
+      FADEIN 1 0.06 0 1 0 0 0
+      FADEOUT 1 3 0 1 0 0 0
+      NAME "第四卷第004章 没人来换班"
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      <SOURCE FLAC
+        FILE "BGM02_第四卷第004章_没人来换班_配乐/BGM/BGM02_有人应我么_70.flac"
+      >
+    >
+  >
+  <TRACK
+    NAME "BGM03 头一声"
+    VOLPAN 1 0 -1 -1 1
+    <ITEM
+      POSITION 165.360000
+      LENGTH 29.880000000
+      LOOP 0
+      FADEIN 1 0.06 0 1 0 0 0
+      FADEOUT 1 1.5 0 1 0 0 0
+      NAME "第六卷第004章 我叫乔木"
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      <SOURCE FLAC
+        FILE "BGM03_第六卷第004章_我叫乔木_配乐/BGM/BGM03_头一声_71.flac"
+      >
+    >
+  >
+  <TRACK
+    NAME "BGM04 浪落以后"
+    VOLPAN 1 0 -1 -1 1
+    <ITEM
+      POSITION 198.240000
+      LENGTH 66.600000000
+      LOOP 0
+      FADEIN 1 0.06 0 1 0 0 0
+      FADEOUT 1 1.5 0 1 0 0 0
+      NAME "第七卷第002章 舱板下的回应"
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      <SOURCE FLAC
+        FILE "BGM04_第七卷第002章_舱板下的回应_配乐/BGM/BGM04_浪落以后_72.flac"
+      >
+    >
+  >
+  <TRACK
+    NAME "BGM05 她怎么知道"
+    VOLPAN 1 0 -1 -1 1
+    <ITEM
+      POSITION 267.840000
+      LENGTH 67.560000000
+      LOOP 0
+      FADEIN 1 0.06 0 1 0 0 0
+      FADEOUT 1 3 0 1 0 0 0
+      NAME "第八卷第002章 不能回来的人"
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      <SOURCE FLAC
+        FILE "BGM05_第八卷第002章_不能回来的人_配乐/BGM/BGM05_她怎么知道_73.flac"
+      >
+    >
+  >
+  <TRACK
+    NAME "BGM06 炉子后边"
+    VOLPAN 1 0 -1 -1 1
+    <ITEM
+      POSITION 338.400000
+      LENGTH 82.880000000
+      LOOP 0
+      FADEIN 1 0.06 0 1 0 0 0
+      FADEOUT 1 3 0 1 0 0 0
+      NAME "第十三卷第005章 还有几天"
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      <SOURCE FLAC
+        FILE "BGM06_第十三卷第005章_还有几天_配乐/BGM/BGM06_炉子后边_74.flac"
+      >
+    >
+  >
+  <TRACK
+    NAME "BGM07 旗还挨着"
+    VOLPAN 1 0 -1 -1 1
+    <ITEM
+      POSITION 424.280000
+      LENGTH 89.800000000
+      LOOP 0
+      FADEIN 1 0.06 0 1 0 0 0
+      FADEOUT 1 1.5 0 1 0 0 0
+      NAME "第十五卷第004章 并排立的旗"
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      <SOURCE FLAC
+        FILE "BGM07_第十五卷第004章_并排立的旗_配乐/BGM/BGM07_旗还挨着_75.flac"
+      >
+    >
+  >
+  <TRACK
+    NAME "BGM08 两扇门"
+    VOLPAN 1 0 -1 -1 1
+    <ITEM
+      POSITION 517.080000
+      LENGTH 60.720000000
+      LOOP 0
+      FADEIN 1 0.06 0 1 0 0 0
+      FADEOUT 1 7 0 1 0 0 0
+      NAME "第十八卷第002章 祖辈的门"
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      <SOURCE FLAC
+        FILE "BGM08_第十八卷第002章_祖辈的门_配乐/BGM/BGM08_两扇门_76.flac"
+      >
+    >
+  >
+  <TRACK
+    NAME "BGM09 等一句答话"
+    VOLPAN 1 0 -1 -1 1
+    <ITEM
+      POSITION 580.800000
+      LENGTH 109.960000000
+      LOOP 0
+      FADEIN 1 0.06 0 1 0 0 0
+      FADEOUT 1 3 0 1 0 0 0
+      NAME "第二十三卷第006章 不肯听话的旧器"
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      <SOURCE FLAC
+        FILE "BGM09_第二十三卷第006章_不肯听话的旧器_配乐/BGM/BGM09_等一句答话_77.flac"
+      >
+    >
+  >
+  <TRACK
+    NAME "BGM10 靠啊"
+    VOLPAN 1 0 -1 -1 1
+    <ITEM
+      POSITION 693.760000
+      LENGTH 70.800000000
+      LOOP 0
+      FADEIN 1 0.06 0 1 0 0 0
+      FADEOUT 1 1.5 0 1 0 0 0
+      NAME "第二十五卷第004章 船终于靠上"
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      <SOURCE FLAC
+        FILE "BGM10_第二十五卷第004章_船终于靠上_配乐/BGM/BGM10_靠啊_78.flac"
+      >
+    >
+  >
+  <TRACK
+    NAME "BGM11 水碗的高度"
+    VOLPAN 1 0 -1 -1 1
+    <ITEM
+      POSITION 767.560000
+      LENGTH 85.960000000
+      LOOP 0
+      FADEIN 1 0.06 0 1 0 0 0
+      FADEOUT 1 3 0 1 0 0 0
+      NAME "第二十九卷第007章 过了这段路"
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      <SOURCE FLAC
+        FILE "BGM11_第二十九卷第007章_过了这段路_配乐/BGM/BGM11_水碗的高度_79.flac"
+      >
+    >
+  >
+  <TRACK
+    NAME "BGM12 门口亮着"
+    VOLPAN 1 0 -1 -1 1
+    <ITEM
+      POSITION 856.520000
+      LENGTH 97.840000000
+      LOOP 0
+      FADEIN 1 0.06 0 1 0 0 0
+      FADEOUT 1 3 0 1 0 0 0
+      NAME "第三十卷第008章 有人敲门"
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      <SOURCE FLAC
+        FILE "BGM12_第三十卷第008章_有人敲门_配乐/BGM/BGM12_门口亮着_80.flac"
+      >
+    >
+  >
+>

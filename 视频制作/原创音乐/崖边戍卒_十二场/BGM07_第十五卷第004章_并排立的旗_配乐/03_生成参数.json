@@ -1,0 +1,25 @@
+{
+  "chapter": "第十五卷第004章 并排立的旗",
+  "style": "《崖边戍卒》有声书。单曲保持主音、调式和编制，给对白留出空间。",
+  "cues": [
+    {
+      "id": "BGM07",
+      "title": "旗还挨着",
+      "range": "第十五卷第004章 并排立的旗 L227–259「他赶到退下来的人中间，朝身」至「，蹲下去把硌进脚心那粒砂抠掉。」",
+      "plot": "陈渡抢车旁阵地，石望、梁骁两班人终于接在一起，追兵被叫回。",
+      "emotion": "一大一小两面旗还立着，旗下却已缺到要隔街喊人来换。陈渡连脚踝都给自己人勾住，眼前全是散兵。先听见梁骁粗嗓门，后看见石望缺牙还在笑。听众直到两边人撞在一起才敢出气。真正让人安心的是刚才还在追的人肯转身守回来。半条街的人声乱成一团，脚下逐渐踩齐。",
+      "genre": "行进战乐",
+      "lead": "圆号",
+      "instruments": "低区圆号、军鼓弱奏、大鼓",
+      "tonality": "D多利亚",
+      "duration": 90,
+      "caption": "Stay in D Dorian and one consistent style throughout, 108 BPM, restrained martial field score, low French horns D F G with B natural, soft dry snare and bass drum. Two offset horn calls lock together after halfway, narrow to a single pulse and clean release. No fanfare. Restrained dynamics, space for narration, no modulation, no vocals.",
+      "source": "06-正文/第十五卷/第004章.md",
+      "setup": "一大一小两面旗还立着，旗下却已缺到要隔街喊人来换。陈渡连脚踝都给自己人勾住，眼前全是散兵。",
+      "thought": "先听见梁骁粗嗓门，后看见石望缺牙还在笑。听众直到两边人撞在一起才敢出气。真正让人安心的是刚才还在追的人肯转身守回来。",
+      "atmosphere": "半条街的人声乱成一团，脚下逐渐踩齐。",
+      "bpm": 108,
+      "direction": "先错开两声号，喊“来了”后合拍。留最后四分之一给收追兵，力度回落，让军令穿出来。"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "BGM01",
+    "cue": {
+      "id": "BGM01",
+      "title": "半盏热水",
+      "range": "第一卷第008章 接班的灯 L65–85「“再等会儿。”林霰在窗边让」至「人端着灯进来，总算能腾得出手。」",
+      "plot": "林霰让出窗边，霍山讲起白汀人替班，陈渡用凳子顶门。",
+      "emotion": "风刮得门响，众人盯着矮桩。灯停稳了，屋里才有闲心问锅底那一勺饭。陈渡听着两个陌生人分毡喝水，手上就替下一个进门的人腾了地方。听众先跟着看远处，再靠近屋里这群人，白汀求援的重量留到以后。冷风隔在窗外，锅巴的笑话要听得清。",
+      "genre": "山地原声小品",
+      "lead": "尼龙弦吉他",
+      "instruments": "指弹吉他、立式贝斯",
+      "tonality": "D宫五声",
+      "duration": 76,
+      "caption": "Stay in D major pentatonic and one consistent style throughout, 72 BPM, warm acoustic folk miniature, soft fingerpicked nylon guitar D E A then wait, upright bass on alternate downbeats. Widen the picking gently halfway, leave a gap for the joke, end on a quiet open fifth. Restrained dynamics, space for narration, no modulation, no vocals.",
+      "source": "06-正文/第一卷/第008章.md",
+      "setup": "风刮得门响，众人盯着矮桩。灯停稳了，屋里才有闲心问锅底那一勺饭。",
+      "thought": "陈渡听着两个陌生人分毡喝水，手上就替下一个进门的人腾了地方。听众先跟着看远处，再靠近屋里这群人，白汀求援的重量留到以后。",
+      "atmosphere": "冷风隔在窗外，锅巴的笑话要听得清。",
+      "bpm": 72,
+      "direction": "灯稳后两音试探，讲到饼时才添低音，凳子顶门时留空五度。给霍山两次卖关子各留一口气。"
+    },
+    "item": {
+      "name": "BGM01-f15416aa96",
+      "mode": "纯音乐",
+      "lyrics": "",
+      "duration": 76,
+      "count": 1,
+      "caption": "Instrumental underscore, instruments only. Stay in D major pentatonic and one consistent style throughout, 72 BPM, warm acoustic folk miniature, soft fingerpicked nylon guitar D E A then wait, upright bass on alternate downbeats. Widen the picking gently halfway, leave a gap for the joke, end on a quiet open fifth. Restrained dynamics, space for narration, no modulation, no vocals."
+    },
+    "status": "完成",
+    "job": 69,
+    "seed": 1595901676,
+    "file": "BGM01_半盏热水_69.flac",
+    "seconds": 75.72,
+    "peak": 0.846665620803833,
+    "listening": "人声及情绪待试听"
+  }
+]

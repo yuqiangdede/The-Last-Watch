@@ -1,0 +1,39 @@
+[
+  {
+    "id": "BGM08",
+    "cue": {
+      "id": "BGM08",
+      "title": "两扇门",
+      "range": "第十八卷第002章 祖辈的门 L225–237「过了门，只剩一条挨着人家后」至「后来连门也瞧不见了。」",
+      "plot": "出石门看见亮窗，小年倒鞋里的水，远处一截屋顶滑进水里。",
+      "emotion": "走过贴墙的窄路，窗下有人端着饭碗，伤员也交回了家人。身体先认定已经安全。陈渡听她抱怨脚趾，读者几乎能笑出声。外甥女问姨今晚住哪儿，视线才被牵回去。屋子碎了，门还一开一合，失去住处比冰层本身更叫人心凉。日光透过两层屋檐，远处的毁坏看得清，听不清。",
+      "genre": "印象派室内小品",
+      "lead": "颤音琴",
+      "instruments": "关马达颤音琴、弦乐泛音",
+      "tonality": "C利底亚",
+      "duration": 61,
+      "caption": "Stay in C Lydian and one consistent style throughout, 64 BPM, impressionist chamber miniature, soft motorless vibraphone C E F sharp G, quiet sustained violin harmonics. Bright spaced notes then remove the top note gradually, two lingering low tones dissolving softly. Restrained dynamics, space for narration, no modulation, no vocals.",
+      "source": "06-正文/第十八卷/第002章.md",
+      "setup": "走过贴墙的窄路，窗下有人端着饭碗，伤员也交回了家人。身体先认定已经安全。",
+      "thought": "陈渡听她抱怨脚趾，读者几乎能笑出声。外甥女问姨今晚住哪儿，视线才被牵回去。屋子碎了，门还一开一合，失去住处比冰层本身更叫人心凉。",
+      "atmosphere": "日光透过两层屋檐，远处的毁坏看得清，听不清。",
+      "bpm": 64,
+      "direction": "从亮处进，湿鞋的玩笑不加重音，问住处后每次少一个高音。门消失时让尾响也散掉，避免灾难重击。"
+    },
+    "item": {
+      "name": "BGM08-437d362008",
+      "mode": "纯音乐",
+      "lyrics": "",
+      "duration": 61,
+      "count": 1,
+      "caption": "Instrumental underscore, instruments only. Stay in C Lydian and one consistent style throughout, 64 BPM, impressionist chamber miniature, soft motorless vibraphone C E F sharp G, quiet sustained violin harmonics. Bright spaced notes then remove the top note gradually, two lingering low tones dissolving softly. Restrained dynamics, space for narration, no modulation, no vocals."
+    },
+    "status": "完成",
+    "job": 76,
+    "seed": 1480861965,
+    "file": "BGM08_两扇门_76.flac",
+    "seconds": 60.72,
+    "peak": 0.8591943979263306,
+    "listening": "人声及情绪待试听"
+  }
+]
