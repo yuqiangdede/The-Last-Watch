@@ -1,0 +1,58 @@
+[
+  {
+    "id": "BGM01",
+    "cue": {
+      "id": "BGM01",
+      "title": "回望七折岩",
+      "range": "第73段「陈渡回头。哨门透着光，坡」至第96段「那一小堆，往我这边拐。”」",
+      "plot": "山獾号离哨下行，身后的灯还亮着",
+      "emotion": "缓缓提速，温暖远去后转入陌生路段",
+      "instruments": "木吉他、大提琴",
+      "duration": 78,
+      "caption": "Minimal cinematic chamber underscore in D minor, falling two-note motif. 84 BPM, soft guitar harmonics give way to restless cello pulses, darkening. Sparse midrange, restrained dynamics under narration, gentle decaying tail."
+    },
+    "item": {
+      "name": "BGM01-b1f66a0219",
+      "mode": "纯音乐",
+      "lyrics": "",
+      "duration": 78,
+      "count": 1,
+      "caption": "Instrumental underscore, instruments only. Minimal cinematic chamber underscore in D minor, falling two-note motif. 84 BPM, soft guitar harmonics give way to restless cello pulses, darkening. Sparse midrange, restrained dynamics under narration, gentle decaying tail."
+    },
+    "status": "完成",
+    "job": 37,
+    "seed": 908202440,
+    "file": "BGM01_回望七折岩_37.flac",
+    "seconds": 77.24,
+    "peak": 0.9953360557556152,
+    "listening": "人声及情绪待试听"
+  },
+  {
+    "id": "BGM02",
+    "cue": {
+      "id": "BGM02",
+      "title": "盾沿的缺口",
+      "range": "第121段「陈渡松开门把。洞里有人喊」至第146段「外一辆车也把灯转了过来。」",
+      "plot": "陈渡准备接担架，车灯扫到盾后的人",
+      "emotion": "持续加压至逼近洞口，末音悬住不给胜负",
+      "instruments": "低弦、弱音圆号、低鼓",
+      "duration": 85,
+      "caption": "Minimal cinematic chamber underscore in D minor, falling two-note motif. 104 BPM, urgent low string ostinato, muted horn swells and deep restrained toms, unresolved suspended chord fading. Sparse midrange, restrained dynamics under narration, gentle decaying tail."
+    },
+    "item": {
+      "name": "BGM02-fb04acd864",
+      "mode": "纯音乐",
+      "lyrics": "",
+      "duration": 85,
+      "count": 1,
+      "caption": "Instrumental underscore, instruments only. Minimal cinematic chamber underscore in D minor, falling two-note motif. 104 BPM, urgent low string ostinato, muted horn swells and deep restrained toms, unresolved suspended chord fading. Sparse midrange, restrained dynamics under narration, gentle decaying tail."
+    },
+    "status": "完成",
+    "job": 38,
+    "seed": 1949912120,
+    "file": "BGM02_盾沿的缺口_38.flac",
+    "seconds": 83.4,
+    "peak": 0.7896513938903809,
+    "listening": "人声及情绪待试听"
+  }
+]

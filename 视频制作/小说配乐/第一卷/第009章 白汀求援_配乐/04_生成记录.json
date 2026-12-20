@@ -1,0 +1,83 @@
+[
+  {
+    "id": "BGM01",
+    "cue": {
+      "id": "BGM01",
+      "title": "弯下的骑手",
+      "range": "第41段「蹄声急了一阵，到了弯下忽」至第65段「“洞口还有人守吗？”」",
+      "plot": "伤腿骑手挣着报信，陈渡俯身听他说明洞口处境",
+      "emotion": "中弱急促转为压低，给报信留足间隔",
+      "instruments": "大提琴、框鼓",
+      "duration": 80,
+      "caption": "Minimal cinematic chamber underscore in D minor, falling two-note motif. 96 BPM, limping cello ostinato and soft frame drum recede into hushed bowed notes. Sparse midrange, restrained dynamics under narration, gentle decaying tail."
+    },
+    "item": {
+      "name": "BGM01-4e7f9e6c20",
+      "mode": "纯音乐",
+      "lyrics": "",
+      "duration": 80,
+      "count": 1,
+      "caption": "Instrumental underscore, instruments only. Minimal cinematic chamber underscore in D minor, falling two-note motif. 96 BPM, limping cello ostinato and soft frame drum recede into hushed bowed notes. Sparse midrange, restrained dynamics under narration, gentle decaying tail."
+    },
+    "status": "完成",
+    "job": 34,
+    "seed": 1944574878,
+    "error": "音频需复核 74.2s peak=0.9158165454864502"
+  },
+  {
+    "id": "BGM01",
+    "cue": {
+      "id": "BGM01",
+      "title": "弯下的骑手",
+      "range": "第41段「蹄声急了一阵，到了弯下忽」至第65段「“洞口还有人守吗？”」",
+      "plot": "伤腿骑手挣着报信，陈渡俯身听他说明洞口处境",
+      "emotion": "中弱急促转为压低，给报信留足间隔",
+      "instruments": "大提琴、框鼓",
+      "duration": 80,
+      "caption": "Minimal cinematic chamber underscore in D minor, falling two-note motif. 96 BPM, limping cello ostinato and soft frame drum recede into hushed bowed notes. Sparse midrange, restrained dynamics under narration, gentle decaying tail."
+    },
+    "item": {
+      "name": "BGM01-3a77b5681f",
+      "mode": "纯音乐",
+      "lyrics": "",
+      "duration": 80,
+      "count": 1,
+      "caption": "Instrumental underscore, instruments only. Minimal cinematic chamber underscore in D minor, falling two-note motif. 96 BPM, limping cello ostinato and soft frame drum recede into hushed bowed notes. Sparse midrange, restrained dynamics under narration, gentle decaying tail."
+    },
+    "status": "完成",
+    "job": 35,
+    "seed": 1460902883,
+    "file": "BGM01_弯下的骑手_35.flac",
+    "seconds": 79.36,
+    "peak": 0.9083249568939209,
+    "listening": "人声及情绪待试听"
+  },
+  {
+    "id": "BGM02",
+    "cue": {
+      "id": "BGM02",
+      "title": "山獾号的钥匙",
+      "range": "第113段「霍山从挂钩上摘下山獾号的」至第137段「我领过弯就来给你回话。”」",
+      "plot": "霍山摘钥匙，陈渡与同伴分担出车和留守",
+      "emotion": "从决断到行动，中等力度推进至交接",
+      "instruments": "中低弦、圆号",
+      "duration": 74,
+      "caption": "Minimal cinematic chamber underscore in D minor, falling two-note motif. 90 BPM, purposeful low strings, distant muted horn on open fifths, restrained march dissolves. Sparse midrange, restrained dynamics under narration, gentle decaying tail."
+    },
+    "item": {
+      "name": "BGM02-657c65ac4b",
+      "mode": "纯音乐",
+      "lyrics": "",
+      "duration": 74,
+      "count": 1,
+      "caption": "Instrumental underscore, instruments only. Minimal cinematic chamber underscore in D minor, falling two-note motif. 90 BPM, purposeful low strings, distant muted horn on open fifths, restrained march dissolves. Sparse midrange, restrained dynamics under narration, gentle decaying tail."
+    },
+    "status": "完成",
+    "job": 36,
+    "seed": 2081909202,
+    "file": "BGM02_山獾号的钥匙_36.flac",
+    "seconds": 73.96,
+    "peak": 0.9958655834197998,
+    "listening": "人声及情绪待试听"
+  }
+]

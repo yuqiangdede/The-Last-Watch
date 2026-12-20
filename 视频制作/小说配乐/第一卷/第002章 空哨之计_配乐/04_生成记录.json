@@ -1,0 +1,58 @@
+[
+  {
+    "id": "BGM01",
+    "cue": {
+      "id": "BGM01",
+      "title": "山里有人听",
+      "range": "第33段「林霰探身往洞外看了看，接」至第56段「到他们脚底下这条阴沟里。」",
+      "plot": "三人从接收盒追索窃听者",
+      "emotion": "弱起，断续短句穿过辨听和推断即止",
+      "instruments": "低音单簧管、拨弦",
+      "duration": 54,
+      "caption": "Minimal cinematic chamber underscore in D minor, falling two-note motif. 72 BPM, furtive bass clarinet fragments and spaced plucked bass, unresolved. Sparse midrange, restrained dynamics under narration, gentle decaying tail."
+    },
+    "item": {
+      "name": "BGM01-af1ea23347",
+      "mode": "纯音乐",
+      "lyrics": "",
+      "duration": 54,
+      "count": 1,
+      "caption": "Instrumental underscore, instruments only. Minimal cinematic chamber underscore in D minor, falling two-note motif. 72 BPM, furtive bass clarinet fragments and spaced plucked bass, unresolved. Sparse midrange, restrained dynamics under narration, gentle decaying tail."
+    },
+    "status": "完成",
+    "job": 20,
+    "seed": 675441445,
+    "file": "BGM01_山里有人听_20.flac",
+    "seconds": 53.32,
+    "peak": 0.953586220741272,
+    "listening": "人声及情绪待试听"
+  },
+  {
+    "id": "BGM02",
+    "cue": {
+      "id": "BGM02",
+      "title": "贴近哨墙",
+      "range": "第97段「山脊上方响了一下。林霰指」至第115段「话时胡茬都蹭着他的耳朵。」",
+      "plot": "陈渡忍痛赶近，箱中物逐渐可见",
+      "emotion": "中弱持续推进，覆盖攀行到窥见箱口",
+      "instruments": "中提琴、低鼓",
+      "duration": 72,
+      "caption": "Minimal cinematic chamber underscore in D minor, falling two-note motif. 96 BPM, nervous muted viola ostinato over dry low toms, hanging fifth. Sparse midrange, restrained dynamics under narration, gentle decaying tail."
+    },
+    "item": {
+      "name": "BGM02-a2dc0a54d7",
+      "mode": "纯音乐",
+      "lyrics": "",
+      "duration": 72,
+      "count": 1,
+      "caption": "Instrumental underscore, instruments only. Minimal cinematic chamber underscore in D minor, falling two-note motif. 96 BPM, nervous muted viola ostinato over dry low toms, hanging fifth. Sparse midrange, restrained dynamics under narration, gentle decaying tail."
+    },
+    "status": "完成",
+    "job": 21,
+    "seed": 1686715812,
+    "file": "BGM02_贴近哨墙_21.flac",
+    "seconds": 71.76,
+    "peak": 0.9292023181915283,
+    "listening": "人声及情绪待试听"
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "BGM01",
+    "cue": {
+      "id": "BGM01",
+      "title": "坡上一点亮",
+      "range": "第25段「第二天，天还没亮，去接班」至第43段「来，专为替你站一班岗？”」",
+      "plot": "接班人折返，窗边的人看见山坡灯光",
+      "emotion": "等候中透出暖意，弱奏一轮给闲谈留空",
+      "instruments": "木吉他、中提琴",
+      "duration": 62,
+      "caption": "Minimal cinematic chamber underscore in D minor, falling two-note motif. 68 BPM, intimate fingerpicked guitar and warm muted viola, spacious gentle sway. Sparse midrange, restrained dynamics under narration, gentle decaying tail."
+    },
+    "item": {
+      "name": "BGM01-dc79efbf92",
+      "mode": "纯音乐",
+      "lyrics": "",
+      "duration": 62,
+      "count": 1,
+      "caption": "Instrumental underscore, instruments only. Minimal cinematic chamber underscore in D minor, falling two-note motif. 68 BPM, intimate fingerpicked guitar and warm muted viola, spacious gentle sway. Sparse midrange, restrained dynamics under narration, gentle decaying tail."
+    },
+    "status": "完成",
+    "job": 32,
+    "seed": 235521030,
+    "file": "BGM01_坡上一点亮_32.flac",
+    "seconds": 62.0,
+    "peak": 0.8638479709625244,
+    "listening": "人声及情绪待试听"
+  },
+  {
+    "id": "BGM02",
+    "cue": {
+      "id": "BGM02",
+      "title": "无人取灯",
+      "range": "第137段「“这两个坐不了，得躺着。」至第149段「压着电台。杜衡没再说话。」",
+      "plot": "伤者等车，白汀方向迟迟没有车来",
+      "emotion": "从期待落向不安，末尾十秒抽空",
+      "instruments": "毡琴、低弦",
+      "duration": 55,
+      "caption": "Minimal cinematic chamber underscore in D minor, falling two-note motif. 56 BPM, lonely felt piano motif increasingly far apart, faint bass drone fades away. Sparse midrange, restrained dynamics under narration, gentle decaying tail."
+    },
+    "item": {
+      "name": "BGM02-2a603c9bd7",
+      "mode": "纯音乐",
+      "lyrics": "",
+      "duration": 55,
+      "count": 1,
+      "caption": "Instrumental underscore, instruments only. Minimal cinematic chamber underscore in D minor, falling two-note motif. 56 BPM, lonely felt piano motif increasingly far apart, faint bass drone fades away. Sparse midrange, restrained dynamics under narration, gentle decaying tail."
+    },
+    "status": "完成",
+    "job": 33,
+    "seed": 380425388,
+    "file": "BGM02_无人取灯_33.flac",
+    "seconds": 54.84,
+    "peak": 0.943274974822998,
+    "listening": "人声及情绪待试听"
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "BGM01",
+    "cue": {
+      "id": "BGM01",
+      "title": "车尾接车头",
+      "range": "第17段「冯师傅的车往后退了一点，」至第40段「再把半扇车门往外推一截。」",
+      "plot": "陈渡要车后退，坡下却还在来车",
+      "emotion": "中弱，反复挤压，留出喊话间隙",
+      "instruments": "低弦、边鼓",
+      "duration": 68,
+      "caption": "Minimal cinematic chamber underscore in D minor, falling two-note motif. 94 BPM, syncopated low strings with muted rim taps, mounting frustration. Sparse midrange, restrained dynamics under narration, gentle decaying tail."
+    },
+    "item": {
+      "name": "BGM01-222405c959",
+      "mode": "纯音乐",
+      "lyrics": "",
+      "duration": 68,
+      "count": 1,
+      "caption": "Instrumental underscore, instruments only. Minimal cinematic chamber underscore in D minor, falling two-note motif. 94 BPM, syncopated low strings with muted rim taps, mounting frustration. Sparse midrange, restrained dynamics under narration, gentle decaying tail."
+    },
+    "status": "完成",
+    "job": 30,
+    "seed": 411181316,
+    "file": "BGM01_车尾接车头_30.flac",
+    "seconds": 67.96,
+    "peak": 0.9707410335540771,
+    "listening": "人声及情绪待试听"
+  },
+  {
+    "id": "BGM02",
+    "cue": {
+      "id": "BGM02",
+      "title": "绷紧的腿",
+      "range": "第113段「他按下去，开口时嗓子有点」至第133段「抬起左手，朝后面招了招。」",
+      "plot": "陈渡按下电台，在车旁撑着等车过",
+      "emotion": "强忍到略松，保持一段稳定步速再淡出",
+      "instruments": "大提琴、钢琴",
+      "duration": 69,
+      "caption": "Minimal cinematic chamber underscore in D minor, falling two-note motif. 76 BPM, sustained tense cello with isolated piano fifths, gradually soften. Sparse midrange, restrained dynamics under narration, gentle decaying tail."
+    },
+    "item": {
+      "name": "BGM02-3c892de238",
+      "mode": "纯音乐",
+      "lyrics": "",
+      "duration": 69,
+      "count": 1,
+      "caption": "Instrumental underscore, instruments only. Minimal cinematic chamber underscore in D minor, falling two-note motif. 76 BPM, sustained tense cello with isolated piano fifths, gradually soften. Sparse midrange, restrained dynamics under narration, gentle decaying tail."
+    },
+    "status": "完成",
+    "job": 31,
+    "seed": 1262003713,
+    "file": "BGM02_绷紧的腿_31.flac",
+    "seconds": 68.4,
+    "peak": 0.9425439834594727,
+    "listening": "人声及情绪待试听"
+  }
+]

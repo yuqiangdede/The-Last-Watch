@@ -1,0 +1,58 @@
+[
+  {
+    "id": "BGM01",
+    "cue": {
+      "id": "BGM01",
+      "title": "盐粒",
+      "range": "第1段「巴老汉的骡子站在弯道上吃」至第17段「按着枪走过来，才收了脚。」",
+      "plot": "陈渡一行发现老巴，骡子还在吃盐",
+      "emotion": "从寻常到发冷，弱奏近一分钟，留出辨认时间",
+      "instruments": "毡琴、低弦",
+      "duration": 58,
+      "caption": "Minimal cinematic chamber underscore in D minor, falling two-note motif. 62 BPM, isolated felt piano over cold bowed bass, slowly darkening. Sparse midrange, restrained dynamics under narration, gentle decaying tail."
+    },
+    "item": {
+      "name": "BGM01-621e957578",
+      "mode": "纯音乐",
+      "lyrics": "",
+      "duration": 58,
+      "count": 1,
+      "caption": "Instrumental underscore, instruments only. Minimal cinematic chamber underscore in D minor, falling two-note motif. 62 BPM, isolated felt piano over cold bowed bass, slowly darkening. Sparse midrange, restrained dynamics under narration, gentle decaying tail."
+    },
+    "status": "完成",
+    "job": 18,
+    "seed": 25315653,
+    "file": "BGM01_盐粒_18.flac",
+    "seconds": 57.88,
+    "peak": 0.9548397064208984,
+    "listening": "人声及情绪待试听"
+  },
+  {
+    "id": "BGM02",
+    "cue": {
+      "id": "BGM02",
+      "title": "两针白线",
+      "range": "第121段「林霰绕到棚后，红泥上有几」至第144段「到南口了，正准备上山。”」",
+      "plot": "林霰循脚印查找，陈渡认出绳头",
+      "emotion": "细碎疑虑聚成急迫，渐强一轮后给呼叫让位",
+      "instruments": "拨弦、框鼓",
+      "duration": 68,
+      "caption": "Minimal cinematic chamber underscore in D minor, falling two-note motif. 88 BPM, tense cello pizzicato and muffled frame drum, gathering pulse then thin out. Sparse midrange, restrained dynamics under narration, gentle decaying tail."
+    },
+    "item": {
+      "name": "BGM02-ded9871874",
+      "mode": "纯音乐",
+      "lyrics": "",
+      "duration": 68,
+      "count": 1,
+      "caption": "Instrumental underscore, instruments only. Minimal cinematic chamber underscore in D minor, falling two-note motif. 88 BPM, tense cello pizzicato and muffled frame drum, gathering pulse then thin out. Sparse midrange, restrained dynamics under narration, gentle decaying tail."
+    },
+    "status": "完成",
+    "job": 19,
+    "seed": 897114985,
+    "file": "BGM02_两针白线_19.flac",
+    "seconds": 67.08,
+    "peak": 0.9872298240661621,
+    "listening": "人声及情绪待试听"
+  }
+]

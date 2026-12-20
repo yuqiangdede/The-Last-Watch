@@ -1,0 +1,58 @@
+[
+  {
+    "id": "BGM01",
+    "cue": {
+      "id": "BGM01",
+      "title": "西缺口",
+      "range": "第25段「拖架停在西缺口。两个搬运」至第49段「，鞋面上还压着人家的脚。」",
+      "plot": "拖架停下，陈渡抢近时脚被卡住",
+      "emotion": "中强，分两次加压，困住时抽掉节拍",
+      "instruments": "大提琴、皮鼓",
+      "duration": 86,
+      "caption": "Minimal cinematic chamber underscore in D minor, falling two-note motif. 110 BPM, urgent staccato cellos and taut skin drums in two waves, dissolve to a drone. Sparse midrange, restrained dynamics under narration, gentle decaying tail."
+    },
+    "item": {
+      "name": "BGM01-444d2205c0",
+      "mode": "纯音乐",
+      "lyrics": "",
+      "duration": 86,
+      "count": 1,
+      "caption": "Instrumental underscore, instruments only. Minimal cinematic chamber underscore in D minor, falling two-note motif. 110 BPM, urgent staccato cellos and taut skin drums in two waves, dissolve to a drone. Sparse midrange, restrained dynamics under narration, gentle decaying tail."
+    },
+    "status": "完成",
+    "job": 22,
+    "seed": 402176598,
+    "file": "BGM01_西缺口_22.flac",
+    "seconds": 85.12,
+    "peak": 0.9464370012283325,
+    "listening": "人声及情绪待试听"
+  },
+  {
+    "id": "BGM02",
+    "cue": {
+      "id": "BGM02",
+      "title": "穿绳",
+      "range": "第121段「“这是我丢的那块。你摸摸」至第132段「还没有一个人能说准名字。」",
+      "plot": "林霰认回凭证，老巴之死仍无答案",
+      "emotion": "弱奏半分钟后延长余音，末段留白",
+      "instruments": "毡琴、中提琴",
+      "duration": 48,
+      "caption": "Minimal cinematic chamber underscore in D minor, falling two-note motif. 64 BPM, tender felt piano and muted viola, bittersweet open ending. Sparse midrange, restrained dynamics under narration, gentle decaying tail."
+    },
+    "item": {
+      "name": "BGM02-0c11fc7986",
+      "mode": "纯音乐",
+      "lyrics": "",
+      "duration": 48,
+      "count": 1,
+      "caption": "Instrumental underscore, instruments only. Minimal cinematic chamber underscore in D minor, falling two-note motif. 64 BPM, tender felt piano and muted viola, bittersweet open ending. Sparse midrange, restrained dynamics under narration, gentle decaying tail."
+    },
+    "status": "完成",
+    "job": 23,
+    "seed": 267753312,
+    "file": "BGM02_穿绳_23.flac",
+    "seconds": 47.28,
+    "peak": 0.8562358617782593,
+    "listening": "人声及情绪待试听"
+  }
+]

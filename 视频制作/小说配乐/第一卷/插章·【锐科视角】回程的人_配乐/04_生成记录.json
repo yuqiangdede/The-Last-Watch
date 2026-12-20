@@ -1,0 +1,58 @@
+[
+  {
+    "id": "BGM01",
+    "cue": {
+      "id": "BGM01",
+      "title": "托铃",
+      "range": "第1段「岑岚伸手托住骡铃，想听清」至第10段「“还在他手里。”」",
+      "plot": "岑岚想辨清老人的喊声",
+      "emotion": "低声悬疑，保持一分钟不提示她的去向",
+      "instruments": "低音单簧管、低弦",
+      "duration": 60,
+      "caption": "Minimal cinematic chamber underscore in D minor, falling two-note motif. 58 BPM, uneasy bass clarinet and shadowy sustained cellos, long rests. Sparse midrange, restrained dynamics under narration, gentle decaying tail."
+    },
+    "item": {
+      "name": "BGM01-6da2d9ebfa",
+      "mode": "纯音乐",
+      "lyrics": "",
+      "duration": 60,
+      "count": 1,
+      "caption": "Instrumental underscore, instruments only. Minimal cinematic chamber underscore in D minor, falling two-note motif. 58 BPM, uneasy bass clarinet and shadowy sustained cellos, long rests. Sparse midrange, restrained dynamics under narration, gentle decaying tail."
+    },
+    "status": "完成",
+    "job": 16,
+    "seed": 1571193348,
+    "file": "BGM01_托铃_16.flac",
+    "seconds": 59.36,
+    "peak": 0.9087673425674438,
+    "listening": "人声及情绪待试听"
+  },
+  {
+    "id": "BGM02",
+    "cue": {
+      "id": "BGM02",
+      "title": "歪枝",
+      "range": "第73段「七折岩响了枪。一声，后来」至第83段「在，才整个身子都走下去。」",
+      "plot": "岑岚听见枪响，在等候后独自踏进雪里",
+      "emotion": "短促紧张转为空落，后半撤走节拍留给最后一步",
+      "instruments": "中提琴、毡琴",
+      "duration": 65,
+      "caption": "Minimal cinematic chamber underscore in D minor, falling two-note motif. 70 BPM, tremulous viola pulse subsides into lonely felt piano, unresolved grief. Sparse midrange, restrained dynamics under narration, gentle decaying tail."
+    },
+    "item": {
+      "name": "BGM02-6eec4553c0",
+      "mode": "纯音乐",
+      "lyrics": "",
+      "duration": 65,
+      "count": 1,
+      "caption": "Instrumental underscore, instruments only. Minimal cinematic chamber underscore in D minor, falling two-note motif. 70 BPM, tremulous viola pulse subsides into lonely felt piano, unresolved grief. Sparse midrange, restrained dynamics under narration, gentle decaying tail."
+    },
+    "status": "完成",
+    "job": 17,
+    "seed": 411443687,
+    "file": "BGM02_歪枝_17.flac",
+    "seconds": 64.92,
+    "peak": 0.8631441593170166,
+    "listening": "人声及情绪待试听"
+  }
+]

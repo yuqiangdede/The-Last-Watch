@@ -1,0 +1,58 @@
+[
+  {
+    "id": "BGM01",
+    "cue": {
+      "id": "BGM01",
+      "title": "借长绳",
+      "range": "第1段「车夫半夜敲响七折岩的门，」至第24段「能看见的都是往上飘的水。」",
+      "plot": "车夫夜里求救，众人辨认下方被困者",
+      "emotion": "由急到静，听清孩子的消息后退下",
+      "instruments": "拨弦、低鼓",
+      "duration": 72,
+      "caption": "Minimal cinematic chamber underscore in D minor, falling two-note motif. 98 BPM, quick muted cello pizzicato and soft low tom, slow into long pauses. Sparse midrange, restrained dynamics under narration, gentle decaying tail."
+    },
+    "item": {
+      "name": "BGM01-0e48c209f9",
+      "mode": "纯音乐",
+      "lyrics": "",
+      "duration": 72,
+      "count": 1,
+      "caption": "Instrumental underscore, instruments only. Minimal cinematic chamber underscore in D minor, falling two-note motif. 98 BPM, quick muted cello pizzicato and soft low tom, slow into long pauses. Sparse midrange, restrained dynamics under narration, gentle decaying tail."
+    },
+    "status": "完成",
+    "job": 28,
+    "seed": 643877431,
+    "file": "BGM01_借长绳_28.flac",
+    "seconds": 71.32,
+    "peak": 0.8875713348388672,
+    "listening": "人声及情绪待试听"
+  },
+  {
+    "id": "BGM02",
+    "cue": {
+      "id": "BGM02",
+      "title": "墙上两双脚",
+      "range": "第73段「“我站这儿也看不见。你上」至第92段「“饼。”」",
+      "plot": "周穗护着两个孩子爬上墙",
+      "emotion": "悬紧后轻轻松开，足够两个孩子依次脱险",
+      "instruments": "中提琴、毡琴",
+      "duration": 78,
+      "caption": "Minimal cinematic chamber underscore in D minor, falling two-note motif. 82 BPM, trembling viola over steady felt piano, release into a gentle open sixth. Sparse midrange, restrained dynamics under narration, gentle decaying tail."
+    },
+    "item": {
+      "name": "BGM02-33e0fe3138",
+      "mode": "纯音乐",
+      "lyrics": "",
+      "duration": 78,
+      "count": 1,
+      "caption": "Instrumental underscore, instruments only. Minimal cinematic chamber underscore in D minor, falling two-note motif. 82 BPM, trembling viola over steady felt piano, release into a gentle open sixth. Sparse midrange, restrained dynamics under narration, gentle decaying tail."
+    },
+    "status": "完成",
+    "job": 29,
+    "seed": 568673193,
+    "file": "BGM02_墙上两双脚_29.flac",
+    "seconds": 77.8,
+    "peak": 0.7541772127151489,
+    "listening": "人声及情绪待试听"
+  }
+]

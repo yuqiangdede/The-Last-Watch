@@ -1,0 +1,58 @@
+[
+  {
+    "id": "BGM01",
+    "cue": {
+      "id": "BGM01",
+      "title": "雪上划路",
+      "range": "第17段「霍山站在门口等。」至第33段「车走不动，你下地跟我。”」",
+      "plot": "车夫给陈渡比划山路，他得争下巡道",
+      "emotion": "轻快试探，短句往返至约定落定",
+      "instruments": "拨弦、木吉他",
+      "duration": 56,
+      "caption": "Minimal cinematic chamber underscore in D minor, falling two-note motif. 84 BPM, wry plucked cello answers soft acoustic guitar in short phrases. Sparse midrange, restrained dynamics under narration, gentle decaying tail."
+    },
+    "item": {
+      "name": "BGM01-411870a9ec",
+      "mode": "纯音乐",
+      "lyrics": "",
+      "duration": 56,
+      "count": 1,
+      "caption": "Instrumental underscore, instruments only. Minimal cinematic chamber underscore in D minor, falling two-note motif. 84 BPM, wry plucked cello answers soft acoustic guitar in short phrases. Sparse midrange, restrained dynamics under narration, gentle decaying tail."
+    },
+    "status": "完成",
+    "job": 24,
+    "seed": 227307364,
+    "file": "BGM01_雪上划路_24.flac",
+    "seconds": 55.88,
+    "peak": 0.982048749923706,
+    "listening": "人声及情绪待试听"
+  },
+  {
+    "id": "BGM02",
+    "cue": {
+      "id": "BGM02",
+      "title": "半边车道",
+      "range": "第81段「车道被塌下来的石头堵了一」至第100段「你一边驮筐？”他叫住她。」",
+      "plot": "塌石挡路，陈渡和赶路人挤在沟边",
+      "emotion": "中弱，犹疑节奏绕过障碍才稍放松",
+      "instruments": "中提琴、手鼓",
+      "duration": 76,
+      "caption": "Minimal cinematic chamber underscore in D minor, falling two-note motif. 92 BPM, irregular viola figures and brushed hand drum settle into a steady tread. Sparse midrange, restrained dynamics under narration, gentle decaying tail."
+    },
+    "item": {
+      "name": "BGM02-f1af43d553",
+      "mode": "纯音乐",
+      "lyrics": "",
+      "duration": 76,
+      "count": 1,
+      "caption": "Instrumental underscore, instruments only. Minimal cinematic chamber underscore in D minor, falling two-note motif. 92 BPM, irregular viola figures and brushed hand drum settle into a steady tread. Sparse midrange, restrained dynamics under narration, gentle decaying tail."
+    },
+    "status": "完成",
+    "job": 25,
+    "seed": 1462507806,
+    "file": "BGM02_半边车道_25.flac",
+    "seconds": 75.48,
+    "peak": 0.9656994342803955,
+    "listening": "人声及情绪待试听"
+  }
+]
