@@ -37,7 +37,14 @@ for n,line in enumerate(read(P/'分段谱.txt').splitlines(),1):
   at=0
   for i,(a,b) in enumerate(parts):
    y[at:at+b-a]=x[a:b]
-   if i and a!=parts[i-1][1]:
+   if k=='V06' and i==4:
+    # Let the last harp pluck ring through the rest before the next pickup.
+    prev=parts[i-1][1]
+    size=min(round(2.28*s),end-prev,b-a)
+    elapsed=np.arange(size)[:,None]/s
+    ramp=lambda u: .5-.5*np.cos(np.pi*np.clip(u,0,1))
+    y[at:at+size]=x[prev:prev+size]*(1-ramp((elapsed-.38)/1.90))+x[a:a+size]*ramp((elapsed-.28)/.96)
+   elif i and a!=parts[i-1][1]:
     # Crossfade around the boundary, keeping downbeat positions intact.
     prev=parts[i-1][1]
     w=int((.18 if k in ['V11','V18','BGM06','BGM05','BGM11','BGM12'] else .075)*s)
@@ -54,6 +61,10 @@ for n,line in enumerate(read(P/'分段谱.txt').splitlines(),1):
    st=cue[i]['at'];dur=(b-a)/s
    points.extend([st+min(1,dur*.15),st+dur-min(1,dur*.15)])
    values.extend([(gain[i]-(1.6 if i in [0,2,5] else 0),width[i],cut[i]),(gain[i]+(1.8 if i==2 else -2 if i==6 else 0),width[i],cut[i])])
+  if k=='V06':
+   # Hold the original stereo image and tone through the decay.
+   points.insert(7,cue[4]['at']+.17)
+   values.insert(7,values[6])
   for start in range(0,length,s*8):
    u=y[start:start+s*8];time=(np.arange(len(u))+start)/s
    db,wd,ct=[np.interp(time,points,z).astype('float32')[:,None] for z in zip(*values)]
@@ -64,7 +75,9 @@ for n,line in enumerate(read(P/'分段谱.txt').splitlines(),1):
   tail=int(s*min((parts[-1][1]-parts[-1][0])/s*.8,5 if quiet else 2.4))
   y[-tail:]*=np.cos(np.linspace(0,np.pi/2,tail))[:,None]**2
   y*=.86/np.max(abs(y))
-  sf.write(dest,y,s,subtype='PCM_24')
+  tmp=dest.with_suffix('.render.flac')
+  sf.write(tmp,y,s,subtype='PCM_24')
+  tmp.replace(dest)
   sp.run(['ffmpeg','-loglevel','error','-y','-i',str(dest),'-metadata','title='+title+'（长版）','-metadata','album=崖边戍卒 · 谁来接班','-metadata',f'track={n}/16','-b:a','192k',str(web/(k+'-long.mp3'))],check=True)
   del x,y,u
  assert sf.info(dest).frames==length
