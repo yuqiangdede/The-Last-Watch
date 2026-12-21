@@ -2,7 +2,7 @@ const $=id=>document.getElementById(id), a=document.querySelector('audio')
 const paths={play:'M6 3L21 12 6 21Z',pause:'M5 4h5v16H5zm9 0h5v16h-5z',prev:'M4 4h3v16H4zm16 0L7 12l13 8z',next:'M17 4h3v16h-3zM4 4l13 8-13 8z',book:'M2 5Q7 3 12 6Q17 3 22 5V20Q17 18 12 21Q7 18 2 20ZM12 6V21',mode:'M3 6H21M3 12H14M3 18H14M18 11L22 15L18 19Z',loop:'M19 7H6Q2 7 2 12M16 4l3 3-3 3M5 17h13q4 0 4-5M8 14l-3 3 3 3M11 10l1-1v5',sound:'M2 9H6L11 5V19L6 15H2ZM15 9Q18 12 15 15M18 5Q25 12 18 19',silent:'M2 9H6L11 5V19L6 15H2ZM15 9L21 15M21 9L15 15',down:'M12 3V15M7 10L12 15L17 10M3 16V21H21V16'}
 const icon=n=>'<svg aria-hidden="true" viewBox="0 0 24 24"><path '+(['play','pause','prev','next'].includes(n)?'':'fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"')+' d="'+paths[n]+'"/></svg>'
 const clock=x=>Math.floor(x/60)+':'+String(Math.floor(x%60)).padStart(2,'0')
-let index=0,long=true,theme=true
+let index=0,long=true,theme=new URLSearchParams(location.search).get('version')!=='long'
 const lengthOf=t=>theme?t.theme.time:long?t.longTime:t.time
 tracks.forEach((t,i)=>{t.theme=themes[i];t.legacy=t.parts})
 function updateVersion(){
@@ -12,7 +12,7 @@ function updateVersion(){
   note.querySelector('.guide').textContent=theme?t.theme.note:t.note
   note.querySelector('.chapters').replaceChildren(...t.parts.map(p=>partButton(i,p,true)))
  })
- $('hint').textContent=theme?'点主题、呼应，对照听旋律':long?'点段落可跳转试听':'含第一卷原始录音'
+ $('hint').textContent=theme?'点主题、呼应，对照听旋律':long?'长版 · 点段落可跳转试听':'含第一卷原始录音'
  $('total').textContent=tracks.length+' 首 · '+clock(Math.round(tracks.reduce((sum,t)=>sum+lengthOf(t),0)))
  document.querySelectorAll('.row time').forEach((el,i)=>el.textContent=clock(Math.round(lengthOf(tracks[i]))))
  document.querySelectorAll('.chapters').forEach(el=>el.hidden=!long)
@@ -81,7 +81,7 @@ function select(i,start){
  requestId++;fetchTrack=null
  if(objectURL){URL.revokeObjectURL(objectURL);objectURL=null}
  index=(i+tracks.length)%tracks.length
- let t=tracks[index];$('error').textContent='';a.src=t.id+(theme?'-theme':long?'-long':'')+'.mp3';$('title').textContent=t.title;$('chapter').textContent=t.ch
+ let t=tracks[index];$('error').textContent='';a.src=t.id+(theme?'-theme':long?'-long':'')+'.mp3'+(long&&!theme?'?v=6':'');$('title').textContent=t.title;$('chapter').textContent=t.ch
  $('duration').textContent=clock(Math.round(lengthOf(t)));$('elapsed').textContent='0:00';$('progress').value=0
  $('download').href=a.src;$('download').download=t.title+(theme?'_主题版':long?'_长版':'_原版')+'.mp3';$('parts').replaceChildren();if(long)t.parts.forEach(p=>$('parts').append(partButton(index,p,false)));highlight();sync();if(start)play()
 }
