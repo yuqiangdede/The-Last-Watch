@@ -1,0 +1,802 @@
+[
+  {
+    "file": "V06-v1.mp3",
+    "sha256": "d942b8913aa16060aad6ca71aa7c99cba20e75def60530cca1071431879c2d70",
+    "seconds": 94.32,
+    "job": 96,
+    "seed": 1520894863,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Dark neoclassical lament in B flat minor, 58 BPM throughout. Concert harp, solo viola, soft low strings. A winding four note arpeggio threads through a dark bass pedal. A solitary viola takes up the same shape, bending the last note down with growing pain. The arpeggio falters as her fingers recognize a dead friend's token; viola cries out over sustained bass and leaves the final question open. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "16–35弓弦哀诉，56–69再落下，74秒后高音循环甜，改成悬问。",
+    "preferred": "v1"
+  },
+  {
+    "file": "V06-v2.mp3",
+    "sha256": "ccc7baf86c0287a0ed4e3b1d93e82e66edc9fa28c7981370e724f1f8f98f97d2",
+    "seconds": 94.96,
+    "job": 112,
+    "seed": 2088318813,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Dark neoclassical lament in B flat minor, 58 BPM throughout. Harp, dark viola, contrabass harmonics. Follow a winding harp arpeggio into a raw viola lament rising twice. Each high note falls by a semitone into a longer hesitation, until the last winding phrase breaks in the middle over an unresolved harmonic. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "V2 81–83秒临收又重启亮拨。V1 16–33悲鸣，55–72回落，琶音贯穿更好。",
+    "preferred": "v1"
+  },
+  {
+    "file": "V06-v3.mp3",
+    "sha256": "3eee1e0341fb4ea80ca611e54be1412743cc03fcc08539a7740e2d816bb193fb",
+    "seconds": 94.96,
+    "job": 128,
+    "seed": 1553037453,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Dark neoclassical lament in B flat minor, 58 BPM throughout. Harp, raw alto viola, bowed bass. A constant winding harp thread under two close sobbing phrases in the viola. It rises for a third time with almost unbearable intensity before sinking back to her fingertips. Let the very same arpeggio slowly unravel until one unresolved bare note remains. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "V3 0:31–0:59独奏后跳奏轻。V1 0:16低诉，0:56–1:09再起，尾留拨弦更深。",
+    "preferred": "v1"
+  },
+  {
+    "file": "V06-v4.mp3",
+    "sha256": "a1faa5477141d99b577c1c965a83f49022fdc09f4f8f8e6a54bf1637827bed63",
+    "seconds": 94.8,
+    "job": 144,
+    "seed": 1200106238,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Dark neoclassical lament in B flat minor, 58 BPM throughout. Finger harp, chest register viola, muted bass. An unbroken minor arpeggio threads under a raw low viola lament. The same line swells up an octave and drops to the bottom in one long breath. Only the winding thread is left at the end, slower and incomplete, caught on a dissonant second. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "V4前半悲深，0:59重击转追逐。V1 0:16、0:25叹息，0:56抬高，1:13退回穿绳。",
+    "preferred": "v1"
+  },
+  {
+    "file": "V06-v5.mp3",
+    "sha256": "64f3a89ed3b75d74a1094dd0e3173a2641712b2cd5890a08e38fcf4c152252c1",
+    "seconds": 94.28,
+    "job": 160,
+    "seed": 1592671412,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Dark neoclassical lament in B flat minor, 58 BPM throughout. Small harp, dark alto viola. Two low sighs over an uninterrupted gently flowing arpeggio. A single slow rising bow pressed to the point of tears, then a descent into silence while the fingers keep threading the same fragile harp figure. A suspended last interval, exactly two performers with no accents. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "V5 40–45秒停顿后加快悲情减弱。V1 16–34两次哽咽，55–71抬升退拨，琶音贯穿。",
+    "preferred": "v1"
+  },
+  {
+    "file": "V11-v1.mp3",
+    "sha256": "5deb1fe7ecf9b74fd8bac52d6b38a34021a834464198ecec291e2d2d45470cbb",
+    "seconds": 111.08,
+    "job": 97,
+    "seed": 20980689,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Romantic piano elegy in F sharp minor, 66 BPM throughout. Clear close grand piano, soft string basses. Three repeated high piano notes fall like cold rain, followed by a plunging sixth. Left hand sings a slow sighing descending line against the rain, becoming the main melody in heavy octaves as tears break through. A single wrenching dissonance resolves slowly under the last fragile high repeated note. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "46–64秒推急雨连贯，75–90偏亮，92–106弦乐骤强。压暗高音，缓收。",
+    "preferred": "v1"
+  },
+  {
+    "file": "V11-v2.mp3",
+    "sha256": "37b6b6c00a56c7c636053e80b5483d6b0d3947da1c80d3b73fe766d926cacd7b",
+    "seconds": 115.84,
+    "job": 113,
+    "seed": 1972000392,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Romantic piano elegy in F sharp minor, 66 BPM throughout. Close dark grand piano, felt damped bass strings. Three raindrops in the middle register. A left hand lament pushes through increasingly urgent falling broken chords, swelling into dark octaves. Let each returning raindrop grow softer over the last bass sigh. Intimate solo recital. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "V2 80秒低音有效，107–115扫响急奏重启。V1 46–65、92–106双波推进更好。",
+    "preferred": "v1"
+  },
+  {
+    "file": "V11-v3.mp3",
+    "sha256": "2814a33208e399056aa85501676e6c29da2a83af4e3bda90b10194569f60292c",
+    "seconds": 115.6,
+    "job": 129,
+    "seed": 754759772,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Romantic piano elegy in F sharp minor, 66 BPM throughout. Grand piano, muted chamber strings. Three clear high droplets climb; a descending string sigh follows. Push in two slow waves, a dark left hand octave line gradually taking over the second crest. Stop on a final soft suspended piano chord left to decay completely. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "V3 0:52摩擦，1:29–1:33杂响换段，退步。V1 0:46和1:31两波交答连贯。",
+    "preferred": "v1"
+  },
+  {
+    "file": "V11-v4.mp3",
+    "sha256": "2f5ebce5f2ad1fc82470e4322dae00194ec2fe61077e90ae3ab2398bdb28da40",
+    "seconds": 115.2,
+    "job": 145,
+    "seed": 1005257611,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Romantic piano elegy in F sharp minor, 66 BPM throughout. Clean concert grand piano, legato string trio. Clear ringing repeated piano tones over a plunging bass line in two surges. Strings echo the rising piano phrase in aching slow suspensions. The second wave is heavier, then a single pure held piano chord dies in a still room. Pristine transparent recording. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "V4 0:32、0:40、1:02短句好，后段平。V1 0:44与1:31两波雨急心酸。",
+    "preferred": "v1"
+  },
+  {
+    "file": "V11-v5.mp3",
+    "sha256": "129c0574274e6ec71b4ccf82f3aab0a1ef99c06d450ccdd4febe3748987ea6fd",
+    "seconds": 115.76,
+    "job": 161,
+    "seed": 201779153,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Romantic piano elegy in F sharp minor, 66 BPM throughout. Resonant grand piano, muted string quartet. Isolated clear midrange notes like drops of rain rising and falling, an aching string response. The rain intensifies in two long waves of arpeggios kept underneath the singing bass. Second crest is a single heartbreaking suspension before all motion gradually stops. Transparent studio sound. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "0–14、72–79及106后琴句呼应，43–70弦乐压上，80秒再起，紧迫沉重。强奏可能遮白。",
+    "preferred": "v5"
+  },
+  {
+    "file": "V17-v1.mp3",
+    "sha256": "1ed7a9b3e3696b5e1d8e4e02afd64462cd3b5644119f9589d2931790bde7c4c4",
+    "seconds": 113.92,
+    "job": 98,
+    "seed": 1903762805,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Mountain orchestral lament in G minor, 52 BPM throughout. Distant solo French horn, high violin harmonics, low string choir. A far horn climbs a fifth and catches on a falling semitone like a flickering lamp. Violins take that last note across a long breath as low strings carry a heartbroken descending countermelody. The distant call returns in an aching high register, twice as long, and disappears into the cold. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "55秒音色接短弓，80–94高弦冲顶压过松气。灯举高后留白。",
+    "preferred": "v1"
+  },
+  {
+    "file": "V17-v2.mp3",
+    "sha256": "4bb2514a546b0a2e58b4d63f2d5909dcf0046f337080abdaa9365f8ad8e6029f",
+    "seconds": 114.0,
+    "job": 114,
+    "seed": 1662875599,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Mountain orchestral lament in G minor, 52 BPM throughout. Distant horn, sul tasto violins, string bass. Two calls across a frozen valley. A rising fifth in the horn keeps failing on a falling half step. Violins finally support the call in aching harmony before both release into a long breath, like briefly seeing someone long lost. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "V2 84、99秒两次重击。V1 37初见82再举，独音退去更合适。",
+    "preferred": "v1"
+  },
+  {
+    "file": "V17-v3.mp3",
+    "sha256": "837a0779a04e5972215e999d891e81ba8ef36cb4379585976c2ba9098f54d419",
+    "seconds": 114.0,
+    "job": 130,
+    "seed": 1589851468,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Mountain orchestral lament in G minor, 52 BPM throughout. Horn, low strings and solo violin. Two far apart high calls. The horn rises through the strings once as a lamp appears, and much later violin raises it again with a broken heart. A single quiet note held after a sigh of relief, loosening into stillness. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "V3 0:20太早冲高，0:53和1:32换段碎。V1 0:55点音承接、1:20–1:44展开更好。",
+    "preferred": "v1"
+  },
+  {
+    "file": "V17-v4.mp3",
+    "sha256": "eae3d783c8e17568916520a208876de6de1c4b25031315421da4577543302259",
+    "seconds": 113.68,
+    "job": 146,
+    "seed": 1748915030,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Mountain orchestral lament in G minor, 52 BPM throughout. Solo distant horn, soft high strings, harp harmonics. Tiny separated points of light over a long dark pedal. Let the horn echo their rhythm quietly for most of the piece. Only near the end allow the strings to expand in a single sobbing high arc. One muted light remains suspended after the bass has settled. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "V4 0:32警戒，1:26重启。V1 0:55亮音相接，1:20高弦渐远。",
+    "preferred": "v1"
+  },
+  {
+    "file": "V17-v5.mp3",
+    "sha256": "f8221d864d715a508dc1a934289fc0c74d7748d72ea7f420ad7a62f6af0b911f",
+    "seconds": 113.2,
+    "job": 162,
+    "seed": 37254674,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Mountain orchestral lament in G minor, 52 BPM throughout. Muted French horn, sustained strings, luminous harp harmonics. Two high points of light separated by an empty bar. Let the horn rise from below, the same luminous notes still audible above it. Very late in the piece the violin finally stretches their interval into one unbearable cry of relief. Recede across the valley with one sustained high note. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "V5 43秒换密拨，74–104舞曲重拍。V1 3–16亮音传到54–76，82举灯释然。",
+    "preferred": "v1"
+  },
+  {
+    "file": "BGM01-v1.mp3",
+    "sha256": "f8fb74e1a1d9fdafd790d93f60d71748733408a850d355b707a686befa0269e8",
+    "seconds": 131.64,
+    "job": 82,
+    "seed": 2105269391,
+    "caption": "Instrumental underscore, instruments only. Intimate acoustic winter folk score in D Dorian, 74 BPM throughout. Fingerpicked nylon guitar, soft bowed viola, open low D string. Cold lonely bass notes under a tender sliding A-C-B-A guitar hook with wide rests. Viola gradually answers its last two notes, a little closer each time. Deep warmth breaks through as both finally sing the hook in thirds above rippling fingerpicking. Unmetered two note guitar farewell. Percussion free. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, gentle dynamics under dialogue, final notes decay to silence.",
+    "review": "0:27–0:54 拨弦问答、1:22 接回自然，0:54–1:22 低弓颤吟、1:36–2:05 高弦将分水变成追忆。按浓悲改选新版，注意高音遮白。",
+    "preferred": "v1"
+  },
+  {
+    "file": "BGM01-v2.mp3",
+    "sha256": "d3a8e240fa0fa771422fc7fbf6f853119f2b1451e52958df87eaf0655a31c026",
+    "seconds": 131.6,
+    "job": 100,
+    "seed": 834600639,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Intimate acoustic winter folk score in D Dorian, 74 BPM throughout. Nylon guitar, muted cello, viola harmonics. Keep the sliding A C B A hook, a memory of sharing water. Let the guitar and low cello trade fragments across rests, reaching an intense restrained sob in close thirds below speaking pitch. Taper to a lone slide with a missing last note. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "V2 54–75秒更悲，81秒短弓突起，89–102似女声长吟待核。V1 54低弦96升高124回落更连贯。",
+    "preferred": "v1"
+  },
+  {
+    "file": "BGM01-v3.mp3",
+    "sha256": "d8249909bde2bbfa99e33a2415ff459b5814d614da6e936c89d36bf99538b7e4",
+    "seconds": 132.0,
+    "job": 116,
+    "seed": 807157943,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Intimate acoustic winter folk score in D Dorian, 74 BPM throughout. Fingerstyle guitar, soft viola d'amore. Restrained winter elegy. An upward slide followed by two falling open strings. Over a sparse rocking bass the viola takes this shape lower, then climbs with sorrow while the guitar never stops breathing beneath it. A memory so painful the final slide dies halfway. Two acoustic instruments only. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "0:55–1:17吉他转低弦推高，1:38退回独奏，酸楚亲近，注意高弦峰。",
+    "preferred": "v3"
+  },
+  {
+    "file": "BGM01-v4.mp3",
+    "sha256": "73f08f0e574ee54cc9e7b26df6f20e9a5117725d65dbbe02cbe3444c461036a6",
+    "seconds": 131.88,
+    "job": 132,
+    "seed": 453637196,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Acoustic chamber lament in D minor, 62 BPM throughout. Cedar guitar, tenor viol, soft viola. A slow sliding A Bb A F phrase like a hand offering warmth. The tenor viol carries it across two guitar phrases, flowering into a deep middle register harmony without bright peaks. A tearful unaccompanied guitar fragment curls back into the opening bass. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "V4 0:52–1:15轻巧，1:46才转悲。V3 0:25、0:59、1:26三轮长叹后独奏胜。",
+    "preferred": "v3"
+  },
+  {
+    "file": "BGM01-v5.mp3",
+    "sha256": "4622acc998c7cec4e09323cd9d388f4a059344cfee06cf57bcd10a7b140ac775",
+    "seconds": 131.96,
+    "job": 148,
+    "seed": 364094669,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Cinematic acoustic elegy in D minor, 58 BPM throughout. Close nylon guitar, solo tenor viola, muted second viola. Three times the same short upward slide falls a third, answered each time by a closer warmer bowed sigh. Widen the harmony little by little until a single devastating suspension carries both voices. Keep the guitar heartbeat audible all the way back to bare fingers on strings, one note missing from the final answer. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "V5 1:22–1:54轻快，V3 0:58–1:18、1:26–1:36两次推高后独留拨弦，暖中有痛。",
+    "preferred": "v3"
+  },
+  {
+    "file": "V18-v1.mp3",
+    "sha256": "ec5534abf9d581ccbbbf2c6a3e590ee7264cc63f297d9e46060c1fde8dff0acc",
+    "seconds": 90.68,
+    "job": 99,
+    "seed": 563422791,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Slow ambient string dirge in C sharp minor, 48 BPM throughout. Vibraphone with soft mallets, bowed cellos, resonant bass drone. Two faraway suspended chimes above an unbroken low heartbeat. The wounded wait for a cart that never comes. The two tones echo wider apart as cellos gradually swell beneath them into a desperate falling lament, retreat into a low tremor and leave the chimes unanswered. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "0–30秒低鸣钟音好，55秒短弓突入，71撤79再起像追赶。原版85–90空落胜，延展两音。",
+    "preferred": "long"
+  },
+  {
+    "file": "V18-v2.mp3",
+    "sha256": "252c6e4dad16ece5fce4949b0f23b9b660a744b949d866f910e400b2ed2c151b",
+    "seconds": 90.84,
+    "job": 115,
+    "seed": 443650148,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Slow ambient string dirge in C sharp minor, 48 BPM throughout. Suspended soft vibraphone, slow bowed bass harmonics, bass drone. Two orphaned chimes far apart over an unbroken low resonance, almost still. The bass gradually blooms into a crushing sustained cloud then ebbs, always in long bows. After a long empty wait the two unaccompanied chimes drift away into silence. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "49–54秒低音抽空，71后疏落回声。共同音过渡胜原曲，弱化鼓点。",
+    "preferred": "v2"
+  },
+  {
+    "file": "V18-v3.mp3",
+    "sha256": "5a6288655c993b56f823073f5b3fc40742fbefb672a34ebf13a7678e6c25b9fb",
+    "seconds": 90.44,
+    "job": 131,
+    "seed": 1349951819,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Slow ambient string dirge in C sharp minor, 48 BPM throughout. Vibraphone, bowed bass choir, cello harmonics. An endlessly held low tone and two lonely bells alternating at long intervals. Let the bass fall out from underneath very slowly, its last overtone still present as the bells become more desperate. Widely spaced soft echoes into darkness, beatless. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "0:19–0:33低弦回应，1:06重问后低弦独留。0:33换快有余音，1:12重击抢。",
+    "preferred": "v3"
+  },
+  {
+    "file": "V18-v4.mp3",
+    "sha256": "9d566f5018fcc4ae3d743587b283de90166448b3d127cf34bf6dcb81c0376a0b",
+    "seconds": 90.8,
+    "job": 147,
+    "seed": 332235670,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Slow ambient string dirge in C sharp minor, 48 BPM throughout. Damped bells, legato low cello choir. Two fragile calls high above a continuous low string answer. Each question reaches further upward while the low sustained bow barely moves. Return the bells once after a long breath then let the unaccompanied cello die away, always soft attacks. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "0:08钟音低弦，0:33、0:50哭腔，1:10抽空，1:27最后一沉，改善撞击。",
+    "preferred": "v4"
+  },
+  {
+    "file": "V18-v5.mp3",
+    "sha256": "48c171b254081f81fe822fb22a444ec430cf564bdf9cd2d11aec0ac83583baad",
+    "seconds": 90.44,
+    "job": 163,
+    "seed": 1282688474,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Slow ambient string dirge in C sharp minor, 48 BPM throughout. Muted tubular bells, cello and bowed bass. A solitary bell answered by a low bow. Twice the bow lengthens its answer into something like weeping, higher each time. Leave a long almost silent space where the next bell should ring. Only a low cello sinks a final step into darkness. Utter stillness. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "V5 31–49有力但后段危险逼近。V4 33–62隔空回应，72–90退后低响，空等痛感深。",
+    "preferred": "v4"
+  },
+  {
+    "file": "BGM02-v1.mp3",
+    "sha256": "4cf2cb2de5a3d6b0580cadea78d1ecd28f3f1f67dcc62f4fe67ce4c0d651d199",
+    "seconds": 147.0,
+    "job": 83,
+    "seed": 233792304,
+    "caption": "Instrumental underscore, instruments only. Tragic slow chamber elegy in C minor, 62 BPM throughout. Solo cello, muted string quartet, low viola pizzicato. A furious three note call C G Ab with a throaty slide upward, urgent plucked viola underneath sustained bows. As anger breaks into desperate pleading lengthen the same call, tremulous high cello over a slow painful suspension. Let the pulse dissolve gently as he cradles her. Final call misses its third note and hangs in the room. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, gentle dynamics under dialogue, final notes decay to silence.",
+    "review": "0:08低弦先哀，0:33短弓有尾音承接，1:30–1:40高弦泣诉过满，2:14低弦长收空落。保留旋律，给贴耳听留空。",
+    "preferred": "v1"
+  },
+  {
+    "file": "BGM02-v2.mp3",
+    "sha256": "e072a77611a754c453176a402e38ada7e82aae695cdaf80b7575bbc55c358713",
+    "seconds": 146.32,
+    "job": 101,
+    "seed": 1202550596,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Tragic slow chamber elegy in C minor, 62 BPM throughout. Solo cello, violas con sordino, soft bass drone. Three strained ascending calls, a sobbing slide on the last interval. One low unison crescendo breaks under its own weight. Fall back very gradually into nearly inaudible tremolo as he listens for breath. End on the first two notes alone, the third swallowed. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "滑弦开场，40、87、134秒呼喊冲高尾声空，衔接顺。87–114过满，减中段密度。",
+    "preferred": "v2"
+  },
+  {
+    "file": "BGM02-v3.mp3",
+    "sha256": "9d7ea5827856664727512b19fe993e7cc07a8e2a006eee3a0cfff0ee8d0219de",
+    "seconds": 146.2,
+    "job": 117,
+    "seed": 1977908679,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Tragic slow chamber elegy in C minor, 62 BPM throughout. Gravelly cello, four violas, contrabass pedal. One ragged descending glissando repeated with mounting anguish three times. Begin with a hard accented low bow. Hollow out the middle call to a hoarse whisper as he listens at her lips. Last cry breaks into harmonics over a fading bass. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "V3 1:05短弓突入，2:13琴音亮，2:26未收断。V2上滑呼喊与末尾脉搏更好，减少重复。",
+    "preferred": "v2"
+  },
+  {
+    "file": "BGM02-v4.mp3",
+    "sha256": "258f54dbcee67b6e407eebf337562cc06db6ca73a6dfe095bdc0d638c68f9652",
+    "seconds": 146.6,
+    "job": 133,
+    "seed": 943352620,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Tragic slow chamber elegy in C minor, 62 BPM throughout. Solo cello, muted sustained bass strings, very soft hand drum. A raw bow strikes and reaches up a fifth, falls and cracks. Let a faint heartbeat continue as that same call gains a note on each return. The final attempt is almost silent, leaving just two widely spaced heartbeats and a long natural decay. Slow legato throughout. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "0:59抽空，1:04–1:31低弦攀高，2:04低敲落空胜。1:32–1:59短弓偏跳。",
+    "preferred": "v4"
+  },
+  {
+    "file": "BGM02-v5.mp3",
+    "sha256": "d2701f788887053e0e6818e428c815b474534e92d08638c6158f08dc6960f474",
+    "seconds": 146.92,
+    "job": 149,
+    "seed": 86422266,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Tragic slow chamber elegy in C minor, 62 BPM throughout. Low cello ensemble, solo cello, distant felt bass drum. A hoarse low call sliding above a quiet heartbeat. Let the sound drain away halfway, keeping the bow barely moving, then rise on the same interval into unbearable grief. Long slow sustained lines only as he holds her. Thin to a faint pulse, a single low sob and an empty room. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "1:03–1:24拉开，1:38再起至2:05仍在等，胜V4跳弓。开头急切略弱。",
+    "preferred": "v5"
+  },
+  {
+    "file": "BGM03-v1.mp3",
+    "sha256": "52b103c64404e9714a37530caea2a6025124fa8a4d55738424a64a32f9d9de80",
+    "seconds": 132.56,
+    "job": 87,
+    "seed": 83196058,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Tragic chamber requiem in F minor, 58 BPM throughout. Chalumeau clarinet, bassoon, divided strings. A breathless rising fourth, cut short. His name called again through a long silence. Bassoon stumbles half a beat late under a slowly breaking clarinet line. Unresolved string suspensions surge as the abandoned child finally turns. A last whispered answer alone. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "0:05木管气颤，0:47–1:06和1:32–1:46两次冲高分得开。1:19跳音、1:49–2:00碎琴音像换场。保留第二声的哽咽，用共同长音收束。",
+    "preferred": "v1"
+  },
+  {
+    "file": "BGM03-v2.mp3",
+    "sha256": "ff987aa3c3e2be2bd706e1176d0d9e4e595bf57f2664cc3ba3ce5dee62a7af16",
+    "seconds": 132.4,
+    "job": 102,
+    "seed": 2505863,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Tragic chamber requiem in F minor, 58 BPM throughout. Solo clarinet, sustained bassoon, bowed string trio. Breathy rising fourth falling back by a minor second. Two calls for a lost name. Sustain the bassoon underneath from start to finish. Second call breaks high in the clarinet's throat, melts into the same low sustained woodwind color, a fragile last reply. Pure legato. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "48–79秒长音酸楚，86秒低音接，尾音自然。98–110追答仍俏，延长回答。",
+    "preferred": "v2"
+  },
+  {
+    "file": "BGM03-v3.mp3",
+    "sha256": "0782fbd8f534d33bb7867ab5b2aa98b21cfdd8fdcc8dfa5b934facff7a2c9415",
+    "seconds": 132.44,
+    "job": 118,
+    "seed": 230485400,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Tragic chamber requiem in F minor, 58 BPM throughout. Cor anglais, bassoon, low string quartet. An upward fourth held through a breath then a downward sigh. Bassoon answers in slow half notes over sustained strings. A second, much longer call strains against the rising strings, name recognized at last; a wounded low echo with no pulse left. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "0:49与1:02长呼唤，1:28和1:40应答，1:49退回拨音。0:35换节奏较明显，笑意淡。",
+    "preferred": "v3"
+  },
+  {
+    "file": "BGM03-v4.mp3",
+    "sha256": "5da8d1caeac8af5f0def82a0ec1147a3c6a1b5d272130dc504ea973457d5ff3b",
+    "seconds": 132.32,
+    "job": 134,
+    "seed": 538774147,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Tragic chamber requiem in F minor, 58 BPM throughout. Dark cor anglais, bassoon, muted strings. A low breath reaching up a fourth, held into a descending minor second. Introduce warmth with a slight lilt under the uninterrupted reed melody. Call the name twice more in widening arcs, the response softens almost to a smile through tears. One last fading breath. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "V4 0:49和1:33重拍跳弓，1:44–1:49尖亮。V3 0:50–1:12两次长呼与1:19低答贴切。",
+    "preferred": "v3"
+  },
+  {
+    "file": "BGM03-v5.mp3",
+    "sha256": "672fa3863901f8e94349955dab5e02adf9616d9fa3a36dd3b81d8d212a79cef4",
+    "seconds": 132.64,
+    "job": 150,
+    "seed": 1361824484,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Dark lyrical chamber adagio in F minor, 64 BPM throughout. Solo cor anglais, viola choir and bassoon. The name is a rising fourth and a falling sigh, twice stretched high by muted violas. Take a long breath across each entry. Bassoon finally answers an octave below, as soft and affectionate as the memory of a smile. An unhurried reed cadence trembling into silence. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "V5 1:29–1:58有无词合唱，复听确认，不作纯器乐推荐。V3 0:50–1:11高弦两次抬起，1:18后应答更好。",
+    "preferred": "v3"
+  },
+  {
+    "file": "BGM04-v1.mp3",
+    "sha256": "80949a4aa04ad0d59b287516544623b5d488d4da43945d6be923a692b3f30d9e",
+    "seconds": 134.08,
+    "job": 88,
+    "seed": 740447246,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Maritime tragic adagio in E Phrygian, 54 BPM throughout. Bass clarinet, low marimba, bowed basses, anguished violins. Two close wooden notes and a distant lower response. Sobbing bass clarinet swells in waves of desperation over a sinking bass. Violins draw the three notes into one terrible cry, the last reply arrives almost too late above a dying tremolo. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "0:26–0:35尖鸣，0:42–0:48轻拨有余韵，1:15–1:30悲鸣放大，2:03沉回舱底。0:48–1:10跳奏偏轻，高潮与03高管相近，改低音滑奏。",
+    "preferred": "v1"
+  },
+  {
+    "file": "BGM04-v2.mp3",
+    "sha256": "6303ac591a0676c86630ed8a98d133975e806971e70c2e92858ccb2075fb3dc2",
+    "seconds": 135.0,
+    "job": 103,
+    "seed": 297823703,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Maritime tragic adagio in E Phrygian, 54 BPM throughout. Low bowed bass, contrabass clarinet, deep skin drum. Two muffled beats and a distant reply under slow sliding bass. A continuous low reed moan threads through them like a ship rolling, gradually opening to a desperate enormous low register wail. One last hollow knock after the bass recedes. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "34–48和101–119低滑音两次扬起，74秒敲声像回应。135秒仍颤，提前收。",
+    "preferred": "v2"
+  },
+  {
+    "file": "BGM04-v3.mp3",
+    "sha256": "39592098f08cd7fa2c39c7b90008632d78760a692921ee1f6a73aa8f07f8ce26",
+    "seconds": 134.2,
+    "job": 119,
+    "seed": 1192353897,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Maritime tragic adagio in E Phrygian, 54 BPM throughout. Bass clarinet, cello harmonics, soft frame drum. Swells in paired low glissandi like a hull rocking. A muffled two plus one drum rhythm seeps through the second long wave, an answer from below. One terrible low bowed lament. Start receding early, leave a long trail of dying resonance after the last muted beat. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "V3 0:39三下应答好，1:34后短句反复失急迫。V2 0:37和1:45弓弦起落胜。",
+    "preferred": "v2"
+  },
+  {
+    "file": "BGM04-v4.mp3",
+    "sha256": "f7fb52c9c388980fa43eaa49dafa8a36d513bc1c17ff0e2f9553cbd5e5fe7c44",
+    "seconds": 134.12,
+    "job": 135,
+    "seed": 1818326677,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Maritime tragic adagio in E Phrygian, 54 BPM throughout. Contrabass clarinet, bowed bass duet, hollow wood percussion. Two vast rising and sinking waves of bowed glissando, the second much later and higher. Three hollow wooden knocks emerge from within the first wave. Their intervals tighten below one continuous bowed plea, then a single quiet reply interrupts the dying resonance. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "V4 0:38三敲贴题，0:53–0:58后轻跳中断悲意。V2 1:08闷响和1:44滑落更急切。",
+    "preferred": "v2"
+  },
+  {
+    "file": "BGM04-v5.mp3",
+    "sha256": "ba1e16deef19f27626b9bd687d044ec125f7b79a424e8cbc470eb10753f75fc7",
+    "seconds": 134.64,
+    "job": 151,
+    "seed": 130727341,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Maritime tragic adagio in E Phrygian, 54 BPM throughout. Two low cellos, deep bass clarinet, muted wooden marimba. A rising howl curls down into dark resonance. Halfway the bass is hollowed out; three sparse muffled tones answer through it. The same bowed cry surges faster a second time under a continuous held reed note. Let a single last knock resound alone in the remaining space. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "V5 1:01、1:39短奏轻快。V2 0:34–0:49、1:43–2:00哀鸣，木敲贴隔舱。",
+    "preferred": "v2"
+  },
+  {
+    "file": "BGM05-v1.mp3",
+    "sha256": "6d645db69ba242bd848f2782745c984b443039e79515b0f635d06f9b9672b472",
+    "seconds": 118.08,
+    "job": 86,
+    "seed": 1657630233,
+    "caption": "Instrumental underscore, instruments only. Sparse modern classical lament in B minor, 56 BPM throughout. Soft celesta, felt upright piano, low contrabass arco. Two crystalline widely spaced drops above a muted left hand pulse. One high answer falls by a painful semitone and hangs while the heartbeat gradually falters. Bare piano in a low register takes up the same question in slow augmentation with devastating restraint. End with the two fragile celesta notes alone. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, gentle dynamics under dialogue, final notes decay to silence.",
+    "review": "孤音下落，0:50悬停，1:19–1:29低音渐撤。1:35–1:51跳音俏皮像另起一段，保留问话的空落，改用长弓延续。",
+    "preferred": "v1"
+  },
+  {
+    "file": "BGM05-v2.mp3",
+    "sha256": "198cd9b50f4cb803a3ce995cdf5489dfa3a0424ff3fafd984b5b33defbe28f64",
+    "seconds": 119.0,
+    "job": 104,
+    "seed": 1698322726,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Bleak concert adagio in B minor, 46 BPM throughout. Single muted piano, solo cello and sustained violas. Two falling piano notes held with pedal over an unbroken bow. A half step sigh in the cello deepens into grief and then stops mid phrase. Let piano chords thin under his unanswered question. Only slow bowed tones in the final third, sorrow suspended in silence. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "16秒低弦接话，44–64哀声强，74–83再起后疏琴空落。控制强弦遮白。",
+    "preferred": "v2"
+  },
+  {
+    "file": "BGM05-v3.mp3",
+    "sha256": "92610a310873191e9ceca874fea5ac10df9f55401342587bb7c003a2a91e04c8",
+    "seconds": 118.96,
+    "job": 120,
+    "seed": 547373717,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Bleak concert adagio in B minor, 46 BPM throughout. Felt piano, muted viola quartet. Question reaching up twice from a lone piano, a small interval falling short. Low strings take it in aching close dissonance under the melody, rising to a hollow open fifth. Thin gradually to one exposed repeated piano key as the verdict sinks in. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "V3 1:10高音痛，1:28重起，1:43跳弓赶路。V2 0:44–1:04哽住上行，1:19退琴更好。",
+    "preferred": "v2"
+  },
+  {
+    "file": "BGM05-v4.mp3",
+    "sha256": "799de265167f962b506b8dbe573a43bf16c06c171525f1f486d8b0897a832734",
+    "seconds": 118.24,
+    "job": 136,
+    "seed": 263426949,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Bleak concert adagio in B minor, 46 BPM throughout. Felt piano, four low muted strings. A piano key strikes twice in a silent room. Low strings catch and strain upward in long uneven breaths, climbing through one unbearable suspension. Before the last third gently withdraw to the exact opening piano notes with longer silences between them as the cup is moved away. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "V4 0:34–0:58明亮密集，终判悲浅。V2 0:44–1:04两度抬高，1:14–1:23垂下贴问话。",
+    "preferred": "v2"
+  },
+  {
+    "file": "BGM05-v5.mp3",
+    "sha256": "914738ff0783aace6df4a56995748ac7f5eb6edab38e3c336c627d0eacd78245",
+    "seconds": 118.8,
+    "job": 152,
+    "seed": 1604935307,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Bleak concert adagio in B minor, 46 BPM throughout. Quiet felt upright piano, two muted violas and cello. Two isolated midrange piano notes separated by a breath. Twice the same bowed phrase chokes and tries to climb, then falls helplessly in slow motion. Keep the keys still through the crest. Only the pair of notes returns as he finishes his impossible question. Desolate soft close. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "V5 1:19–1:30痛但0:46–1:06短弓追逐。V2 0:44–1:04哀声，1:20孤琴留白胜。",
+    "preferred": "v2"
+  },
+  {
+    "file": "BGM06-v1.mp3",
+    "sha256": "b5bc98ffcfa5d4fa45dfa48ed41cfb857fcf03e1dd18dc588fed83d59865b849",
+    "seconds": 138.12,
+    "job": 89,
+    "seed": 355839382,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Tragic East Asian elegy in G minor pentatonic, 58 BPM throughout. Breathy bamboo flute, guzheng, bowed zhonghu. G Bb C D comes like a memory of childhood, a tearful upward reach across trembling plucked strings. Flute loses breath before the fourth note, low bowed strings finish the call, swelling with a dying father's overwhelming longing. Only a slow broken arpeggio is left. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "0:11与0:21换气像忍泣，1:33拨弦留空，1:46才扬起，2:01回落，保留迟来的心疼。0:45–0:58高音偏尖，换成低音笛。",
+    "preferred": "v1"
+  },
+  {
+    "file": "BGM06-v2.mp3",
+    "sha256": "69ea4abfebeec6d90b211f6bd0da4eaa75087675bec1a2423018c5639220ca3c",
+    "seconds": 138.52,
+    "job": 105,
+    "seed": 140443232,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Tragic East Asian elegy in G minor pentatonic, 58 BPM throughout. Low bamboo xiao, guzheng, soft bowed erhu. A trembling breath reaches up three pentatonic steps but falls back. Low flute takes long breaths, a few exposed guzheng notes leave space for the father's question. Only then let the erhu sing the completed phrase in a devastating delayed swell, closing on a breath. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "33秒滑音问答，63–82长音攀升。92–113跳音轻快，114重回长句，延续慢长音。",
+    "preferred": "v2"
+  },
+  {
+    "file": "BGM06-v3.mp3",
+    "sha256": "de5b6e21198a107fd21285ec26083999927f1a48b9e66cf0f75d69d193feced0",
+    "seconds": 138.8,
+    "job": 121,
+    "seed": 1554180214,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Tragic East Asian elegy in G minor pentatonic, 58 BPM throughout. Xiao, silk string guqin, low erhu. A father's breath breaks after three notes, guqin echoes on sliding strings. Emotion wells up in a single singing erhu arch, held across two slow sighing descents. Long pauses between breaths, an exhausted low flute answer carries the final question. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "拨弦上挑回落，0:27长音接，1:30–2:01高音酸楚，四次近重易遮白。",
+    "preferred": "v3"
+  },
+  {
+    "file": "BGM06-v4.mp3",
+    "sha256": "fc856298d5826329866547a667ba24c3015addcd91b3a2341e353ed471aeb808",
+    "seconds": 139.0,
+    "job": 137,
+    "seed": 1973810747,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Tragic East Asian elegy in G minor pentatonic, 58 BPM throughout. Bamboo xiao, solo guqin, weeping erhu. A plucked rising hook curls back, answered by one breathy legato line. A single rising lament swells across the melody's full span. Instead of repeating the high climb, let the father's low reply descend in augmentation over a slowly fading guqin harmonic. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "0:32接长音，1:32只剩拨弦留问冷空间，1:49再悲，2:06回低处，解决高音重复。",
+    "preferred": "v4"
+  },
+  {
+    "file": "BGM06-v5.mp3",
+    "sha256": "4050f8d287f1a1947cd166e9836a57e83849f1d17758cb933af957ab4e50daff",
+    "seconds": 138.72,
+    "job": 153,
+    "seed": 1707795373,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Tragic East Asian elegy in G minor pentatonic, 58 BPM throughout. Low xiao flute, delicate guqin, distant erhu. A small upward slide and trembling fall is passed from a plucked string to one long flute breath. Let the warmth build, then withdraw everything except the single guqin question. Only after the silence does a final aching erhu reply rise and descend gently into its lowest register. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "V5 2:07气声动人，1:31–1:45明快。V4 0:32滑音、1:31轻巧、1:49哀声回返层次好。",
+    "preferred": "v4"
+  },
+  {
+    "file": "BGM07-v1.mp3",
+    "sha256": "f9071dda241e79a63aa44f278d761aa6ec663d6593ab72fc8c12558c20128ca9",
+    "seconds": 168.84,
+    "job": 90,
+    "seed": 1362098951,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Heroic funeral march in D minor, 80 BPM throughout. Low French horns, muted trumpets, muffled field drum, massed violas. A distant ascending fourth call in short short long rhythm. Urgent viola eighths gather beneath wounded brass. Two groups of horns call across the battlefield in staggered entries, finally joining in a tragic unison lament for the fallen. Drum dies, one low horn answers alone. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "0:35铜管应答、2:10高弦舒展。1:46–2:07偏凯旋，2:33后齐奏盖收兵，改为残号收束。",
+    "preferred": "v1"
+  },
+  {
+    "file": "BGM07-v2.mp3",
+    "sha256": "effd4221d36dc88c5828c07f1b43ade520b22e2a0f64603e3eba43935dccc061",
+    "seconds": 169.72,
+    "job": 106,
+    "seed": 1800290662,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Heroic funeral march in D minor, 80 BPM throughout. Muted low horns, violas, bass drum with felt beater. A wounded horn falling a fourth across battle lines. Another answers before it ends. Agonized violas slowly rise under both calls, breaking into one dissonant crest as the flags meet. The drum stops and only a lone cracked horn sings the falling fourth, utterly spent. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "8–38低号短短长，109–132悲壮后低收。105–109停顿转高弦略急，留鼓尾衔接。",
+    "preferred": "v2"
+  },
+  {
+    "file": "BGM07-v3.mp3",
+    "sha256": "8b504fe6134ba7e16431bf6d1347ab5b821ce9f5d0fa54d334de5894c15e4ed9",
+    "seconds": 169.64,
+    "job": 122,
+    "seed": 1345702470,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Heroic funeral march in D minor, 80 BPM throughout. Bass trombone, restrained horns, viola tremolo, distant funeral drum. Low held brass into short short long. Fields of trembling violas swell from beneath the last drum resonance well before the horns rise. An enormous lament in two staggered lines meeting on one tragic sustained chord. Low three note farewell for the fallen. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "0:32高弦答，0:55、1:53合奏，2:18回低号，鼓点过渡好。第一波释放早。",
+    "preferred": "v3"
+  },
+  {
+    "file": "BGM07-v4.mp3",
+    "sha256": "d2fa871eae380611522848feb7c27543183eace10a2afc60102e22bf3f1f9497",
+    "seconds": 169.6,
+    "job": 138,
+    "seed": 973564271,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Heroic funeral march in D minor, 80 BPM throughout. Muted brass choir, military bass drum, violas. A horn rises and falls in the distance, then one muffled drumbeat. Carry the same pulse beneath a very restrained first meeting of two horn calls. Hold back their full union until the last third, an immense dissonant mourning chorale. Return to low horn alone. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "V4 1:31、2:05似无词合唱待核，2:18偏凯旋，尾有爆点。V3 0:53和1:54号声回孤号更悲壮。",
+    "preferred": "v3"
+  },
+  {
+    "file": "BGM07-v5.mp3",
+    "sha256": "1ad4c911d5ed55d6c0cdc3153caedfb62bf5370a07bdf65dfb876cef340e4925",
+    "seconds": 169.88,
+    "job": 154,
+    "seed": 1422012749,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Heroic funeral march in D minor, 80 BPM throughout. Funeral brass ensemble, soft field drum, bowed violas. A distant wounded horn's rising call falls a fourth. Bring the two flanks together in two waves bridged by the same slow drum. The second unison is harrowing, a minor ninth resolving downward, flags together in mourning. Settle back to a single horn with air around the last falling fourth. Strictly instrumental. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "0:28三声号角，0:52放大，1:39和2:27接应，2:39孤号，鼓尾相连。0:52–1:00可能遮白。",
+    "preferred": "v5"
+  },
+  {
+    "file": "BGM08-v1.mp3",
+    "sha256": "1370db28e6d462e15b30a5c5de746e8f5b1b477b395faf0144721083ca9e4939",
+    "seconds": 118.76,
+    "job": 91,
+    "seed": 1907267018,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Impressionist tragic nocturne in A minor, 60 BPM throughout. Pizzicato viola, bowed double bass, harp, string ensemble. Three falling plucks followed by silence. A faint memory of laughter dissolves into dark harp ripples. A descending bass shadow grows into one crushing long bowed slide swallowing the plucked phrase as home sinks under water. Long aching suspensions, a final solitary harmonic. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "0:52、1:18、1:37滑音递进，1:54低弦呼应。1:08短弦突入生硬，改用连弓过渡。",
+    "preferred": "v1"
+  },
+  {
+    "file": "BGM08-v2.mp3",
+    "sha256": "476f66495f6cb97e25f7381160928b37d94b3879c5dfbacc9764f864bd301d94",
+    "seconds": 118.4,
+    "job": 107,
+    "seed": 1998139206,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Impressionist tragic nocturne in A minor, 60 BPM throughout. Solo viola, very low bowed bass, harp harmonics. Three sinking notes over long bows. Each return begins on the tail of the previous note; viola slides upward in three increasingly desperate attempts as the dark bass pulls the house under. Thin harmonics disappear into the low bowed opening phrase. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "V2 2–39拨弦动机好，83–100疾弓追逐，103亮音重启。保留V1 51、78、97三次哀滑及113沉落。",
+    "preferred": "v1"
+  },
+  {
+    "file": "BGM08-v3.mp3",
+    "sha256": "7dc7afd5376af329c7f4b630208b1c4479eb0d0c41c6b844435a37c9c22fbd12",
+    "seconds": 118.48,
+    "job": 123,
+    "seed": 445234995,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Impressionist tragic nocturne in A minor, 60 BPM throughout. Concert harp, expressive solo viola, string bass. A tiny rising and falling harp figure never changes speed. Three mournful viola slides grow higher each time over the same slow rippling notes. Bass descends step by step until it engulfs the last slide completely. Water closes over a home. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "0:47–0:51挑高骤落，1:20再起，1:38渐空。1:25入水时拨弦轻，悲感部分改善。",
+    "preferred": "v3"
+  },
+  {
+    "file": "BGM08-v4.mp3",
+    "sha256": "0edcba1dc3c0b76a53e2d4d572a1de51fff6f36e25edc8290a351d640c713bab",
+    "seconds": 118.24,
+    "job": 139,
+    "seed": 1989312952,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Impressionist tragic nocturne in A minor, 60 BPM throughout. Dark harp, slow bowed violas, contrabass. Four ascending harp notes climb towards a brief cry then drop violently in register. A viola takes the last harp note and slows the figure to half speed, pulling each note lower with the sinking bass. The last rise dissolves into a vast hollow chord, as if the roof had slipped beneath the water. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "0:30弓弦接下行拨弦，1:03–1:33低音拖长，失家悲凉更重。开头短嗒，后段重复。",
+    "preferred": "v4"
+  },
+  {
+    "file": "BGM08-v5.mp3",
+    "sha256": "7e90f4ef00e0e8c289e60db0316b7a5f932dbe9f16f22464bbc857a78cdb96f2",
+    "seconds": 118.96,
+    "job": 155,
+    "seed": 1551855760,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Impressionist tragic nocturne in A minor, 60 BPM throughout. Low gut harp, bowed string trio. A soft descending plucked figure and two questioning notes. Pass the fall to the bows and slowly extend each downward step as the roof sinks. Change register on every answer, one more empty beat each time. A single sustained low chord dissolves, leaving the upper question unfinished. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "0:26拨弦留玩笑，0:49低音落，1:18与1:29滑沉，1:15余响衔接自然，末段略亮。",
+    "preferred": "v5"
+  },
+  {
+    "file": "BGM09-v1.mp3",
+    "sha256": "53efa3dd3c8dbcf5cf70a82763c0cc08a054c14bdc7e46037fd9d95849ce2d47",
+    "seconds": 153.44,
+    "job": 92,
+    "seed": 1354062589,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Dark electroacoustic ambient score in F sharp Phrygian, 54 BPM throughout. Glass harmonica, distant analog sub drone, grainy sul ponticello strings. Wide hollow low space, two narrow high pulses a semitone apart, an answering chord after a pause. Each answer comes later, strained beating tones grow almost painful. A briefly calm sustained fifth under the suspended question. Two naked high tones with barely audible grain trailing away. Beatless throughout. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "0:17下弯、1:28短问、2:18三次哀鸣。0:43鼓点有长音连接，1:45–2:17等距木击抢耳，改不规则回应。",
+    "preferred": "v1"
+  },
+  {
+    "file": "BGM09-v2.mp3",
+    "sha256": "e98e710d4e0eb58a3131f85727ad9ac809761751dc3a4d3c2cb18dab6f0a1c84",
+    "seconds": 153.52,
+    "job": 108,
+    "seed": 1404454677,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Dark electroacoustic ambient score in F sharp Phrygian, 54 BPM throughout. Glass harmonica, analog bass drone, grainy viola tremolo. A bending two tone signal slowly sinks against a breathless bass. The interval between answers grows unevenly. Swell into three anguished descending cries that stretch further apart over the same drone. Free meter and soft attacks, without percussion. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "9秒问，24、34、69滑答，121–134三声叹。135转短弓太轻，留下疑惧。",
+    "preferred": "v2"
+  },
+  {
+    "file": "BGM09-v3.mp3",
+    "sha256": "fde9bdc8b429d0a99e70f0d9418ae6c1c9589af661da2083c156a422bf20f90a",
+    "seconds": 154.0,
+    "job": 124,
+    "seed": 1476488534,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Dark electroacoustic ambient score in F sharp Phrygian, 54 BPM throughout. Bowed crystal glasses, low analog drone, muted cello. A hesitant pair of bright tones over a dark undulating floor. A low cello bends the response with increasingly long delays. At the climax three sustained falling cries grow further apart; let the third hang over an endless uneasy shadow. Free of rhythmic accents. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "0:34、1:03、1:42拨弦问，2:12独自悬置，末尾短音问题已解。1:08–1:40急弦密。",
+    "preferred": "v3"
+  },
+  {
+    "file": "BGM09-v4.mp3",
+    "sha256": "20e2e7fabc8d887f10a5e58869b670190822a4ccbed5f8320f7f817503e2a861",
+    "seconds": 154.0,
+    "job": 140,
+    "seed": 409574638,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Dark electroacoustic ambient score in F sharp Phrygian, 54 BPM throughout. Prepared piano, distant muted viola, pulsing glass drone. An irregular high low high question followed by ever longer stillness. Slow sustained lines press closer and closer by semitones beneath the sparse key strikes. Three aching descending sighs retreat into the original unresolved question, completely alone. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "V4 0:42–1:06哀切，1:33后擦响敲击抢耳。V3 0:33问，1:07急弦，1:39长弦再露拨弦胜。",
+    "preferred": "v3"
+  },
+  {
+    "file": "BGM09-v5.mp3",
+    "sha256": "d10de8294459c9f2f8d72ceaf318bf02c09a112498de6800d97e6ac0b5a198cb",
+    "seconds": 153.24,
+    "job": 156,
+    "seed": 1006797762,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Dark electroacoustic ambient score in F sharp Phrygian, 54 BPM throughout. Plucked viola, sustained low synthesizer, bowed strings. An uneven three note question rises out of silence. Low bow strokes press closer in a long crescendo, retreating behind the still audible questioning figure. One long grieving downward sweep brings the pressure to a halt. The final question hangs over a very soft cold bass tone. Smooth dark top end. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "V5 1:40–2:04规整像追逐。V3 0:33、1:03、1:40、2:12空心问句，尾音悬着胜。",
+    "preferred": "v3"
+  },
+  {
+    "file": "BGM10-v1.mp3",
+    "sha256": "38eaba893f9ac7be740456585b46274a14d29222b84a81ece16315f0389d4131",
+    "seconds": 142.28,
+    "job": 93,
+    "seed": 801611174,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Maritime folk lament in C minor, 64 BPM throughout. Low concertina, tremolo mandolin, upright bass, bowed strings. A rocking bass and a rising broken third, a drowning man's call. Reed answers mandolin like friends trying not to weep. Stretch into a held question above a rising tide of agonized strings. Short cries of desperation call the next boat in. Exhausted plucked coda. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "0:45高弦忍哭，1:46余音接重拍。1:00–1:30回答相近，逐次压缩。",
+    "preferred": "v1"
+  },
+  {
+    "file": "BGM10-v2.mp3",
+    "sha256": "92f3ebb31b091197e0153b930eef06fb8bcf40c18ac124686b307a156d3491d8",
+    "seconds": 142.88,
+    "job": 109,
+    "seed": 1577767514,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Maritime folk lament in C minor, 64 BPM throughout. Concertina, mandolin tremolo, bowed strings. Two plucks tumble down. A strangled concertina plea reaches the shore and strings answer in progressively shorter breaths, a rising sequence that breaks into a sob. A long gap over bass resonance then one last urgent hail. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "V2 1:03行进短弓，2:03重启战鼓。V1 0:45弓弦接唱、1:46留空较自然，后半重复。",
+    "preferred": "v1"
+  },
+  {
+    "file": "BGM10-v3.mp3",
+    "sha256": "6067d73810a34b461ab89d102a7dfdb4a9d08d5225f08b3ced011d664a4c2387",
+    "seconds": 142.28,
+    "job": 125,
+    "seed": 647803306,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Maritime folk lament in C minor, 64 BPM throughout. Mandolin, mournful bandoneon, legato strings. Up and down plucked third against a slow swell, the bow answers with a long choking cry. Each return transfers one more note to the reeds, until the strings recede and one last exposed reed note breaks through across the water. Pure acoustic rubato. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "V3 0:26、0:58跳音重拍偏喜剧。V1 0:45拉弦接答、1:45–1:50悬停，苦中笑。",
+    "preferred": "v1"
+  },
+  {
+    "file": "BGM10-v4.mp3",
+    "sha256": "c0ac985a390c588ff7c364378a0dd0083be91e957965b158dd1539e17b14c815",
+    "seconds": 142.2,
+    "job": 141,
+    "seed": 531779539,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Slow seafaring dirge in A minor, 62 BPM throughout. Picked mandola, solo viola, distant accordion. A small upward turn immediately droops down, a brave smile through pain. Viola carries the turn over the sustained voice of the accordion. Let urgency rise through longer bow pressure, keep the beat gentle. After a held breath the original broken figure returns as a quiet desperate call. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "0:31拨弦接短弓，1:12和1:42重拍催船有铺垫，酸楚急切，跳弓稍密。",
+    "preferred": "v4"
+  },
+  {
+    "file": "BGM10-v5.mp3",
+    "sha256": "af0864cf39adf80e402236c15db679c37f50d02c7adb303e2574d6cdc6d0029b",
+    "seconds": 142.56,
+    "job": 157,
+    "seed": 1568658520,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Slow seafaring dirge in A minor, 62 BPM throughout. Mandola, solo viola, low bandoneon. A slide reaching up then breaking downward, taken by a plucked instrument and then a strained bow. Two swells built from the same rocking figure, the second more urgent as a survivor calls across water. Sustain a trembling reed note through every change and let it fade alone. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "V5 0:58转跳奏，2:06亮敲段落感强。V4 0:30–0:48拨弦低答，1:12、1:42悲中带急。",
+    "preferred": "v4"
+  },
+  {
+    "file": "BGM11-v1.mp3",
+    "sha256": "424bf4d8fb9ae6bb269b7ef3b6466bb2d68570d84e7c66621bb9fdab2d495c2e",
+    "seconds": 137.64,
+    "job": 94,
+    "seed": 2127205095,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Intimate contemporary funeral adagio in E minor, 48 BPM throughout. Bowed viola, isolated piano harmonics, soft contrabass pizzicato. A low pluck, an unanswered suspended treble note, then a sighing descent on viola. A dutiful slow ticking quietly gathers while the sigh lengthens, its weight unbearable. Time almost stops with just a few fragile suspended piano notes. Bow descends into silence over widely separated low notes as a trembling hand drops. A final scattered pair of harmonics. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "0:28低弦渐起，1:26悬音有低弦接，2:00孤琴回归。1:00–1:22琴花亮，换成悬停。",
+    "preferred": "v1"
+  },
+  {
+    "file": "BGM11-v2.mp3",
+    "sha256": "fa3e5deb796a238d688e8c62eed856933cd657ee7ebcaf638b80cf632e983b93",
+    "seconds": 137.4,
+    "job": 110,
+    "seed": 921947098,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Intimate contemporary funeral adagio in E minor, 48 BPM throughout. Felt piano, viola, cello harmonics. Isolated piano note answered by a sinking bow. As grief rises the hand freezes, a long hanging harmonic replacing all piano motion. Low viola takes the weight of the high note gradually and the piano returns alone, just one aching interval. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "0:52悬停，1:21–1:32弓弦攀高哽住，尾段归单音。开头和15秒轻擦响。",
+    "preferred": "v2"
+  },
+  {
+    "file": "BGM11-v3.mp3",
+    "sha256": "9ac364d7e6ad84339b6b9beb3fb8e6ccc44339290de42d06b422f91dd9fb308c",
+    "seconds": 137.76,
+    "job": 126,
+    "seed": 2137307557,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Intimate contemporary funeral adagio in E minor, 48 BPM throughout. Una corda grand piano, bowed viola, bass harmonics. A high piano question stops mid air and the viola catches it on a long quiet bow. Sustain that silence until grief surges in a rising sixth catching at the top. Slow measured thinning to a single note in a very clean recording. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "0:29–0:50低弦，0:55长音攀落，1:24孤音贴停碗。1:53弦乐再起可能盖白。",
+    "preferred": "v3"
+  },
+  {
+    "file": "BGM11-v4.mp3",
+    "sha256": "d6154f7a5fc9078a0631fca1b11f6c8d3626ca0796b2e05d7b1fe4ff4254da02",
+    "seconds": 137.88,
+    "job": 142,
+    "seed": 603630004,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Intimate contemporary funeral adagio in E minor, 48 BPM throughout. Felt upright piano, muted lower strings. A low sustained answer rises to a high suspended piano pair and stops as if a cup had frozen in midair. The same falling lament returns in the final quarter much quieter and lower, making room for a whisper. One last bass harmonic. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "V4 1:00短弓偏早，2:14碰擦。V3 0:52琴余响、1:24高音重现、1:53低弦接更贴。",
+    "preferred": "v3"
+  },
+  {
+    "file": "BGM11-v5.mp3",
+    "sha256": "c7dc458211f41147c4712e79c12277caa4e6eb39c2e6e88e4401a46cc5608aea",
+    "seconds": 138.0,
+    "job": 158,
+    "seed": 1710722131,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Intimate contemporary funeral adagio in E minor, 48 BPM throughout. Soft studio grand piano, solo cello, muted viola. Two high notes left ringing unanswered. A long bow rises from underneath their decay only to falter. Bring back the high notes unaccompanied at the height of grief, as if a hand were frozen mid gesture. A quiet low string reply gathers strength and fades on a single note. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "V5 1:11后刮擦，1:15–1:25及1:58金属杂响盖旋律。V3 0:54、1:24、1:53琴弦停顿贴迟疑。",
+    "preferred": "v3"
+  },
+  {
+    "file": "BGM12-v1.mp3",
+    "sha256": "b17f9c9c9b70e2cf66242930171ed99d1bca6128cfdbe060f863d6a2f3a98ad2",
+    "seconds": 180.96,
+    "job": 95,
+    "seed": 814586402,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Cinematic homecoming elegy in D minor, 56 BPM throughout. Nylon guitar, solo violin, chamber strings. A lonely high pluck waits above a descending D C Bb A bass. The guitar repeats a searching upward slide with ever longer pauses. A violin slowly takes the slide into a shattering sustained high appoggiatura over aching suspensions. Let the harmony fall back to bare guitar as she opens the door alone. One last unanswered pluck. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "0:00–05独弦哽住，0:55–1:03哭腔，1:16–1:29返涌。1:42转悬疑，2:18–2:42电子反拍出戏，2:54低弓空答好。采用重编保留哭腔，去掉动作节拍。",
+    "preferred": "v1"
+  },
+  {
+    "file": "BGM12-v2.mp3",
+    "sha256": "16dbc3144e7e415f06043080304f29491ac500103cacc66a7421fba7d61b1a3b",
+    "seconds": 180.96,
+    "job": 111,
+    "seed": 1221370562,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Cinematic homecoming elegy in D minor, 56 BPM throughout. Unaccompanied solo violin and nylon guitar duet. Only two acoustic players in an empty house. Choked violin slide over descending guitar line, climbs to a piercing cry then two weaker aftershocks. Sustain this same slow rubato through an intimate low monologue. A single low bow asks without reply. Beatless from beginning to end. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "1:23–1:42长弓两次推高，2:06同音型转轻，消除前版电子鼓断裂。高潮留空间。",
+    "preferred": "v2"
+  },
+  {
+    "file": "BGM12-v3.mp3",
+    "sha256": "0543aa8da4708f7bb6b465ac119a8ce1aca33c5be8d5e83be6f5262648a48941",
+    "seconds": 180.64,
+    "job": 127,
+    "seed": 1160617171,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Cinematic homecoming elegy in D minor, 56 BPM throughout. Solo classical guitar, muted violin. A repeated upward sliding search falls home to a low open string, each time one note shorter. Two aching violin swells grow from the fading guitar resonance without overpowering it. The same phrase returns in a whisper, alone in the house. Dry near field duet. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "0:51、1:59二次拉高贴窗栓，2:30交回拨弦余悲温暖。与11高弦相近。",
+    "preferred": "v3"
+  },
+  {
+    "file": "BGM12-v4.mp3",
+    "sha256": "20b2821ad6601f894314548a48677fb82c8d74b52ad2c1f704e3d9670d2211ff",
+    "seconds": 180.68,
+    "job": 143,
+    "seed": 293121381,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Cinematic homecoming elegy in D minor, 56 BPM throughout. Classical guitar, plaintive cor anglais, string quartet. Two ascending swells in the warm dark reed, first hesitant, second painfully soaring above softly sliding guitar as a familiar window latch catches. Return to the intimate guitar alone, a little warmth inside a house full of absence. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "V4 0:15–0:58重复密、2:45镲声骤停像拼接。V3 0:51、1:58高弦呼应，2:26独奏暖。0:12、1:14似呼气待核。",
+    "preferred": "v3"
+  },
+  {
+    "file": "BGM12-v5.mp3",
+    "sha256": "084c00ccac2c53b9ab6e9296e5cd9628ae4b02f30b80a89e4d7e021b9c7b254e",
+    "seconds": 180.8,
+    "job": 159,
+    "seed": 1042417613,
+    "caption": "Instrumental underscore, instruments only. Intensely tragic, devastating grief and aching longing. Cinematic homecoming elegy in D minor, 56 BPM throughout. Solo classical guitar, intimate viola duet. A slow upward portamento over an open guitar chord. Two immense waves of longing carried by the same two players, the second reaching much higher over memories of a lost loved one. Gradually leave only the small returns of a single warm plucked phrase in the empty room. Pristine acoustic sound, long decays. Single flowing performance, shared pulse, let phrases overlap naturally in the same room. Clear instrumental lead, powerful emotional crescendo, expressive rubato, final notes decay to silence.",
+    "review": "吉他0:09、0:33、1:23、1:42、2:18上滑回落贯穿，1:06–1:22两次抬升，留白接原句，独自开门余悲好。",
+    "preferred": "v5"
+  }
+]

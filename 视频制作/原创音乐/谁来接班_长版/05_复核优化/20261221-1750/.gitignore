@@ -1,0 +1,15 @@
+# 本机 ACE 运行目录。提交汇总证据、报告与试听站 MP3。
+改向前/
+第??轮/*/
+*.tmp
+plans.txt
+listening.json
+queue.py
+render.py
+catalog.py
+report.py
+verify.py
+test.js
+check.ps1
+render_queue.py
+__pycache__/

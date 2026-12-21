@@ -4,33 +4,61 @@ const icon=n=>'<svg aria-hidden="true" viewBox="0 0 24 24"><path '+(['play','pau
 const clock=x=>Math.floor(x/60)+':'+String(Math.floor(x%60)).padStart(2,'0')
 const key='watch-favorites', cacheName='watch-long-v6'
 const memory=new Map(), rows=[]
-let saved=new Set(), only=false, index=0, request=0, objectURL, loading=false, controller
+const notices={
+ "BGM01-v2": "1:29–1:42 有近似人声的长音。",
+ "BGM02-v3": "2:26 末句收得较急。",
+ "BGM03-v5": "1:29–1:58 含无词合唱。",
+ "BGM07-v4": "1:31 和 2:05 有近似合唱的高音，尾声有细碎杂响。",
+ "V11-v3": "0:52 起有摩擦声，尾段杂响明显。",
+ "BGM09-v4": "1:33 后擦响和高频敲击较突出。",
+ "BGM11-v5": "1:11 后有明显刮擦和金属碰撞声。",
+ "BGM12-v3": "0:12 和 1:21 附近有轻微气声。"
+}
+const versions=tracks.map(t=>mixes[t.id].pick)
+const label=v=>v?'V'+v:'原版'
+const length=i=>versions[i]?mixes[tracks[i].id].seconds[versions[i]-1]:tracks[i].longTime
+let saved=new Map(), only=false, index=0, request=0, objectURL, loading=false, controller
 function storageError(){$('storage').textContent='浏览器未允许保存收藏，本次收藏仅在当前页面有效。'}
 function readSaved(){
  try{
-  const ids=JSON.parse(localStorage.getItem(key)||'[]')
-  saved=new Set(tracks.filter(t=>Array.isArray(ids)&&ids.includes(t.id)).map(t=>t.id))
+  const data=JSON.parse(localStorage.getItem(key)||'[]')
+  saved=new Map()
+  tracks.forEach(({id},i)=>{
+   const v=Array.isArray(data)?(data.includes(id)?0:null):data?.[id]
+   if(Number.isInteger(v)&&v>=0&&v<=5){saved.set(id,v);versions[i]=v}
+  })
  }catch{storageError()}
 }
 readSaved()
 const queue=()=>tracks.map((_,i)=>i).filter(i=>!only||saved.has(tracks[i].id))
-const url=i=>tracks[i].id+'-long.mp3?v='+(tracks[i].id==='V11'?8:6)
+const url=i=>versions[i]?tracks[i].id+'-v'+versions[i]+'.mp3':tracks[i].id+'-long.mp3?v='+(tracks[i].id==='V11'?8:6)
 function refresh(){
  const q=queue()
  $('saved').textContent='我的收藏 · '+saved.size
  $('library').setAttribute('aria-pressed',!only)
  $('saved').setAttribute('aria-pressed',only)
- $('total').textContent=q.length+' 首 · '+clock(Math.round(q.reduce((s,i)=>s+tracks[i].longTime,0)))
+ $('total').textContent=q.length+' 首 · '+clock(Math.round(q.reduce((s,i)=>s+length(i),0)))
  $('empty').hidden=!!q.length
  for(const id of ['all','prev','next','toggle','progress','mode'])$(id).disabled=!q.length
  $('parts').hidden=!q.length
  $('download').hidden=!q.length
- rows.forEach(({row,note,heart,story},i)=>{
-  const t=tracks[i], liked=saved.has(t.id)
+ rows.forEach(({row,note,heart,story,bar,notice},i)=>{
+  const t=tracks[i], liked=saved.get(t.id)===versions[i]
+  bar.hidden=only
+  note.querySelector('.guide').hidden=note.querySelector('.chapters').hidden=!!versions[i]
+  row.querySelector('time').textContent=clock(Math.round(length(i)))
+  row.querySelector('small').textContent=only?label(versions[i])+' · '+t.ch:t.ch
+  Array.from(bar.children).forEach((btn,v)=>{
+   btn.setAttribute('aria-pressed',versions[i]===v)
+   btn.classList.toggle('chosen',saved.get(t.id)===v)
+   btn.setAttribute('aria-label',btn.title+(saved.get(t.id)===v?' · 已收藏':''))
+  })
   row.hidden=!q.includes(i)
+  notice.textContent=notices[t.id+'-v'+versions[i]]||''
+  notice.hidden=row.hidden||!notice.textContent
   note.hidden=row.hidden||story.getAttribute('aria-expanded')!=='true'
   heart.setAttribute('aria-pressed',liked)
-  heart.title=(liked?'取消收藏':'收藏')+'《'+t.title+'》'
+  heart.title=(liked?'取消收藏':'收藏')+'《'+t.title+'》'+label(versions[i])
   heart.setAttribute('aria-label',heart.title)
  })
  if(!q.length){
@@ -40,12 +68,13 @@ function refresh(){
   $('elapsed').textContent=$('duration').textContent='0:00'
   $('progress').value=0
   $('hint').textContent=''
- }else if(!q.includes(index)||$('title').textContent==='暂无收藏')select(q[0],!a.paused||loading)
+ }else if(currentPath!==url(index)||!q.includes(index)||$('title').textContent==='暂无收藏')select(q.includes(index)?index:q[0],!a.paused||loading)
  sync()
 }
+let currentPath
 window.addEventListener('storage',e=>{if(e.key===key||e.key===null){readSaved();refresh()}})
 $('library').onclick=()=>{only=false;refresh()}
-$('saved').onclick=()=>{only=true;refresh()}
+$('saved').onclick=()=>{only=true;tracks.forEach(({id},i)=>{if(saved.has(id))versions[i]=saved.get(id)});refresh()}
 function partButton(i,p,full){
  const b=document.createElement('button')
  b.textContent=full?clock(p.at)+'　'+p.name+' · '+p.action:p.name
@@ -55,6 +84,10 @@ function partButton(i,p,full){
 }
 function highlight(){
  if(!queue().length)return
+ if(versions[index]){
+  $('chapter').textContent=tracks[index].ch
+  return
+ }
  const parts=tracks[index].parts
  const j=parts.reduce((best,p,k)=>p.at<=a.currentTime?k:best,0)
  Array.from($('parts').children).forEach((b,k)=>b.classList.toggle('on',j===k))
@@ -62,21 +95,41 @@ function highlight(){
 }
 tracks.forEach((t,i)=>{
  const row=document.createElement('div');row.className='row'
- row.innerHTML='<button class="pick"><span></span><b>'+t.title+'<small>'+t.ch+'</small></b></button><time>'+clock(Math.round(t.longTime))+'</time><button class="heart"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 21 3.8 13C-3 5.6 6.8-.9 12 6.2 17.2-.9 27 5.6 20.2 13Z"/></svg></button><button class="story" title="情节解说（含剧透）" aria-expanded="false">'+icon('book')+'</button>'
+ row.innerHTML='<button class="pick"><span></span><b>'+t.title+'<small>'+t.ch+'</small></b></button><time>'+clock(Math.round(length(i)))+'</time><button class="heart"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 21 3.8 13C-3 5.6 6.8-.9 12 6.2 17.2-.9 27 5.6 20.2 13Z"/></svg></button><button class="story" title="情节解说（含剧透）" aria-expanded="false">'+icon('book')+'</button>'
  const note=document.createElement('div');note.hidden=true;note.className='note'
- note.innerHTML='<p>'+t.plot+'</p><span class="guide">'+t.note+'</span>'
+ note.innerHTML='<p>'+t.plot+'</p><span class="guide">原版 · '+t.note+'</span>'
  const box=document.createElement('div');box.className='chapters'
- t.parts.forEach(p=>box.append(partButton(i,p,true)));note.append(box)
+ t.parts.forEach(p=>box.append(partButton(i,p,true)))
+ note.append(box)
+ const bar=document.createElement('div')
+ bar.className='mix'
+ for(let v=0;v<=5;v++){
+  const btn=document.createElement('button')
+  btn.textContent=label(v)
+  btn.classList.toggle('preferred',mixes[t.id].pick===v)
+  btn.title=t.title+' · '+label(v)+(v===mixes[t.id].pick?' · 试听推荐':'')
+  btn.setAttribute('aria-label',btn.title)
+  btn.onclick=()=>{
+   if(index===i&&versions[i]===v)return toggle()
+   versions[i]=v
+   select(i,true)
+   refresh()
+  }
+  bar.append(btn)
+ }
  const heart=row.querySelector('.heart'),story=row.lastChild
  heart.onclick=()=>{
-  if(saved.has(t.id))saved.delete(t.id);else saved.add(t.id)
-  try{localStorage.setItem(key,JSON.stringify([...saved]))}catch{storageError()}
+  if(saved.get(t.id)===versions[i])saved.delete(t.id)
+  else saved.set(t.id,versions[i])
+  try{localStorage.setItem(key,JSON.stringify(Object.fromEntries(saved)))}catch{storageError()}
   refresh()
  }
  row.firstChild.onclick=()=>index===i?toggle():select(i,true)
  story.onclick=()=>{note.hidden=!note.hidden;story.setAttribute('aria-expanded',!note.hidden)}
- rows.push({row,note,heart,story})
- $('list').append(row,note)
+ const notice=document.createElement('small')
+ notice.className='mixNote'
+ rows.push({row,note,heart,story,bar,notice})
+ $('list').append(row,bar,notice,note)
 })
 function sync(){
  const active=loading||!a.paused,btn=active?'pause':'play'
@@ -94,14 +147,14 @@ function stop(){
  objectURL=null
 }
 function select(i,start){
- stop();index=i
+ stop();index=i;currentPath=url(i)
  const t=tracks[i]
  $('error').textContent=''
- $('title').textContent=t.title;$('chapter').textContent=t.ch
- $('duration').textContent=clock(Math.round(t.longTime));$('elapsed').textContent='0:00';$('progress').value=0
- $('download').href=url(i);$('download').download=t.title+'_长版.mp3'
- $('parts').replaceChildren(...t.parts.map(p=>partButton(i,p,false)))
- $('hint').textContent='点段落可跳转试听'
+ $('title').textContent=t.title+' · '+label(versions[i]);$('chapter').textContent=t.ch
+ $('duration').textContent=clock(Math.round(length(i)));$('elapsed').textContent='0:00';$('progress').value=0
+ $('download').href=url(i);$('download').download=t.title+'_'+label(versions[i])+'.mp3'
+ $('parts').replaceChildren(...(versions[i]?[]:t.parts).map(p=>partButton(i,p,false)))
+ $('hint').textContent=versions[i]?'点击版本切换试听':'点段落可跳转试听'
  highlight();sync();if(start)seek(i,0,true)
 }
 async function source(path,signal){
@@ -118,6 +171,7 @@ async function source(path,signal){
  if(r.status!==200||r.headers.get('content-type')?.includes('text/html'))throw Error()
  blob=await r.blob()
  if(!blob.size)throw Error()
+ if(memory.size>=6)memory.delete(memory.keys().next().value)
  memory.set(path,blob)
  if(cache){
   try{
@@ -171,9 +225,9 @@ a.onended=()=>move(1,true)
 a.ontimeupdate=()=>{
  if(!queue().length)return
  highlight();$('elapsed').textContent=clock(a.currentTime)
- $('progress').value=1000*a.currentTime/tracks[index].longTime
+ $('progress').value=1000*a.currentTime/length(index)
 }
-$('progress').onchange=e=>seek(index,e.target.value*tracks[index].longTime/1000,!a.paused||loading)
+$('progress').onchange=e=>seek(index,e.target.value*length(index)/1000,!a.paused||loading)
 $('prev').onclick=()=>move(-1);$('next').onclick=()=>move(1);$('toggle').onclick=toggle
 $('all').onclick=()=>{if(!a.paused||loading)toggle();else {a.loop=false;mode();select(queue()[0],true)}}
 function mode(){$('mode').innerHTML=icon(a.loop?'loop':'mode');$('mode').classList.toggle('on',a.loop);$('mode').title=a.loop?'单曲循环，点击改为顺序播放':'顺序播放，点击单曲循环'}
