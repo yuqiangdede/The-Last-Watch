@@ -1,0 +1,178 @@
+[
+  {
+    "title": "穿绳",
+    "file": "V06-v1.mp3",
+    "id": "V06",
+    "seconds": 94.32,
+    "events": 66,
+    "peak": 17.416666666666668,
+    "sha256": "d942b8913aa16060aad6ca71aa7c99cba20e75def60530cca1071431879c2d70",
+    "start": 0,
+    "end": 2264
+  },
+  {
+    "title": "纸车遇雨",
+    "file": "V11-v5.mp3",
+    "id": "V11",
+    "seconds": 115.76,
+    "events": 190,
+    "peak": 46.916666666666664,
+    "sha256": "129c0574274e6ec71b4ccf82f3aab0a1ef99c06d450ccdd4febe3748987ea6fd",
+    "start": 2264,
+    "end": 5042
+  },
+  {
+    "title": "坡上一点亮",
+    "file": "V17-v1.mp3",
+    "id": "V17",
+    "seconds": 113.92,
+    "events": 98,
+    "peak": 32.270833333333336,
+    "sha256": "1ed7a9b3e3696b5e1d8e4e02afd64462cd3b5644119f9589d2931790bde7c4c4",
+    "start": 5042,
+    "end": 7776
+  },
+  {
+    "title": "半盏热水",
+    "file": "BGM01-v3.mp3",
+    "id": "BGM01",
+    "seconds": 132.0,
+    "events": 117,
+    "peak": 31.645833333333332,
+    "sha256": "d8249909bde2bbfa99e33a2415ff459b5814d614da6e936c89d36bf99538b7e4",
+    "start": 7776,
+    "end": 10944
+  },
+  {
+    "title": "无人取灯",
+    "file": "V18-v4.mp3",
+    "id": "V18",
+    "seconds": 90.8,
+    "events": 34,
+    "peak": 54.083333333333336,
+    "sha256": "9d566f5018fcc4ae3d743587b283de90166448b3d127cf34bf6dcb81c0376a0b",
+    "start": 10944,
+    "end": 13123
+  },
+  {
+    "title": "有人应我么",
+    "file": "BGM02-v5.mp3",
+    "id": "BGM02",
+    "seconds": 146.92,
+    "events": 124,
+    "peak": 112.91666666666667,
+    "sha256": "d2701f788887053e0e6818e428c815b474534e92d08638c6158f08dc6960f474",
+    "start": 13123,
+    "end": 16649
+  },
+  {
+    "title": "头一声",
+    "file": "BGM03-v3.mp3",
+    "id": "BGM03",
+    "seconds": 132.44,
+    "events": 186,
+    "peak": 89.54166666666667,
+    "sha256": "0782fbd8f534d33bb7867ab5b2aa98b21cfdd8fdcc8dfa5b934facff7a2c9415",
+    "start": 16649,
+    "end": 19828
+  },
+  {
+    "title": "浪落以后",
+    "file": "BGM04-v2.mp3",
+    "id": "BGM04",
+    "seconds": 135.0,
+    "events": 73,
+    "peak": 35.583333333333336,
+    "sha256": "6303ac591a0676c86630ed8a98d133975e806971e70c2e92858ccb2075fb3dc2",
+    "start": 19828,
+    "end": 23068
+  },
+  {
+    "title": "她怎么知道",
+    "file": "BGM05-v2.mp3",
+    "id": "BGM05",
+    "seconds": 119.0,
+    "events": 72,
+    "peak": 17.6875,
+    "sha256": "198cd9b50f4cb803a3ce995cdf5489dfa3a0424ff3fafd984b5b33defbe28f64",
+    "start": 23068,
+    "end": 25924
+  },
+  {
+    "title": "炉子后边",
+    "file": "BGM06-v4.mp3",
+    "id": "BGM06",
+    "seconds": 139.0,
+    "events": 189,
+    "peak": 79.375,
+    "sha256": "fc856298d5826329866547a667ba24c3015addcd91b3a2341e353ed471aeb808",
+    "start": 25924,
+    "end": 29260
+  },
+  {
+    "title": "旗还挨着",
+    "file": "BGM07-v5.mp3",
+    "id": "BGM07",
+    "seconds": 169.88,
+    "events": 109,
+    "peak": 54.75,
+    "sha256": "1ad4c911d5ed55d6c0cdc3153caedfb62bf5370a07bdf65dfb876cef340e4925",
+    "start": 29260,
+    "end": 33337
+  },
+  {
+    "title": "两扇门",
+    "file": "BGM08-v5.mp3",
+    "id": "BGM08",
+    "seconds": 118.96,
+    "events": 126,
+    "peak": 15.729166666666666,
+    "sha256": "7e90f4ef00e0e8c289e60db0316b7a5f932dbe9f16f22464bbc857a78cdb96f2",
+    "start": 33337,
+    "end": 36192
+  },
+  {
+    "title": "等一句答话",
+    "file": "BGM09-v3.mp3",
+    "id": "BGM09",
+    "seconds": 154.0,
+    "events": 207,
+    "peak": 126.72916666666667,
+    "sha256": "fde9bdc8b429d0a99e70f0d9418ae6c1c9589af661da2083c156a422bf20f90a",
+    "start": 36192,
+    "end": 39888
+  },
+  {
+    "title": "靠啊",
+    "file": "BGM10-v4.mp3",
+    "id": "BGM10",
+    "seconds": 142.2,
+    "events": 267,
+    "peak": 79.08333333333333,
+    "sha256": "c0ac985a390c588ff7c364378a0dd0083be91e957965b158dd1539e17b14c815",
+    "start": 39888,
+    "end": 43301
+  },
+  {
+    "title": "水碗的高度",
+    "file": "BGM11-v3.mp3",
+    "id": "BGM11",
+    "seconds": 137.76,
+    "events": 135,
+    "peak": 17.291666666666668,
+    "sha256": "9ac364d7e6ad84339b6b9beb3fb8e6ccc44339290de42d06b422f91dd9fb308c",
+    "start": 43301,
+    "end": 46607
+  },
+  {
+    "title": "门口亮着",
+    "file": "BGM12-v5.mp3",
+    "id": "BGM12",
+    "seconds": 180.8,
+    "events": 208,
+    "peak": 116.47916666666667,
+    "sha256": "084c00ccac2c53b9ab6e9296e5cd9628ae4b02f30b80a89e4d7e021b9c7b254e",
+    "start": 46607,
+    "end": 50946
+  }
+]
