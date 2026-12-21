@@ -14,7 +14,7 @@ function readSaved(){
 }
 readSaved()
 const queue=()=>tracks.map((_,i)=>i).filter(i=>!only||saved.has(tracks[i].id))
-const url=i=>tracks[i].id+'-long.mp3?v=6'
+const url=i=>tracks[i].id+'-long.mp3?v='+(tracks[i].id==='V11'?8:6)
 function refresh(){
  const q=queue()
  $('saved').textContent='我的收藏 · '+saved.size
