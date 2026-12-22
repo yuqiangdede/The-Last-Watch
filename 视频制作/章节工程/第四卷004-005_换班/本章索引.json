@@ -1,0 +1,66 @@
+{
+  "492d7ddef6edd18c3477": {
+    "path": "原创音乐/换班_林霰牺牲主题曲_配乐/换班.mp3",
+    "sha256": "8940b15fbcfd17c61d9afc4438677f167a340ce6d9cc99f7bbaf97f230ef62fb",
+    "bytes": 14982817,
+    "source": "原创音乐/换班_林霰牺牲主题曲_配乐/换班.mp3",
+    "status": "已核验",
+    "version": "8940b15fbcfd17c6"
+  },
+  "e28559cb51bfc1a065c1": {
+    "path": "原创音乐/换班_林霰牺牲主题曲_配乐/04_生成记录.json",
+    "sha256": "412eb5faf4478630af345d7668a34bc860ad8c87d650b8bc52052709c6aa6407",
+    "bytes": 4972,
+    "source": "原创音乐/换班_林霰牺牲主题曲_配乐/04_生成记录.json",
+    "status": "已核验",
+    "version": "412eb5faf4478630"
+  },
+  "b693f6f3e44300401048": {
+    "path": "原创音乐/换班_林霰牺牲主题曲_配乐/BGM/BGM01_换班_164.flac",
+    "sha256": "a9f6282edf2a76093602c10cbfbe215786d65ffb5d79ae8f944852e6cd896cc4",
+    "bytes": 67202369,
+    "source": "原创音乐/换班_林霰牺牲主题曲_配乐/BGM/BGM01_换班_164.flac",
+    "status": "已核验",
+    "version": "a9f6282edf2a7609"
+  },
+  "d7057e0ec59dc834883f": {
+    "path": "章节工程/第四卷004-005_换班/film.py",
+    "sha256": "57bac8c1e0646848b39e323a261496d8bb1b0f5a1d89392f7fa46d56aa4c14c1",
+    "bytes": 21613,
+    "source": "章节工程/第四卷004-005_换班/film.py",
+    "status": "已核验",
+    "version": "57bac8c1e0646848"
+  },
+  "5094e4e5b1b8119c9fca": {
+    "path": "章节工程/第四卷004-005_换班/分镜.txt",
+    "sha256": "971ebb82944565bdc2fff4d75bb30773b9aa4c4b4f5ea23a41921ef3f3bcb536",
+    "bytes": 5795,
+    "source": "章节工程/第四卷004-005_换班/分镜.txt",
+    "status": "已核验",
+    "version": "971ebb82944565bd"
+  },
+  "91fd273555dbc7e83724": {
+    "path": "章节工程/第四卷004-005_换班/时间线.json",
+    "sha256": "0ef7a3136f1c7a1e10285ebb0bd1d670f97d49e53407ac5b012dd23383e14366",
+    "bytes": 9679,
+    "source": "章节工程/第四卷004-005_换班/时间线.json",
+    "status": "已核验",
+    "version": "0ef7a3136f1c7a1e"
+  },
+  "d19367213b3fb9d5fa2c": {
+    "path": "章节工程/第四卷004-005_换班/versions/v01/film.mp4",
+    "sha256": "886952b015037c46c0fcc4de2c4491c1604324a3e9ee0993081f81388b94effe",
+    "bytes": 55189970,
+    "source": "章节工程/第四卷004-005_换班/versions/v01/film.mp4",
+    "status": "已核验",
+    "version": "886952b015037c46"
+  },
+  "851eeda6f686bbd24856": {
+    "path": "章节工程/第四卷004-005_换班/versions/v01/sub.srt",
+    "sha256": "7ab6d31e751ac76a8a9c0d3bbf3fbef6aa26b31b684e871dacfcf8164b3113c6",
+    "bytes": 6281,
+    "source": "章节工程/第四卷004-005_换班/versions/v01/sub.srt",
+    "status": "已核验",
+    "version": "7ab6d31e751ac76a"
+  }
+}

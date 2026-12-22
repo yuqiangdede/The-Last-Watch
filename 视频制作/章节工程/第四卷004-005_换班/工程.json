@@ -1,0 +1,38 @@
+{
+  "chapter": "第四卷004-005_换班",
+  "sources": [
+    "06-正文/第四卷/第004章.md",
+    "06-正文/第四卷/第005章.md"
+  ],
+  "assets": {
+    "换班.mp3": "492d7ddef6edd18c3477",
+    "04_生成记录.json": "e28559cb51bfc1a065c1",
+    "BGM01_换班_164.flac": "b693f6f3e44300401048",
+    "film.py": "d7057e0ec59dc834883f",
+    "分镜.txt": "5094e4e5b1b8119c9fca",
+    "时间线.json": "91fd273555dbc7e83724",
+    "film.mp4": "d19367213b3fb9d5fa2c",
+    "sub.srt": "851eeda6f686bbd24856"
+  },
+  "steps": {
+    "render": {
+      "sha256": "886952b015037c46c0fcc4de2c4491c1604324a3e9ee0993081f81388b94effe",
+      "srt_sha256": "7ab6d31e751ac76a8a9c0d3bbf3fbef6aa26b31b684e871dacfcf8164b3113c6",
+      "duration": 374.5,
+      "cues": 72,
+      "streams": [
+        "video",
+        "audio"
+      ],
+      "severe": [],
+      "important": [],
+      "status": "可交付",
+      "rounds": 2
+    }
+  },
+  "reviews": [
+    "versions/v01/审核.json"
+  ],
+  "latest": "v01",
+  "approved": "v01"
+}
